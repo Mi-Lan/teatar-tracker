@@ -2742,7 +2742,7 @@
    "available": 193,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1188",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "OPERA ZA DECU",
     "shop_id": "1188"
    },
@@ -2752,7 +2752,7 @@
    "stage": "Velika scena",
    "start": "2026-12-23T10:00:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "C. Kjui",
    "title": "CRVENKAPA, VUK I DEDA MRAZ",
    "url": "https://operatheatremadlenianum.com/crvenkapa-vuk-i-deda-mraz",
    "venue": "madlenianum"
@@ -2761,7 +2761,7 @@
    "available": 25,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1170",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "MJUZIKL",
     "label": "I REPRIZA",
     "shop_id": "1170"
@@ -2781,7 +2781,7 @@
    "available": 28,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1186",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1186"
    },
@@ -2791,7 +2791,7 @@
    "stage": "Mala scena",
    "start": "2026-12-10T20:00:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "Bil Menhof",
    "title": "FELIKS I DORIS",
    "url": "https://operatheatremadlenianum.com/feliks-i-doris",
    "venue": "madlenianum"
@@ -2800,7 +2800,7 @@
    "available": 109,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1183",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1183"
    },
@@ -2810,7 +2810,7 @@
    "stage": "Velika scena",
    "start": "2026-12-17T19:30:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "Fjodor Mihajlovič Dostojevski",
    "title": "GOSPODIN U ČIZMAMA OD DIMA",
    "url": "https://operatheatremadlenianum.com/gospodin-u-cizmama-od-dima",
    "venue": "madlenianum"
@@ -2819,7 +2819,7 @@
    "available": 96,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1168",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "DRAMA",
     "shop_id": "1168"
    },
@@ -2829,7 +2829,7 @@
    "stage": "Velika scena",
    "start": "2026-12-15T19:30:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "Tatjana Mandić Rigonat",
    "title": "JA, EMA",
    "url": "https://operatheatremadlenianum.com/ja-ema",
    "venue": "madlenianum"
@@ -2838,7 +2838,7 @@
    "available": 104,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1164",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1164"
    },
@@ -2848,7 +2848,7 @@
    "stage": "Velika scena",
    "start": "2026-12-01T17:00:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "Petar Iljič Čajkovski",
    "title": "KRCKO ORAŠČIĆ",
    "url": "https://operatheatremadlenianum.com/krcko-orascic-0",
    "venue": "madlenianum"
@@ -2857,7 +2857,7 @@
    "available": 166,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1165",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1165"
    },
@@ -2867,7 +2867,7 @@
    "stage": "Velika scena",
    "start": "2026-12-01T19:30:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "Petar Iljič Čajkovski",
    "title": "KRCKO ORAŠČIĆ",
    "url": "https://operatheatremadlenianum.com/krcko-orascic-0",
    "venue": "madlenianum"
@@ -2876,7 +2876,7 @@
    "available": 181,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1166",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1166"
    },
@@ -2886,7 +2886,7 @@
    "stage": "Velika scena",
    "start": "2026-12-07T17:00:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "Petar Iljič Čajkovski",
    "title": "KRCKO ORAŠČIĆ",
    "url": "https://operatheatremadlenianum.com/krcko-orascic-0",
    "venue": "madlenianum"
@@ -2895,7 +2895,7 @@
    "available": 162,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1167",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1167"
    },
@@ -2905,7 +2905,7 @@
    "stage": "Velika scena",
    "start": "2026-12-07T19:30:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "Petar Iljič Čajkovski",
    "title": "KRCKO ORAŠČIĆ",
    "url": "https://operatheatremadlenianum.com/krcko-orascic-0",
    "venue": "madlenianum"
@@ -2914,7 +2914,7 @@
    "available": 159,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1173",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1173"
    },
@@ -2924,7 +2924,7 @@
    "stage": "Velika scena",
    "start": "2026-12-16T16:30:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "Petar Iljič Čajkovski",
    "title": "KRCKO ORAŠČIĆ",
    "url": "https://operatheatremadlenianum.com/krcko-orascic-0",
    "venue": "madlenianum"
@@ -2933,7 +2933,7 @@
    "available": 137,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1174",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1174"
    },
@@ -2943,7 +2943,7 @@
    "stage": "Velika scena",
    "start": "2026-12-16T19:30:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "Petar Iljič Čajkovski",
    "title": "KRCKO ORAŠČIĆ",
    "url": "https://operatheatremadlenianum.com/krcko-orascic-0",
    "venue": "madlenianum"
@@ -2952,7 +2952,7 @@
    "available": 135,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -2962,7 +2962,7 @@
    "stage": "Velika scena",
    "start": "2026-12-29T16:30:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "Petar Iljič Čajkovski",
    "title": "KRCKO ORAŠČIĆ",
    "url": "https://operatheatremadlenianum.com/krcko-orascic-0",
    "venue": "madlenianum"
@@ -2971,7 +2971,7 @@
    "available": 111,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -2981,7 +2981,7 @@
    "stage": "Velika scena",
    "start": "2026-12-29T19:30:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "Petar Iljič Čajkovski",
    "title": "KRCKO ORAŠČIĆ",
    "url": "https://operatheatremadlenianum.com/krcko-orascic-0",
    "venue": "madlenianum"
@@ -2990,7 +2990,7 @@
    "available": 164,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -3000,7 +3000,7 @@
    "stage": "Velika scena",
    "start": "2027-01-09T16:30:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "Petar Iljič Čajkovski",
    "title": "KRCKO ORAŠČIĆ",
    "url": "https://operatheatremadlenianum.com/krcko-orascic-0",
    "venue": "madlenianum"
@@ -3009,7 +3009,7 @@
    "available": 180,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -3019,7 +3019,7 @@
    "stage": "Velika scena",
    "start": "2027-01-09T19:30:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "Petar Iljič Čajkovski",
    "title": "KRCKO ORAŠČIĆ",
    "url": "https://operatheatremadlenianum.com/krcko-orascic-0",
    "venue": "madlenianum"
@@ -3028,7 +3028,7 @@
    "available": 177,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -3038,7 +3038,7 @@
    "stage": "Velika scena",
    "start": "2027-01-24T16:30:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "Petar Iljič Čajkovski",
    "title": "KRCKO ORAŠČIĆ",
    "url": "https://operatheatremadlenianum.com/krcko-orascic-0",
    "venue": "madlenianum"
@@ -3047,7 +3047,7 @@
    "available": 182,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -3057,7 +3057,7 @@
    "stage": "Velika scena",
    "start": "2027-01-24T19:30:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "Petar Iljič Čajkovski",
    "title": "KRCKO ORAŠČIĆ",
    "url": "https://operatheatremadlenianum.com/krcko-orascic-0",
    "venue": "madlenianum"
@@ -3066,7 +3066,7 @@
    "available": 29,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1185",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "DRAMA",
     "shop_id": "1185"
    },
@@ -3076,7 +3076,7 @@
    "stage": "Mala scena",
    "start": "2026-12-08T20:00:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "Dankan Mekmilan",
    "title": "PLUĆA",
    "url": "https://operatheatremadlenianum.com/pluca",
    "venue": "madlenianum"
@@ -3085,7 +3085,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1197",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "DRAMA",
     "shop_id": "1197",
     "shop_only": true
@@ -3105,7 +3105,7 @@
    "available": 133,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -3133,7 +3133,7 @@
    "stage": "Velika scena",
    "start": "2026-12-30T20:00:00+01:00",
    "status": "sold_out",
-   "subtitle": "",
+   "subtitle": "Hor bratstva i detinjstva",
    "title": "SVET JE LEP KADA SANJAMO",
    "url": "https://operatheatremadlenianum.com/svet-je-lep-kada-sanjamo",
    "venue": "madlenianum"
@@ -3142,7 +3142,7 @@
    "available": 18,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1187",
    "extra": {
-    "counted_at": "2026-12-01T00:07:36+01:00",
+    "counted_at": "2026-12-01T02:07:37+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1187"
    },
@@ -3152,7 +3152,7 @@
    "stage": "Mala scena",
    "start": "2026-12-11T20:00:00+01:00",
    "status": "on_sale",
-   "subtitle": "",
+   "subtitle": "Borislav Pekić",
    "title": "X + Y = 0",
    "url": "https://operatheatremadlenianum.com/x-y-0-0",
    "venue": "madlenianum"
@@ -3267,19 +3267,17 @@
    "venue": "narodno"
   },
   "narodno:6349": {
-   "available": 8,
-   "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6349",
+   "available": null,
+   "buy_url": "",
    "extra": {
-    "counted_at": "2026-11-30T10:07:19+01:00",
-    "repid": "6349",
-    "seats": 578
+    "repid": "6349"
    },
    "price": "",
    "sales_start": null,
    "source_id": "6349",
    "stage": "Велика сцена",
    "start": "2026-12-01T19:00:00+01:00",
-   "status": "low",
+   "status": "sold_out",
    "subtitle": "опера Жоржа Бизеа",
    "title": "Кармен",
    "url": "https://www.narodnopozoriste.rs/predstave/karmen?m=x1be2f5b498c50802a40968b384b849aa",
@@ -17679,14 +17677,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-01T00:07:36+01:00",
-  "jdp": "2026-12-01T00:07:36+01:00",
-  "kolarac": "2026-12-01T00:07:36+01:00",
-  "madlenianum": "2026-12-01T00:07:36+01:00",
-  "madlenianum_tickets": "2026-12-01T00:07:36+01:00",
-  "narodno": "2026-12-01T00:07:36+01:00",
-  "sava_centar": "2026-12-01T00:07:36+01:00",
-  "terazije": "2026-12-01T00:07:36+01:00"
+  "bdp": "2026-12-01T02:07:37+01:00",
+  "jdp": "2026-12-01T02:07:37+01:00",
+  "kolarac": "2026-12-01T02:07:37+01:00",
+  "madlenianum": "2026-12-01T02:07:37+01:00",
+  "madlenianum_tickets": "2026-12-01T02:07:37+01:00",
+  "narodno": "2026-12-01T02:07:37+01:00",
+  "sava_centar": "2026-12-01T02:07:37+01:00",
+  "terazije": "2026-12-01T02:07:37+01:00"
  },
  "season": {
   "live": {
