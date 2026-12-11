@@ -2027,16 +2027,17 @@
   },
   "jdp:202612112000-ricard-drugi": {
    "available": null,
-   "buy_url": "",
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1270",
    "extra": {
-    "label": "Rasprodato"
+    "label": "Manje od 10% slobodnih mesta",
+    "prostorterminid": "1270"
    },
    "price": "",
    "sales_start": null,
    "source_id": "202612112000-ricard-drugi",
    "stage": "SCENA LJUBA TADIĆ",
    "start": "2026-12-11T20:00:00+01:00",
-   "status": "sold_out",
+   "status": "low",
    "subtitle": "Vilijam Šekspir",
    "title": "Ričard Drugi",
    "url": "https://www.jdp.rs/performance/ricard-drugi/",
@@ -2079,16 +2080,17 @@
   },
   "jdp:202612132000-putujuce-pozoriste-sopalovic": {
    "available": null,
-   "buy_url": "",
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1272",
    "extra": {
-    "label": "Rasprodato"
+    "label": "Manje od 10% slobodnih mesta",
+    "prostorterminid": "1272"
    },
    "price": "",
    "sales_start": null,
    "source_id": "202612132000-putujuce-pozoriste-sopalovic",
    "stage": "SCENA LJUBA TADIĆ",
    "start": "2026-12-13T20:00:00+01:00",
-   "status": "sold_out",
+   "status": "low",
    "subtitle": "Ljubomir Simović",
    "title": "Putujuće pozorište Šopalović",
    "url": "https://www.jdp.rs/performance/putujuce-pozoriste-sopalovic/",
@@ -2234,16 +2236,17 @@
   },
   "jdp:202612272000-edip": {
    "available": null,
-   "buy_url": "",
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1276",
    "extra": {
-    "label": "Rasprodato"
+    "label": "Manje od 10% slobodnih mesta",
+    "prostorterminid": "1276"
    },
    "price": "",
    "sales_start": null,
    "source_id": "202612272000-edip",
    "stage": "SCENA LJUBA TADIĆ",
    "start": "2026-12-27T20:00:00+01:00",
-   "status": "sold_out",
+   "status": "low",
    "subtitle": "Sofokle",
    "title": "Edip",
    "url": "https://www.jdp.rs/performance/edip/",
@@ -2305,7 +2308,7 @@
    "available": 83,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1188",
    "extra": {
-    "counted_at": "2026-12-11T12:07:36+01:00",
+    "counted_at": "2026-12-11T14:07:34+01:00",
     "genre": "OPERA ZA DECU",
     "shop_id": "1188"
    },
@@ -2324,7 +2327,7 @@
    "available": 23,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1198",
    "extra": {
-    "counted_at": "2026-12-11T12:07:36+01:00",
+    "counted_at": "2026-12-11T14:07:34+01:00",
     "genre": "GOSTUJUĆI PROGRAM",
     "shop_id": "1198"
    },
@@ -2342,23 +2345,26 @@
   "madlenianum:gospodin-u-cizmama-od-dima-202612171930": {
    "available": null,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr",
-   "extra": {},
+   "extra": {
+    "genre": "KOMEDIJA",
+    "shop_id": ""
+   },
    "price": "",
    "sales_start": null,
    "source_id": "gospodin-u-cizmama-od-dima-202612171930",
-   "stage": "",
+   "stage": "Velika scena",
    "start": "2026-12-17T19:30:00+01:00",
-   "status": "not_on_sale",
+   "status": "sold_out",
    "subtitle": "Fjodor Mihajlovič Dostojevski",
    "title": "GOSPODIN U ČIZMAMA OD DIMA",
    "url": "https://operatheatremadlenianum.com/gospodin-u-cizmama-od-dima",
    "venue": "madlenianum"
   },
   "madlenianum:ja-ema-202612151930": {
-   "available": 65,
+   "available": 64,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1168",
    "extra": {
-    "counted_at": "2026-12-11T12:07:36+01:00",
+    "counted_at": "2026-12-11T14:07:34+01:00",
     "genre": "DRAMA",
     "shop_id": "1168"
    },
@@ -2374,10 +2380,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612161630": {
-   "available": 157,
+   "available": 155,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1173",
    "extra": {
-    "counted_at": "2026-12-11T12:07:36+01:00",
+    "counted_at": "2026-12-11T14:07:34+01:00",
     "genre": "BALET",
     "shop_id": "1173"
    },
@@ -2396,7 +2402,7 @@
    "available": 64,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1174",
    "extra": {
-    "counted_at": "2026-12-11T12:07:36+01:00",
+    "counted_at": "2026-12-11T14:07:34+01:00",
     "genre": "BALET",
     "shop_id": "1174"
    },
@@ -2412,10 +2418,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291630": {
-   "available": 142,
+   "available": 140,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-11T12:07:36+01:00",
+    "counted_at": "2026-12-11T14:07:34+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -2434,7 +2440,7 @@
    "available": 130,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-11T12:07:36+01:00",
+    "counted_at": "2026-12-11T14:07:34+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -2453,7 +2459,7 @@
    "available": 123,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-11T12:07:36+01:00",
+    "counted_at": "2026-12-11T14:07:34+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -2472,7 +2478,7 @@
    "available": 172,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-11T12:07:36+01:00",
+    "counted_at": "2026-12-11T14:07:34+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -2491,7 +2497,7 @@
    "available": 171,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-11T12:07:36+01:00",
+    "counted_at": "2026-12-11T14:07:34+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -2507,10 +2513,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701241930": {
-   "available": 166,
+   "available": 168,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-11T12:07:36+01:00",
+    "counted_at": "2026-12-11T14:07:34+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -2529,7 +2535,7 @@
    "available": 26,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1197",
    "extra": {
-    "counted_at": "2026-12-11T12:07:36+01:00",
+    "counted_at": "2026-12-11T14:07:34+01:00",
     "genre": "DRAMA",
     "shop_id": "1197",
     "shop_only": true
@@ -2546,10 +2552,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:posle-pada-202701131930": {
-   "available": 117,
+   "available": 118,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-11T12:07:36+01:00",
+    "counted_at": "2026-12-11T14:07:34+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -2586,7 +2592,7 @@
    "available": 15,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1187",
    "extra": {
-    "counted_at": "2026-12-11T12:07:36+01:00",
+    "counted_at": "2026-12-11T14:07:34+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1187"
    },
@@ -2624,14 +2630,14 @@
    "buy_url": "https://tickets.rs/event/gospodin_u_cizmama_od_dima_30096",
    "extra": {
     "end_date": "2026-12-17",
-    "event_status": ""
+    "event_status": "Otkazano uz povrat sredstava"
    },
    "price": "od 1900 RSD",
    "sales_start": null,
    "source_id": "28643",
    "stage": "",
    "start": "2026-12-17T19:30:00+01:00",
-   "status": "on_sale",
+   "status": "cancelled",
    "subtitle": "",
    "title": "GOSPODIN U ČIZMAMA OD DIMA",
    "url": "https://tickets.rs/event/gospodin_u_cizmama_od_dima_30096",
@@ -4327,7 +4333,7 @@
    "source_id": "1310",
    "stage": "Велика сцена",
    "start": "2026-12-28T17:00:00+01:00",
-   "status": "sold_out",
+   "status": "low",
    "subtitle": "П. И. Чајковски - Кореограф Владимир Логунов",
    "title": "Новогодишнја представа - КРЦКО ОРАШЧИЋ",
    "url": "https://pozoristeterazije.com/repertoar/",
@@ -7703,6 +7709,7 @@
     ]
    ],
    "on_sale": "2026-11-24T19:07:31+01:00",
+   "sold_out": "2026-12-11T14:07:34+01:00",
    "start": "2026-12-17T19:30:00+01:00",
    "title": "GOSPODIN U ČIZMAMA OD DIMA",
    "venue": "madlenianum"
@@ -8088,6 +8095,10 @@
     [
      "2026-12-11T11:35:44+01:00",
      65
+    ],
+    [
+     "2026-12-11T14:07:34+01:00",
+     64
     ]
    ],
    "on_sale": "2026-11-17T19:30:00+01:00",
@@ -9539,6 +9550,10 @@
     [
      "2026-12-11T10:07:51+01:00",
      157
+    ],
+    [
+     "2026-12-11T14:07:34+01:00",
+     155
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -10239,6 +10254,10 @@
     [
      "2026-12-11T00:07:43+01:00",
      142
+    ],
+    [
+     "2026-12-11T14:07:34+01:00",
+     140
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -11259,6 +11278,10 @@
     [
      "2026-12-11T12:07:36+01:00",
      166
+    ],
+    [
+     "2026-12-11T14:07:34+01:00",
+     168
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -11639,6 +11662,10 @@
     [
      "2026-12-11T12:07:36+01:00",
      117
+    ],
+    [
+     "2026-12-11T14:07:34+01:00",
+     118
     ]
    ],
    "on_sale": "2026-11-24T20:07:38+01:00",
@@ -20513,14 +20540,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-11T12:07:36+01:00",
-  "jdp": "2026-12-11T12:07:36+01:00",
-  "kolarac": "2026-12-11T12:07:36+01:00",
-  "madlenianum": "2026-12-11T12:07:36+01:00",
-  "madlenianum_tickets": "2026-12-11T12:07:36+01:00",
-  "narodno": "2026-12-11T12:07:36+01:00",
-  "sava_centar": "2026-12-11T12:07:36+01:00",
-  "terazije": "2026-12-11T12:07:36+01:00"
+  "bdp": "2026-12-11T14:07:34+01:00",
+  "jdp": "2026-12-11T14:07:34+01:00",
+  "kolarac": "2026-12-11T14:07:34+01:00",
+  "madlenianum": "2026-12-11T14:07:34+01:00",
+  "madlenianum_tickets": "2026-12-11T14:07:34+01:00",
+  "narodno": "2026-12-11T14:07:34+01:00",
+  "sava_centar": "2026-12-11T14:07:34+01:00",
+  "terazije": "2026-12-11T14:07:34+01:00"
  },
  "season": {
   "live": {
