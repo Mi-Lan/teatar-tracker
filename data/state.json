@@ -846,10 +846,6 @@
    "ever_on_sale": true,
    "first_seen": "2026-09-23T11:31:07+02:00"
   },
-  "narodno:6356": {
-   "ever_on_sale": true,
-   "first_seen": "2026-09-23T11:31:07+02:00"
-  },
   "narodno:6357": {
    "ever_on_sale": true,
    "first_seen": "2026-09-23T11:31:07+02:00"
@@ -1850,19 +1846,18 @@
   },
   "bdp:202612141930-vise-od-igre-1-2-3-deo": {
    "available": null,
-   "buy_url": "https://app.sixtix.com/events/05e417ecc830",
+   "buy_url": "",
    "extra": {
     "guest": false,
     "guest_place": "",
-    "site_ticket_link": "",
-    "sixtix": "05e417ecc830"
+    "site_ticket_link": ""
    },
    "price": "",
    "sales_start": null,
    "source_id": "202612141930-vise-od-igre-1-2-3-deo",
    "stage": "Velika scena \"Olivera i Rade\"",
    "start": "2026-12-14T19:30:00+01:00",
-   "status": "on_sale",
+   "status": "not_on_sale",
    "subtitle": "",
    "title": "Више од игре 1./2./3. део",
    "url": "https://www.bdp.rs/cir/predstave-cir/vishe-od-igre-1-2-3-deo",
@@ -1870,19 +1865,18 @@
   },
   "bdp:202612151930-svaka-ptica-svome-jatu": {
    "available": null,
-   "buy_url": "https://app.sixtix.com/events/8b7880a1ed4a",
+   "buy_url": "",
    "extra": {
     "guest": false,
     "guest_place": "",
-    "site_ticket_link": "https://app.sixtix.rs/iframes/22c6e158",
-    "sixtix": "8b7880a1ed4a"
+    "site_ticket_link": "https://app.sixtix.rs/iframes/22c6e158"
    },
    "price": "",
    "sales_start": null,
    "source_id": "202612151930-svaka-ptica-svome-jatu",
    "stage": "Velika scena \"Olivera i Rade\"",
    "start": "2026-12-15T19:30:00+01:00",
-   "status": "on_sale",
+   "status": "not_on_sale",
    "subtitle": "",
    "title": "Свака птица своме јату",
    "url": "https://www.bdp.rs/cir/predstave-cir/svaka-ptica-svome-jatu",
@@ -2093,16 +2087,17 @@
   },
   "jdp:202612272000-edip": {
    "available": null,
-   "buy_url": "",
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1276",
    "extra": {
-    "label": "Rasprodato"
+    "label": "Manje od 10% slobodnih mesta",
+    "prostorterminid": "1276"
    },
    "price": "",
    "sales_start": null,
    "source_id": "202612272000-edip",
    "stage": "SCENA LJUBA TADIĆ",
    "start": "2026-12-27T20:00:00+01:00",
-   "status": "sold_out",
+   "status": "low",
    "subtitle": "Sofokle",
    "title": "Edip",
    "url": "https://www.jdp.rs/performance/edip/",
@@ -2165,7 +2160,7 @@
    "available": 83,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1188",
    "extra": {
-    "counted_at": "2026-12-12T20:07:34+01:00",
+    "counted_at": "2026-12-12T22:07:31+01:00",
     "genre": "OPERA ZA DECU",
     "shop_id": "1188"
    },
@@ -2217,10 +2212,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:ja-ema-202612151930": {
-   "available": 54,
+   "available": 52,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1168",
    "extra": {
-    "counted_at": "2026-12-12T20:07:34+01:00",
+    "counted_at": "2026-12-12T22:07:31+01:00",
     "genre": "DRAMA",
     "shop_id": "1168"
    },
@@ -2239,7 +2234,7 @@
    "available": 152,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1173",
    "extra": {
-    "counted_at": "2026-12-12T20:07:34+01:00",
+    "counted_at": "2026-12-12T22:07:31+01:00",
     "genre": "BALET",
     "shop_id": "1173"
    },
@@ -2255,10 +2250,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612161930": {
-   "available": 80,
+   "available": 79,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1174",
    "extra": {
-    "counted_at": "2026-12-12T20:07:34+01:00",
+    "counted_at": "2026-12-12T22:07:31+01:00",
     "genre": "BALET",
     "shop_id": "1174"
    },
@@ -2274,10 +2269,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291630": {
-   "available": 140,
+   "available": 142,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-12T20:07:34+01:00",
+    "counted_at": "2026-12-12T22:07:31+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -2293,10 +2288,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291930": {
-   "available": 122,
+   "available": 120,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-12T20:07:34+01:00",
+    "counted_at": "2026-12-12T22:07:31+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -2315,7 +2310,7 @@
    "available": 101,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-12T20:07:34+01:00",
+    "counted_at": "2026-12-12T22:07:31+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -2331,10 +2326,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701091930": {
-   "available": 170,
+   "available": 166,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-12T20:07:34+01:00",
+    "counted_at": "2026-12-12T22:07:31+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -2353,7 +2348,7 @@
    "available": 169,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-12T20:07:34+01:00",
+    "counted_at": "2026-12-12T22:07:31+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -2372,7 +2367,7 @@
    "available": 168,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-12T20:07:34+01:00",
+    "counted_at": "2026-12-12T22:07:31+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -2391,7 +2386,7 @@
    "available": 26,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1197",
    "extra": {
-    "counted_at": "2026-12-12T20:07:34+01:00",
+    "counted_at": "2026-12-12T22:07:31+01:00",
     "genre": "DRAMA",
     "shop_id": "1197",
     "shop_only": true
@@ -2411,7 +2406,7 @@
    "available": 118,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-12T20:07:34+01:00",
+    "counted_at": "2026-12-12T22:07:31+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -2605,23 +2600,6 @@
    "subtitle": "опера Ђоакина Росинија",
    "title": "Пепељуга",
    "url": "https://www.narodnopozoriste.rs/predstave/pepeljuga?m=x5ace85c0e902aee02f0a361c575a0f46",
-   "venue": "narodno"
-  },
-  "narodno:6356": {
-   "available": null,
-   "buy_url": "",
-   "extra": {
-    "repid": "6356"
-   },
-   "price": "",
-   "sales_start": null,
-   "source_id": "6356",
-   "stage": "Велика сцена",
-   "start": "2026-12-12T19:00:00+01:00",
-   "status": "cancelled",
-   "subtitle": "опера Ђоакина Росинија · изводи се на српском језику",
-   "title": "Севиљски берберин",
-   "url": "",
    "venue": "narodno"
   },
   "narodno:6357": {
@@ -3308,7 +3286,7 @@
    "buy_url": "https://tickets.rs/event/tijana_bogicevic_27498",
    "extra": {
     "end_date": "2026-12-17",
-    "event_status": ""
+    "event_status": "Trenutno nedostupno"
    },
    "price": "od 2500 RSD",
    "sales_start": null,
@@ -7900,6 +7878,10 @@
     [
      "2026-12-12T19:59:59+01:00",
      54
+    ],
+    [
+     "2026-12-12T22:07:31+01:00",
+     52
     ]
    ],
    "on_sale": "2026-11-17T19:30:00+01:00",
@@ -9795,6 +9777,10 @@
     [
      "2026-12-12T19:59:59+01:00",
      80
+    ],
+    [
+     "2026-12-12T22:07:31+01:00",
+     79
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -10127,6 +10113,10 @@
     [
      "2026-12-12T19:59:59+01:00",
      140
+    ],
+    [
+     "2026-12-12T22:07:31+01:00",
+     142
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -10551,6 +10541,10 @@
     [
      "2026-12-12T00:07:35+01:00",
      122
+    ],
+    [
+     "2026-12-12T22:07:31+01:00",
+     120
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -10879,6 +10873,10 @@
     [
      "2026-12-12T00:07:35+01:00",
      170
+    ],
+    [
+     "2026-12-12T22:07:31+01:00",
+     166
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -20550,14 +20548,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-12T20:07:34+01:00",
-  "jdp": "2026-12-12T20:07:34+01:00",
-  "kolarac": "2026-12-12T20:07:34+01:00",
-  "madlenianum": "2026-12-12T20:07:34+01:00",
-  "madlenianum_tickets": "2026-12-12T20:07:34+01:00",
-  "narodno": "2026-12-12T20:07:34+01:00",
-  "sava_centar": "2026-12-12T20:07:34+01:00",
-  "terazije": "2026-12-12T20:07:34+01:00"
+  "bdp": "2026-12-12T22:07:31+01:00",
+  "jdp": "2026-12-12T22:07:31+01:00",
+  "kolarac": "2026-12-12T22:07:31+01:00",
+  "madlenianum": "2026-12-12T22:07:31+01:00",
+  "madlenianum_tickets": "2026-12-12T22:07:31+01:00",
+  "narodno": "2026-12-12T22:07:31+01:00",
+  "sava_centar": "2026-12-12T22:07:31+01:00",
+  "terazije": "2026-12-12T22:07:31+01:00"
  },
  "season": {
   "live": {
