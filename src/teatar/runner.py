@@ -60,6 +60,8 @@ def _warning_key(venue: str) -> str:
 
 
 def _health_fail(ctx: Ctx, key: str, error: str) -> None:
+    """Counts a failed check; after `failures_before_alert` in a row, warns the owner (only them: the other
+    recipients get ticket news, not the tracker's own problems)."""
     h = ctx.state.health.setdefault(key, {})
     h["fails"] = h.get("fails", 0) + 1
     h["last_error"] = error[:300]
@@ -68,14 +70,15 @@ def _health_fail(ctx: Ctx, key: str, error: str) -> None:
         h["alerted"] = True
         ctx.tg.send(
             f"⚠️ <b>{ctx.names().get(key, key)}</b> failed {h['fails']} checks in a row "
-            f"(site layout or API may have changed).\n<code>{fmt.escape(h['last_error'])}</code>"
+            f"(site layout or API may have changed).\n<code>{fmt.escape(h['last_error'])}</code>",
+            ctx.tg.chat_id,
         )
 
 
 def _health_ok(ctx: Ctx, key: str) -> None:
     h = ctx.state.health.pop(key, None)
     if h and h.get("alerted"):
-        ctx.tg.send(f"✅ <b>{ctx.names().get(key, key)}</b> is working again.")
+        ctx.tg.send(f"✅ <b>{ctx.names().get(key, key)}</b> is working again.", ctx.tg.chat_id)
 
 
 def scan(ctx: Ctx, keys: set[str] | None = None, include_custom: bool = True, quick: bool = False) -> dict[str, list[Performance]]:

@@ -39,11 +39,13 @@ class FakeTg(Messenger):
     def __init__(self):
         self.recipients = ["42"]
         self.sent: list[str] = []
+        self.to: list[str | None] = []  # chat_id per sent message (None: every recipient)
         self.banners: list[str] = []
         self.inbox: list[dict] = []
 
     def send(self, text, chat_id=None, banner=""):
         self.sent.append(text)
+        self.to.append(chat_id)
         if banner:
             self.banners.append(banner)
 

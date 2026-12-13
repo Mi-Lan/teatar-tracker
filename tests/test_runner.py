@@ -79,6 +79,9 @@ def test_failing_venue_keeps_data_and_warns(make_ctx, clock):
     clock.sleep(900)
     run(ctx, allow_burst=False)
     assert any("working again" in m for m in ctx.tg.sent)
+    # the warning and the all-clear go to the owner only, not to the other recipients
+    health = [to for m, to in zip(ctx.tg.sent, ctx.tg.to) if "failed 3 checks" in m or "working again" in m]
+    assert health == [ctx.tg.chat_id, ctx.tg.chat_id]
 
 
 def test_release_burst_catches_tickets_within_a_minute(make_ctx, clock):

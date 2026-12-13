@@ -79,7 +79,8 @@ Replies come on the next check (within the hour; faster during release bursts).
   page, each date → its tickets, with availability), plays that sell out fast first with 🔥, and a 🌐 link to the
   theatre's site. A date is only ever reported once. (Over Sep–Nov that was about 6 messages a week.)
 - **New dates for a play that sells out fast** (🔥), even a single one, as soon as they're seen (`selling.alert`).
-- Plays on your `/watch` list (back in stock, running low, sold out), and a warning if a site stops responding.
+- Plays on your `/watch` list (back in stock, running low, sold out), and a warning if a site stops responding
+  (the warning goes to `TELEGRAM_CHAT_ID` only, not to the extra chat ids).
 
 The banner goes out as a photo with the message as its caption. Telegram keeps a caption to 1,024 characters, so a
 long release shows the banner with the first plays and continues in a second message. If a picture can't be sent,
@@ -164,7 +165,8 @@ The tests also run on GitHub for every push that touches code or config (`.githu
 ## If something goes wrong
 
 - **A site changes or goes down:** its last data is kept, the other theatres carry on, and after 3 failed checks
-  you get a warning (and an all-clear when it works again).
+  you get a warning (and an all-clear when it works again). Only the owner (`TELEGRAM_CHAT_ID`) gets these;
+  the people in `TELEGRAM_EXTRA_CHAT_IDS[_2]` don't.
 - **A run fails halfway** (Telegram unreachable, a timeout): state is saved after each stage that sends messages,
   and written to a temporary file first, so the next run neither repeats what was already sent nor finds half a
   file. A failed run shows up red under *Actions*, and GitHub emails you about it.
