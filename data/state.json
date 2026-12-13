@@ -2132,7 +2132,7 @@
    "available": 83,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1188",
    "extra": {
-    "counted_at": "2026-12-13T08:56:52+01:00",
+    "counted_at": "2026-12-13T10:07:50+01:00",
     "genre": "OPERA ZA DECU",
     "shop_id": "1188"
    },
@@ -2187,7 +2187,7 @@
    "available": 52,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1168",
    "extra": {
-    "counted_at": "2026-12-13T08:56:52+01:00",
+    "counted_at": "2026-12-13T10:07:50+01:00",
     "genre": "DRAMA",
     "shop_id": "1168"
    },
@@ -2206,7 +2206,7 @@
    "available": 152,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1173",
    "extra": {
-    "counted_at": "2026-12-13T08:56:52+01:00",
+    "counted_at": "2026-12-13T10:07:50+01:00",
     "genre": "BALET",
     "shop_id": "1173"
    },
@@ -2225,7 +2225,7 @@
    "available": 79,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1174",
    "extra": {
-    "counted_at": "2026-12-13T08:56:52+01:00",
+    "counted_at": "2026-12-13T10:07:50+01:00",
     "genre": "BALET",
     "shop_id": "1174"
    },
@@ -2244,7 +2244,7 @@
    "available": 142,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-13T08:56:52+01:00",
+    "counted_at": "2026-12-13T10:07:50+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -2263,7 +2263,7 @@
    "available": 120,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-13T08:56:52+01:00",
+    "counted_at": "2026-12-13T10:07:50+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -2282,7 +2282,7 @@
    "available": 101,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-13T08:56:52+01:00",
+    "counted_at": "2026-12-13T10:07:50+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -2301,7 +2301,7 @@
    "available": 166,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-13T08:56:52+01:00",
+    "counted_at": "2026-12-13T10:07:50+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -2320,7 +2320,7 @@
    "available": 169,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-13T08:56:52+01:00",
+    "counted_at": "2026-12-13T10:07:50+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -2339,7 +2339,7 @@
    "available": 168,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-13T08:56:52+01:00",
+    "counted_at": "2026-12-13T10:07:50+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -2358,7 +2358,7 @@
    "available": 26,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1197",
    "extra": {
-    "counted_at": "2026-12-13T08:56:52+01:00",
+    "counted_at": "2026-12-13T10:07:50+01:00",
     "genre": "DRAMA",
     "shop_id": "1197",
     "shop_only": true
@@ -2378,7 +2378,7 @@
    "available": 117,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-13T08:56:52+01:00",
+    "counted_at": "2026-12-13T10:07:50+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -2501,10 +2501,10 @@
    "venue": "narodno"
   },
   "narodno:6345": {
-   "available": 182,
+   "available": 169,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6345",
    "extra": {
-    "counted_at": "2026-12-12T10:07:41+01:00",
+    "counted_at": "2026-12-13T10:07:35+01:00",
     "repid": "6345",
     "seats": 691
    },
@@ -2520,10 +2520,10 @@
    "venue": "narodno"
   },
   "narodno:6346": {
-   "available": 42,
+   "available": 35,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6346",
    "extra": {
-    "counted_at": "2026-12-12T10:07:42+01:00",
+    "counted_at": "2026-12-13T10:07:35+01:00",
     "repid": "6346",
     "seats": 591
    },
@@ -2556,10 +2556,10 @@
    "venue": "narodno"
   },
   "narodno:6348": {
-   "available": 280,
+   "available": 275,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6348",
    "extra": {
-    "counted_at": "2026-12-12T10:07:42+01:00",
+    "counted_at": "2026-12-13T10:07:36+01:00",
     "repid": "6348",
     "seats": 691
    },
@@ -2575,10 +2575,10 @@
    "venue": "narodno"
   },
   "narodno:6357": {
-   "available": 184,
+   "available": 173,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6357",
    "extra": {
-    "counted_at": "2026-12-12T10:07:36+01:00",
+    "counted_at": "2026-12-13T10:07:29+01:00",
     "repid": "6357",
     "seats": 691
    },
@@ -2594,12 +2594,12 @@
    "venue": "narodno"
   },
   "narodno:6358": {
-   "available": 201,
+   "available": 103,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6358",
    "extra": {
-    "counted_at": "2026-12-12T10:07:36+01:00",
+    "counted_at": "2026-12-13T10:07:29+01:00",
     "repid": "6358",
-    "seats": 691
+    "seats": 437
    },
    "price": "",
    "sales_start": null,
@@ -2630,10 +2630,10 @@
    "venue": "narodno"
   },
   "narodno:6360": {
-   "available": 251,
+   "available": 242,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6360",
    "extra": {
-    "counted_at": "2026-12-12T10:07:38+01:00",
+    "counted_at": "2026-12-13T10:07:31+01:00",
     "repid": "6360",
     "seats": 691
    },
@@ -2700,10 +2700,10 @@
    "venue": "narodno"
   },
   "narodno:6364": {
-   "available": 56,
+   "available": 44,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6364",
    "extra": {
-    "counted_at": "2026-12-12T10:07:38+01:00",
+    "counted_at": "2026-12-13T10:07:32+01:00",
     "repid": "6364",
     "seats": 691
    },
@@ -2787,10 +2787,10 @@
    "venue": "narodno"
   },
   "narodno:6481": {
-   "available": 53,
+   "available": 51,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6481",
    "extra": {
-    "counted_at": "2026-12-12T10:07:36+01:00",
+    "counted_at": "2026-12-13T10:07:30+01:00",
     "repid": "6481",
     "seats": 691
    },
@@ -2806,10 +2806,10 @@
    "venue": "narodno"
   },
   "narodno:6482": {
-   "available": 16,
+   "available": 9,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6482",
    "extra": {
-    "counted_at": "2026-12-12T10:07:37+01:00",
+    "counted_at": "2026-12-13T10:07:30+01:00",
     "repid": "6482",
     "seats": 254
    },
@@ -2825,12 +2825,12 @@
    "venue": "narodno"
   },
   "narodno:6483": {
-   "available": 94,
+   "available": 8,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6483",
    "extra": {
-    "counted_at": "2026-12-12T10:07:39+01:00",
+    "counted_at": "2026-12-13T10:07:32+01:00",
     "repid": "6483",
-    "seats": 691
+    "seats": 113
    },
    "price": "",
    "sales_start": null,
@@ -2949,7 +2949,7 @@
    "available": 141,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6494",
    "extra": {
-    "counted_at": "2026-12-12T10:07:39+01:00",
+    "counted_at": "2026-12-13T10:07:32+01:00",
     "repid": "6494",
     "seats": 323
    },
@@ -2982,10 +2982,10 @@
    "venue": "narodno"
   },
   "narodno:6496": {
-   "available": 122,
+   "available": 117,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6496",
    "extra": {
-    "counted_at": "2026-12-12T10:07:39+01:00",
+    "counted_at": "2026-12-13T10:07:33+01:00",
     "repid": "6496",
     "seats": 323
    },
@@ -3004,7 +3004,7 @@
    "available": 134,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6497",
    "extra": {
-    "counted_at": "2026-12-12T10:07:40+01:00",
+    "counted_at": "2026-12-13T10:07:33+01:00",
     "repid": "6497",
     "seats": 323
    },
@@ -3020,10 +3020,10 @@
    "venue": "narodno"
   },
   "narodno:6498": {
-   "available": 22,
+   "available": 17,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6498",
    "extra": {
-    "counted_at": "2026-12-12T10:07:40+01:00",
+    "counted_at": "2026-12-13T10:07:34+01:00",
     "repid": "6498",
     "seats": 323
    },
@@ -3824,7 +3824,7 @@
    "source_id": "1301",
    "stage": "Велика сцена",
    "start": "2026-12-16T19:30:00+01:00",
-   "status": "low",
+   "status": "sold_out",
    "subtitle": "Мјузикл у режији Југа Радивојевића",
    "title": "СА ДРУГЕ СТРАНЕ ЈАСТУКА",
    "url": "https://pozoristeterazije.com/predstave/Sa druge strane jastuka",
@@ -12476,6 +12476,10 @@
     [
      "2026-12-12T10:07:41+01:00",
      182
+    ],
+    [
+     "2026-12-13T10:07:35+01:00",
+     169
     ]
    ],
    "seats": 691,
@@ -12620,6 +12624,10 @@
     [
      "2026-12-12T10:07:42+01:00",
      42
+    ],
+    [
+     "2026-12-13T10:07:35+01:00",
+     35
     ]
    ],
    "low": "2026-12-09T10:07:53+01:00",
@@ -12859,6 +12867,10 @@
     [
      "2026-12-12T10:07:42+01:00",
      280
+    ],
+    [
+     "2026-12-13T10:07:36+01:00",
+     275
     ]
    ],
    "seats": 691,
@@ -13870,6 +13882,10 @@
     [
      "2026-12-12T10:07:36+01:00",
      184
+    ],
+    [
+     "2026-12-13T10:07:29+01:00",
+     173
     ]
    ],
    "seats": 691,
@@ -14014,9 +14030,13 @@
     [
      "2026-12-12T10:07:36+01:00",
      201
+    ],
+    [
+     "2026-12-13T10:07:29+01:00",
+     103
     ]
    ],
-   "seats": 691,
+   "seats": 437,
    "start": "2026-12-17T19:00:00+01:00",
    "title": "Пепељуга",
    "venue": "narodno"
@@ -14248,6 +14268,10 @@
     [
      "2026-12-12T10:07:38+01:00",
      251
+    ],
+    [
+     "2026-12-13T10:07:31+01:00",
+     242
     ]
    ],
    "seats": 691,
@@ -14634,6 +14658,10 @@
     [
      "2026-12-12T10:07:38+01:00",
      56
+    ],
+    [
+     "2026-12-13T10:07:32+01:00",
+     44
     ]
    ],
    "low": "2026-12-11T10:07:51+01:00",
@@ -17913,6 +17941,10 @@
     [
      "2026-12-12T10:07:36+01:00",
      53
+    ],
+    [
+     "2026-12-13T10:07:30+01:00",
+     51
     ]
    ],
    "low": "2026-12-11T10:07:51+01:00",
@@ -18015,6 +18047,10 @@
     [
      "2026-12-12T10:07:37+01:00",
      16
+    ],
+    [
+     "2026-12-13T10:07:30+01:00",
+     9
     ]
    ],
    "low": "2026-12-07T10:07:49+01:00",
@@ -18117,11 +18153,15 @@
     [
      "2026-12-12T10:07:39+01:00",
      94
+    ],
+    [
+     "2026-12-13T10:07:32+01:00",
+     8
     ]
    ],
    "low": "2026-12-12T14:07:34+01:00",
    "on_sale": "2026-11-20T11:07:52+01:00",
-   "seats": 691,
+   "seats": 113,
    "start": "2026-12-27T19:30:00+01:00",
    "title": "Рат и мир",
    "venue": "narodno"
@@ -19044,6 +19084,10 @@
     [
      "2026-12-12T10:07:39+01:00",
      141
+    ],
+    [
+     "2026-12-13T10:07:32+01:00",
+     141
     ]
    ],
    "on_sale": "2026-11-20T11:07:52+01:00",
@@ -19145,6 +19189,10 @@
     [
      "2026-12-12T10:07:39+01:00",
      122
+    ],
+    [
+     "2026-12-13T10:07:33+01:00",
+     117
     ]
    ],
    "on_sale": "2026-11-20T11:07:52+01:00",
@@ -19245,6 +19293,10 @@
     ],
     [
      "2026-12-12T10:07:40+01:00",
+     134
+    ],
+    [
+     "2026-12-13T10:07:33+01:00",
      134
     ]
    ],
@@ -19347,6 +19399,10 @@
     [
      "2026-12-12T10:07:40+01:00",
      22
+    ],
+    [
+     "2026-12-13T10:07:34+01:00",
+     17
     ]
    ],
    "low": "2026-12-08T10:07:45+01:00",
@@ -20432,6 +20488,7 @@
   "terazije:1301": {
    "low": "2026-11-30T20:07:33+01:00",
    "on_sale": "2026-11-27T00:07:40+01:00",
+   "sold_out": "2026-12-13T10:07:50+01:00",
    "start": "2026-12-16T19:30:00+01:00",
    "title": "СА ДРУГЕ СТРАНЕ ЈАСТУКА",
    "venue": "terazije"
@@ -20519,14 +20576,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-13T08:56:52+01:00",
-  "jdp": "2026-12-13T08:56:52+01:00",
-  "kolarac": "2026-12-13T08:56:52+01:00",
-  "madlenianum": "2026-12-13T08:56:52+01:00",
-  "madlenianum_tickets": "2026-12-13T08:56:52+01:00",
-  "narodno": "2026-12-13T08:56:52+01:00",
-  "sava_centar": "2026-12-13T08:56:52+01:00",
-  "terazije": "2026-12-13T08:56:52+01:00"
+  "bdp": "2026-12-13T10:07:50+01:00",
+  "jdp": "2026-12-13T10:07:50+01:00",
+  "kolarac": "2026-12-13T10:07:50+01:00",
+  "madlenianum": "2026-12-13T10:07:50+01:00",
+  "madlenianum_tickets": "2026-12-13T10:07:50+01:00",
+  "narodno": "2026-12-13T10:07:50+01:00",
+  "sava_centar": "2026-12-13T10:07:50+01:00",
+  "terazije": "2026-12-13T10:07:50+01:00"
  },
  "season": {
   "live": {
