@@ -1,11 +1,5 @@
 {
- "health": {
-  "jdp": {
-   "alerted": true,
-   "fails": 3,
-   "last_error": "returned 0 performances"
-  }
- },
+ "health": {},
  "initialized": true,
  "known_titles": {
   "bdp": [
@@ -2102,7 +2096,7 @@
    "available": 83,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1188",
    "extra": {
-    "counted_at": "2026-12-15T06:07:43+01:00",
+    "counted_at": "2026-12-15T08:07:37+01:00",
     "genre": "OPERA ZA DECU",
     "shop_id": "1188"
    },
@@ -2176,7 +2170,7 @@
    "available": 150,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1173",
    "extra": {
-    "counted_at": "2026-12-15T06:07:43+01:00",
+    "counted_at": "2026-12-15T08:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1173"
    },
@@ -2195,7 +2189,7 @@
    "available": 66,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1174",
    "extra": {
-    "counted_at": "2026-12-15T06:07:43+01:00",
+    "counted_at": "2026-12-15T08:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1174"
    },
@@ -2214,7 +2208,7 @@
    "available": 129,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-15T06:07:43+01:00",
+    "counted_at": "2026-12-15T08:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -2233,7 +2227,7 @@
    "available": 116,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-15T06:07:43+01:00",
+    "counted_at": "2026-12-15T08:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -2252,7 +2246,7 @@
    "available": 99,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-15T06:07:43+01:00",
+    "counted_at": "2026-12-15T08:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -2271,7 +2265,7 @@
    "available": 157,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-15T06:07:43+01:00",
+    "counted_at": "2026-12-15T08:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -2290,7 +2284,7 @@
    "available": 165,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-15T06:07:43+01:00",
+    "counted_at": "2026-12-15T08:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -2309,7 +2303,7 @@
    "available": 168,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-15T06:07:43+01:00",
+    "counted_at": "2026-12-15T08:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -2328,7 +2322,7 @@
    "available": 111,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1200",
    "extra": {
-    "counted_at": "2026-12-15T06:07:43+01:00",
+    "counted_at": "2026-12-15T08:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1200"
    },
@@ -2347,7 +2341,7 @@
    "available": 44,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1201",
    "extra": {
-    "counted_at": "2026-12-15T06:07:43+01:00",
+    "counted_at": "2026-12-15T08:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1201"
    },
@@ -2366,7 +2360,7 @@
    "available": 26,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1197",
    "extra": {
-    "counted_at": "2026-12-15T06:07:43+01:00",
+    "counted_at": "2026-12-15T08:07:37+01:00",
     "genre": "DRAMA",
     "shop_id": "1197",
     "shop_only": true
@@ -2386,7 +2380,7 @@
    "available": 117,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-15T06:07:43+01:00",
+    "counted_at": "2026-12-15T08:07:37+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -3763,7 +3757,7 @@
    "source_id": "1303",
    "stage": "Велика сцена",
    "start": "2026-12-18T19:30:00+01:00",
-   "status": "sold_out",
+   "status": "low",
    "subtitle": "Mјузикл у режији Југа Радивојевића",
    "title": "MAMMA MIA!",
    "url": "https://pozoristeterazije.com/predstave/mamma-mia/",
@@ -20862,14 +20856,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-15T06:07:43+01:00",
-  "jdp": "2026-12-15T00:07:33+01:00",
-  "kolarac": "2026-12-15T06:07:43+01:00",
-  "madlenianum": "2026-12-15T06:07:43+01:00",
-  "madlenianum_tickets": "2026-12-15T06:07:43+01:00",
-  "narodno": "2026-12-15T06:07:43+01:00",
-  "sava_centar": "2026-12-15T06:07:43+01:00",
-  "terazije": "2026-12-15T06:07:43+01:00"
+  "bdp": "2026-12-15T08:07:37+01:00",
+  "jdp": "2026-12-15T08:07:37+01:00",
+  "kolarac": "2026-12-15T08:07:37+01:00",
+  "madlenianum": "2026-12-15T08:07:37+01:00",
+  "madlenianum_tickets": "2026-12-15T08:07:37+01:00",
+  "narodno": "2026-12-15T08:07:37+01:00",
+  "sava_centar": "2026-12-15T08:07:37+01:00",
+  "terazije": "2026-12-15T08:07:37+01:00"
  },
  "season": {
   "live": {
