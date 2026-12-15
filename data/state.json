@@ -1152,6 +1152,10 @@
    "ever_on_sale": true,
    "first_seen": "2026-09-23T11:27:59+02:00"
   },
+  "sava_centar:25049": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-15T12:07:37+01:00"
+  },
   "sava_centar:25483": {
    "ever_on_sale": true,
    "first_seen": "2026-09-23T11:27:59+02:00"
@@ -1207,6 +1211,10 @@
   "sava_centar:27304": {
    "ever_on_sale": true,
    "first_seen": "2026-10-30T15:01:05+01:00"
+  },
+  "sava_centar:27306": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-15T12:07:37+01:00"
   },
   "sava_centar:27314": {
    "ever_on_sale": true,
@@ -1633,6 +1641,8 @@
   "new_date:narodno:6496": "2026-11-19T22:07:42+01:00",
   "new_date:narodno:6497": "2026-11-19T22:07:42+01:00",
   "new_date:narodno:6498": "2026-11-19T22:07:42+01:00",
+  "new_date:sava_centar:25049": "2026-12-15T12:07:37+01:00",
+  "new_date:sava_centar:27306": "2026-12-15T12:07:37+01:00",
   "new_date:sava_centar:27853": "2026-10-29T17:02:02+01:00",
   "new_date:sava_centar:28224": "2026-11-12T16:07:45+01:00",
   "new_date:sava_centar:28234": "2026-11-10T16:07:41+01:00",
@@ -2096,7 +2106,7 @@
    "available": 83,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1188",
    "extra": {
-    "counted_at": "2026-12-15T10:07:31+01:00",
+    "counted_at": "2026-12-15T12:07:37+01:00",
     "genre": "OPERA ZA DECU",
     "shop_id": "1188"
    },
@@ -2170,7 +2180,7 @@
    "available": 150,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1173",
    "extra": {
-    "counted_at": "2026-12-15T10:07:31+01:00",
+    "counted_at": "2026-12-15T12:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1173"
    },
@@ -2189,7 +2199,7 @@
    "available": 66,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1174",
    "extra": {
-    "counted_at": "2026-12-15T10:07:31+01:00",
+    "counted_at": "2026-12-15T12:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1174"
    },
@@ -2208,7 +2218,7 @@
    "available": 129,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-15T10:07:31+01:00",
+    "counted_at": "2026-12-15T12:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -2227,7 +2237,7 @@
    "available": 116,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-15T10:07:31+01:00",
+    "counted_at": "2026-12-15T12:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -2246,7 +2256,7 @@
    "available": 99,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-15T10:07:31+01:00",
+    "counted_at": "2026-12-15T12:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -2262,10 +2272,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701091930": {
-   "available": 157,
+   "available": 154,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-15T10:07:31+01:00",
+    "counted_at": "2026-12-15T12:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -2281,10 +2291,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701241630": {
-   "available": 165,
+   "available": 162,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-15T10:07:31+01:00",
+    "counted_at": "2026-12-15T12:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -2303,7 +2313,7 @@
    "available": 168,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-15T10:07:31+01:00",
+    "counted_at": "2026-12-15T12:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -2319,10 +2329,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-3-202612211600": {
-   "available": 110,
+   "available": 108,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1200",
    "extra": {
-    "counted_at": "2026-12-15T10:07:31+01:00",
+    "counted_at": "2026-12-15T12:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1200"
    },
@@ -2338,10 +2348,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-3-202612211930": {
-   "available": 44,
+   "available": 36,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1201",
    "extra": {
-    "counted_at": "2026-12-15T10:07:31+01:00",
+    "counted_at": "2026-12-15T12:07:37+01:00",
     "genre": "BALET",
     "shop_id": "1201"
    },
@@ -2360,7 +2370,7 @@
    "available": 26,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1197",
    "extra": {
-    "counted_at": "2026-12-15T10:07:31+01:00",
+    "counted_at": "2026-12-15T12:07:37+01:00",
     "genre": "DRAMA",
     "shop_id": "1197",
     "shop_only": true
@@ -2380,7 +2390,7 @@
    "available": 117,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-15T10:07:31+01:00",
+    "counted_at": "2026-12-15T12:07:37+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -2845,17 +2855,19 @@
    "venue": "narodno"
   },
   "narodno:6492": {
-   "available": null,
-   "buy_url": "",
+   "available": 2,
+   "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6492",
    "extra": {
-    "repid": "6492"
+    "counted_at": "2026-12-15T12:07:22+01:00",
+    "repid": "6492",
+    "seats": 194
    },
    "price": "",
    "sales_start": null,
    "source_id": "6492",
    "stage": "Сцена „Раша Плаовић”",
    "start": "2026-12-17T20:30:00+01:00",
-   "status": "sold_out",
+   "status": "low",
    "subtitle": "комедија Бранислава Нушића",
    "title": "Сумњиво лице",
    "url": "https://www.narodnopozoriste.rs/predstave/sumnjivo-lice-4?m=x9b66afe7feef6bd39b4a0bc85242b129",
@@ -3043,18 +3055,36 @@
    "url": "https://tickets.rs/event/rock_simphony_26086",
    "venue": "sava_centar"
   },
+  "sava_centar:25049": {
+   "available": null,
+   "buy_url": "https://tickets.rs/event/zeljko_samardzic_26455",
+   "extra": {
+    "end_date": "2027-01-29",
+    "event_status": ""
+   },
+   "price": "od 2900 RSD",
+   "sales_start": null,
+   "source_id": "25049",
+   "stage": "Plava dvorana",
+   "start": "2027-01-29T20:00:00+01:00",
+   "status": "on_sale",
+   "subtitle": "",
+   "title": "ŽELJKO SAMARDŽIĆ",
+   "url": "https://tickets.rs/event/zeljko_samardzic_26455",
+   "venue": "sava_centar"
+  },
   "sava_centar:25483": {
    "available": null,
    "buy_url": "https://tickets.rs/event/boban_rajovic_26898",
    "extra": {
-    "end_date": "2026-12-16",
+    "end_date": "2027-02-11",
     "event_status": ""
    },
    "price": "od 2800 RSD",
    "sales_start": null,
    "source_id": "25483",
    "stage": "",
-   "start": "2026-12-16T20:00:00+01:00",
+   "start": "2027-02-11T20:00:00+01:00",
    "status": "on_sale",
    "subtitle": "",
    "title": "BOBAN RAJOVIĆ",
@@ -3293,6 +3323,24 @@
    "subtitle": "",
    "title": "Notre-Dame de Paris",
    "url": "https://tickets.rs/event/notredame_de_paris_28750",
+   "venue": "sava_centar"
+  },
+  "sava_centar:27306": {
+   "available": null,
+   "buy_url": "https://tickets.rs/event/zeljko_samardzic_28753",
+   "extra": {
+    "end_date": "2027-01-30",
+    "event_status": ""
+   },
+   "price": "od 2900 RSD",
+   "sales_start": null,
+   "source_id": "27306",
+   "stage": "Plava dvorana",
+   "start": "2027-01-30T20:00:00+01:00",
+   "status": "on_sale",
+   "subtitle": "",
+   "title": "ŽELJKO SAMARDŽIĆ",
+   "url": "https://tickets.rs/event/zeljko_samardzic_28753",
    "venue": "sava_centar"
   },
   "sava_centar:27314": {
@@ -4505,6 +4553,18 @@
    "month": "2027-02",
    "new": 1,
    "on_sale": 1,
+   "opened": 0,
+   "unknown": 0,
+   "venue": "sava_centar"
+  },
+  {
+   "after": "2026-12-15T10:07:31+01:00",
+   "buyable": 4,
+   "by": "2026-12-15T12:07:37+01:00",
+   "listed": 4,
+   "month": "2027-01",
+   "new": 2,
+   "on_sale": 2,
    "opened": 0,
    "unknown": 0,
    "venue": "sava_centar"
@@ -10930,6 +10990,10 @@
     [
      "2026-12-15T00:07:33+01:00",
      157
+    ],
+    [
+     "2026-12-15T12:07:37+01:00",
+     154
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -11106,6 +11170,10 @@
     [
      "2026-12-15T00:07:33+01:00",
      165
+    ],
+    [
+     "2026-12-15T12:07:37+01:00",
+     162
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -11338,6 +11406,10 @@
     [
      "2026-12-15T09:33:47+01:00",
      110
+    ],
+    [
+     "2026-12-15T12:07:37+01:00",
+     108
     ]
    ],
    "on_sale": "2026-12-14T12:02:40+01:00",
@@ -11370,6 +11442,10 @@
     [
      "2026-12-15T00:07:33+01:00",
      44
+    ],
+    [
+     "2026-12-15T12:07:37+01:00",
+     36
     ]
    ],
    "on_sale": "2026-12-14T12:02:40+01:00",
@@ -19291,11 +19367,15 @@
     [
      "2026-12-07T10:07:28+01:00",
      1
+    ],
+    [
+     "2026-12-15T12:07:22+01:00",
+     2
     ]
    ],
    "low": "2026-12-01T10:07:54+01:00",
    "on_sale": "2026-11-20T11:07:52+01:00",
-   "seats": 129,
+   "seats": 194,
    "sold_out": "2026-12-07T14:07:46+01:00",
    "start": "2026-12-17T20:30:00+01:00",
    "title": "Сумњиво лице",
@@ -19848,7 +19928,7 @@
    "venue": "sava_centar"
   },
   "sava_centar:25049": {
-   "start": "2026-12-12T20:00:00+01:00",
+   "start": "2027-01-29T20:00:00+01:00",
    "title": "ŽELJKO SAMARDŽIĆ",
    "venue": "sava_centar"
   },
@@ -19868,7 +19948,7 @@
    "venue": "sava_centar"
   },
   "sava_centar:25483": {
-   "start": "2026-12-16T20:00:00+01:00",
+   "start": "2027-02-11T20:00:00+01:00",
    "title": "BOBAN RAJOVIĆ",
    "venue": "sava_centar"
   },
@@ -20284,7 +20364,7 @@
   },
   "sava_centar:27306": {
    "on_sale": "2026-09-30T15:35:23+02:00",
-   "start": "2026-12-14T20:00:00+01:00",
+   "start": "2027-01-30T20:00:00+01:00",
    "title": "ŽELJKO SAMARDŽIĆ",
    "venue": "sava_centar"
   },
@@ -20924,14 +21004,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-15T10:07:31+01:00",
-  "jdp": "2026-12-15T10:07:31+01:00",
-  "kolarac": "2026-12-15T10:07:31+01:00",
-  "madlenianum": "2026-12-15T10:07:31+01:00",
-  "madlenianum_tickets": "2026-12-15T10:07:31+01:00",
-  "narodno": "2026-12-15T10:07:31+01:00",
-  "sava_centar": "2026-12-15T10:07:31+01:00",
-  "terazije": "2026-12-15T10:07:31+01:00"
+  "bdp": "2026-12-15T12:07:37+01:00",
+  "jdp": "2026-12-15T12:07:37+01:00",
+  "kolarac": "2026-12-15T12:07:37+01:00",
+  "madlenianum": "2026-12-15T12:07:37+01:00",
+  "madlenianum_tickets": "2026-12-15T12:07:37+01:00",
+  "narodno": "2026-12-15T12:07:37+01:00",
+  "sava_centar": "2026-12-15T12:07:37+01:00",
+  "terazije": "2026-12-15T12:07:37+01:00"
  },
  "season": {
   "live": {
@@ -20969,6 +21049,10 @@
    "madlenianum_tickets": {
     "after": "2026-12-02T10:07:58+01:00",
     "by": "2026-12-02T12:07:38+01:00"
+   },
+   "sava_centar": {
+    "after": "2026-12-15T10:07:31+01:00",
+    "by": "2026-12-15T12:07:37+01:00"
    }
   },
   "reported": {}
