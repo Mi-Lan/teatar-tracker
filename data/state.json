@@ -2102,7 +2102,7 @@
    "available": 83,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1188",
    "extra": {
-    "counted_at": "2026-12-15T20:07:38+01:00",
+    "counted_at": "2026-12-15T22:07:35+01:00",
     "genre": "OPERA ZA DECU",
     "shop_id": "1188"
    },
@@ -2154,10 +2154,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612161630": {
-   "available": 149,
+   "available": 147,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1173",
    "extra": {
-    "counted_at": "2026-12-15T20:07:38+01:00",
+    "counted_at": "2026-12-15T22:07:35+01:00",
     "genre": "BALET",
     "shop_id": "1173"
    },
@@ -2173,10 +2173,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612161930": {
-   "available": 60,
+   "available": 62,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1174",
    "extra": {
-    "counted_at": "2026-12-15T20:07:38+01:00",
+    "counted_at": "2026-12-15T22:07:35+01:00",
     "genre": "BALET",
     "shop_id": "1174"
    },
@@ -2192,10 +2192,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291630": {
-   "available": 122,
+   "available": 120,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-15T20:07:38+01:00",
+    "counted_at": "2026-12-15T22:07:35+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -2211,10 +2211,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291930": {
-   "available": 106,
+   "available": 108,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-15T20:07:38+01:00",
+    "counted_at": "2026-12-15T22:07:35+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -2233,7 +2233,7 @@
    "available": 95,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-15T20:07:38+01:00",
+    "counted_at": "2026-12-15T22:07:35+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -2252,7 +2252,7 @@
    "available": 157,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-15T20:07:38+01:00",
+    "counted_at": "2026-12-15T22:07:35+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -2271,7 +2271,7 @@
    "available": 165,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-15T20:07:38+01:00",
+    "counted_at": "2026-12-15T22:07:35+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -2290,7 +2290,7 @@
    "available": 166,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-15T20:07:38+01:00",
+    "counted_at": "2026-12-15T22:07:35+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -2306,10 +2306,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-3-202612211600": {
-   "available": 108,
+   "available": 107,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1200",
    "extra": {
-    "counted_at": "2026-12-15T20:07:38+01:00",
+    "counted_at": "2026-12-15T22:07:35+01:00",
     "genre": "BALET",
     "shop_id": "1200"
    },
@@ -2328,7 +2328,7 @@
    "available": 31,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1201",
    "extra": {
-    "counted_at": "2026-12-15T20:07:38+01:00",
+    "counted_at": "2026-12-15T22:07:35+01:00",
     "genre": "BALET",
     "shop_id": "1201"
    },
@@ -2347,7 +2347,7 @@
    "available": 26,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1197",
    "extra": {
-    "counted_at": "2026-12-15T20:07:38+01:00",
+    "counted_at": "2026-12-15T22:07:35+01:00",
     "genre": "DRAMA",
     "shop_id": "1197",
     "shop_only": true
@@ -2367,7 +2367,7 @@
    "available": 117,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-15T20:07:38+01:00",
+    "counted_at": "2026-12-15T22:07:35+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -3927,24 +3927,6 @@
    "status": "sold_out",
    "subtitle": "П. И. Чајковски - Кореограф Владимир Логунов",
    "title": "Новогодишнја представа - КРЦКО ОРАШЧИЋ",
-   "url": "https://pozoristeterazije.com/repertoar/",
-   "venue": "terazije"
-  },
-  "terazije:1312": {
-   "available": null,
-   "buy_url": "https://bilet.pozoristeterazije.com/scena.php?prostorterminid=1312",
-   "extra": {
-    "box_office_only": true,
-    "prostorterminid": "1312"
-   },
-   "price": "",
-   "sales_start": null,
-   "source_id": "1312",
-   "stage": "Велика сцена",
-   "start": "2026-12-15T19:00:00+01:00",
-   "status": "cancelled",
-   "subtitle": "The international Belgrade singers",
-   "title": "WINTER LIGHT",
    "url": "https://pozoristeterazije.com/repertoar/",
    "venue": "terazije"
   }
@@ -9325,6 +9307,10 @@
     [
      "2026-12-15T20:07:38+01:00",
      149
+    ],
+    [
+     "2026-12-15T22:07:35+01:00",
+     147
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -9785,6 +9771,10 @@
     [
      "2026-12-15T20:07:38+01:00",
      60
+    ],
+    [
+     "2026-12-15T22:07:35+01:00",
+     62
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -10161,6 +10151,10 @@
     [
      "2026-12-15T20:07:38+01:00",
      122
+    ],
+    [
+     "2026-12-15T22:07:35+01:00",
+     120
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -10637,6 +10631,10 @@
     [
      "2026-12-15T20:07:38+01:00",
      106
+    ],
+    [
+     "2026-12-15T22:07:35+01:00",
+     108
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -11441,6 +11439,10 @@
     [
      "2026-12-15T12:07:37+01:00",
      108
+    ],
+    [
+     "2026-12-15T22:07:35+01:00",
+     107
     ]
    ],
    "on_sale": "2026-12-14T12:02:40+01:00",
@@ -21043,14 +21045,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-15T20:07:38+01:00",
-  "jdp": "2026-12-15T20:07:38+01:00",
-  "kolarac": "2026-12-15T20:07:38+01:00",
-  "madlenianum": "2026-12-15T20:07:38+01:00",
-  "madlenianum_tickets": "2026-12-15T20:07:38+01:00",
-  "narodno": "2026-12-15T20:07:38+01:00",
-  "sava_centar": "2026-12-15T20:07:38+01:00",
-  "terazije": "2026-12-15T20:07:38+01:00"
+  "bdp": "2026-12-15T22:07:35+01:00",
+  "jdp": "2026-12-15T22:07:35+01:00",
+  "kolarac": "2026-12-15T22:07:35+01:00",
+  "madlenianum": "2026-12-15T22:07:35+01:00",
+  "madlenianum_tickets": "2026-12-15T22:07:35+01:00",
+  "narodno": "2026-12-15T22:07:35+01:00",
+  "sava_centar": "2026-12-15T22:07:35+01:00",
+  "terazije": "2026-12-15T22:07:35+01:00"
  },
  "season": {
   "live": {
