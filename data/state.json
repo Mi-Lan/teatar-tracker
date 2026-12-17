@@ -1,5 +1,10 @@
 {
- "health": {},
+ "health": {
+  "jdp": {
+   "fails": 1,
+   "last_error": "returned 0 performances"
+  }
+ },
  "initialized": true,
  "known_titles": {
   "bdp": [
@@ -2073,7 +2078,7 @@
    "available": 81,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1188",
    "extra": {
-    "counted_at": "2026-12-17T10:37:34+01:00",
+    "counted_at": "2026-12-17T12:07:38+01:00",
     "genre": "OPERA ZA DECU",
     "shop_id": "1188"
    },
@@ -2128,7 +2133,7 @@
    "available": 96,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-17T10:37:34+01:00",
+    "counted_at": "2026-12-17T12:07:38+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -2147,7 +2152,7 @@
    "available": 108,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-17T10:37:34+01:00",
+    "counted_at": "2026-12-17T12:07:38+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -2166,7 +2171,7 @@
    "available": 95,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-17T10:37:34+01:00",
+    "counted_at": "2026-12-17T12:07:38+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -2185,7 +2190,7 @@
    "available": 154,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-17T10:37:34+01:00",
+    "counted_at": "2026-12-17T12:07:38+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -2204,7 +2209,7 @@
    "available": 204,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-17T10:37:34+01:00",
+    "counted_at": "2026-12-17T12:07:38+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -2223,7 +2228,7 @@
    "available": 192,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-17T10:37:34+01:00",
+    "counted_at": "2026-12-17T12:07:38+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -2239,10 +2244,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-3-202612211600": {
-   "available": 92,
+   "available": 89,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1200",
    "extra": {
-    "counted_at": "2026-12-17T10:37:34+01:00",
+    "counted_at": "2026-12-17T12:07:38+01:00",
     "genre": "BALET",
     "shop_id": "1200"
    },
@@ -2258,10 +2263,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-3-202612211930": {
-   "available": 41,
+   "available": 39,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1201",
    "extra": {
-    "counted_at": "2026-12-17T10:37:34+01:00",
+    "counted_at": "2026-12-17T12:07:38+01:00",
     "genre": "BALET",
     "shop_id": "1201"
    },
@@ -2280,7 +2285,7 @@
    "available": 26,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1197",
    "extra": {
-    "counted_at": "2026-12-17T10:37:34+01:00",
+    "counted_at": "2026-12-17T12:07:38+01:00",
     "genre": "DRAMA",
     "shop_id": "1197",
     "shop_only": true
@@ -2300,7 +2305,7 @@
    "available": 117,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-17T10:37:34+01:00",
+    "counted_at": "2026-12-17T12:07:38+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -11553,6 +11558,10 @@
     [
      "2026-12-17T00:07:45+01:00",
      92
+    ],
+    [
+     "2026-12-17T12:07:38+01:00",
+     89
     ]
    ],
    "on_sale": "2026-12-14T12:02:40+01:00",
@@ -11625,6 +11634,10 @@
     [
      "2026-12-17T10:37:34+01:00",
      41
+    ],
+    [
+     "2026-12-17T12:07:38+01:00",
+     39
     ]
    ],
    "on_sale": "2026-12-14T12:02:40+01:00",
@@ -21363,14 +21376,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-17T10:37:34+01:00",
+  "bdp": "2026-12-17T12:07:38+01:00",
   "jdp": "2026-12-17T10:37:34+01:00",
-  "kolarac": "2026-12-17T10:37:34+01:00",
-  "madlenianum": "2026-12-17T10:37:34+01:00",
-  "madlenianum_tickets": "2026-12-17T10:37:34+01:00",
-  "narodno": "2026-12-17T10:37:34+01:00",
-  "sava_centar": "2026-12-17T10:37:34+01:00",
-  "terazije": "2026-12-17T10:37:34+01:00"
+  "kolarac": "2026-12-17T12:07:38+01:00",
+  "madlenianum": "2026-12-17T12:07:38+01:00",
+  "madlenianum_tickets": "2026-12-17T12:07:38+01:00",
+  "narodno": "2026-12-17T12:07:38+01:00",
+  "sava_centar": "2026-12-17T12:07:38+01:00",
+  "terazije": "2026-12-17T12:07:38+01:00"
  },
  "season": {
   "live": {
