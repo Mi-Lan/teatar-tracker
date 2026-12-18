@@ -76,9 +76,11 @@
    "carmen suite bolero",
    "crvenkapa vuk i deda mraz",
    "cvrcak i mrav",
+   "da krenemo ispocetka",
    "evita",
    "feliks i doris",
    "godisnji koncert laureat",
+   "gordost i predrasude",
    "gospodin u cizmama od dima",
    "international kids ballet festival",
    "ivica i marica",
@@ -611,6 +613,10 @@
    "ever_on_sale": true,
    "first_seen": "2026-11-24T20:07:38+01:00"
   },
+  "madlenianum:da-krenemo-ispocetka-202701211930": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-18T16:07:41+01:00"
+  },
   "madlenianum:evita-202611281930": {
    "ever_on_sale": true,
    "first_seen": "2026-11-17T12:07:53+01:00"
@@ -619,13 +625,25 @@
    "ever_on_sale": true,
    "first_seen": "2026-11-17T19:30:00+01:00"
   },
+  "madlenianum:evita-202701261930": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-18T16:07:41+01:00"
+  },
   "madlenianum:feliks-i-doris-202612102000": {
    "ever_on_sale": true,
    "first_seen": "2026-11-24T20:07:38+01:00"
   },
+  "madlenianum:feliks-i-doris-202701112000": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-18T16:07:41+01:00"
+  },
   "madlenianum:godisnji-koncert-laureat-202612252000": {
    "ever_on_sale": true,
    "first_seen": "2026-12-08T12:07:38+01:00"
+  },
+  "madlenianum:gordost-i-predrasude-202701191930": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-18T16:07:41+01:00"
   },
   "madlenianum:gospodin-u-cizmama-od-dima-202612171930": {
    "ever_on_sale": true,
@@ -638,6 +656,10 @@
   "madlenianum:ja-ema-202612151930": {
    "ever_on_sale": true,
    "first_seen": "2026-11-17T19:30:00+01:00"
+  },
+  "madlenianum:ja-ema-202701281930": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-18T16:07:41+01:00"
   },
   "madlenianum:kazanova-protiv-don-zuana-202611232000": {
    "ever_on_sale": true,
@@ -733,6 +755,10 @@
    "ever_on_sale": true,
    "first_seen": "2026-11-24T20:07:38+01:00"
   },
+  "madlenianum:posle-pada-202702101930": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-18T16:07:41+01:00"
+  },
   "madlenianum:snezana-i-sedam-patuljaka-202611301000": {
    "ever_on_sale": true,
    "first_seen": "2026-11-01T09:04:29+01:00"
@@ -749,6 +775,10 @@
    "ever_on_sale": true,
    "first_seen": "2026-11-01T09:04:29+01:00"
   },
+  "madlenianum:staklena-menazerija-202701142000": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-18T16:07:41+01:00"
+  },
   "madlenianum:svet-je-lep-kada-sanjamo-202612302000": {
    "ever_on_sale": true,
    "first_seen": "2026-11-17T19:30:00+01:00"
@@ -762,9 +792,17 @@
    "first_seen": "2026-11-01T09:04:29+01:00",
    "on_sale_since": "2026-11-19T14:07:35+01:00"
   },
+  "madlenianum:tvoje-tajno-oruzje-u-borbi-protiv-neukrotivog-celulita-202701312000": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-18T16:07:41+01:00"
+  },
   "madlenianum:vesela-udovica-202611091930": {
    "ever_on_sale": false,
    "first_seen": "2026-11-01T09:04:29+01:00"
+  },
+  "madlenianum:vesela-udovica-202701181930": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-18T16:07:41+01:00"
   },
   "madlenianum:x-y-0-0-202611162000": {
    "ever_on_sale": false,
@@ -773,6 +811,10 @@
   "madlenianum:x-y-0-0-202612112000": {
    "ever_on_sale": true,
    "first_seen": "2026-11-24T20:07:38+01:00"
+  },
+  "madlenianum:x-y-0-0-202701252000": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-18T16:07:41+01:00"
   },
   "madlenianum_tickets:27822": {
    "ever_on_sale": true,
@@ -1339,10 +1381,6 @@
    "ever_on_sale": true,
    "first_seen": "2026-12-18T12:07:35+01:00"
   },
-  "terazije:1271": {
-   "ever_on_sale": false,
-   "first_seen": "2026-10-19T14:58:52+02:00"
-  },
   "terazije:1272": {
    "ever_on_sale": true,
    "first_seen": "2026-10-23T01:12:55+02:00"
@@ -1569,10 +1607,13 @@
   "new_date:jdp:202612282000-narodni-poslanik": "2026-11-24T14:07:41+01:00",
   "new_date:jdp:202612292000-narodni-poslanik": "2026-11-24T14:07:41+01:00",
   "new_date:madlenianum:evita-202612021930": "2026-11-17T19:30:00+01:00",
+  "new_date:madlenianum:evita-202701261930": "2026-12-18T16:07:41+01:00",
   "new_date:madlenianum:feliks-i-doris-202612102000": "2026-11-24T20:07:38+01:00",
+  "new_date:madlenianum:feliks-i-doris-202701112000": "2026-12-18T16:07:41+01:00",
   "new_date:madlenianum:gospodin-u-cizmama-od-dima-202612171930": "2026-11-24T19:07:31+01:00",
   "new_date:madlenianum:gospodin-u-cizmama-od-dima-202702011930": "2026-12-17T16:07:44+01:00",
   "new_date:madlenianum:ja-ema-202612151930": "2026-11-17T19:30:00+01:00",
+  "new_date:madlenianum:ja-ema-202701281930": "2026-12-18T16:07:41+01:00",
   "new_date:madlenianum:kazanova-protiv-don-zuana-202611232000": "2026-11-01T09:04:29+01:00",
   "new_date:madlenianum:krcko-orascic-0-202612161630": "2026-11-19T10:07:55+01:00",
   "new_date:madlenianum:krcko-orascic-0-202612161700": "2026-11-18T12:07:48+01:00",
@@ -1592,11 +1633,16 @@
   "new_date:madlenianum:pluca-202612082000": "2026-11-24T20:07:38+01:00",
   "new_date:madlenianum:pluca-202612282000": "2026-11-30T16:07:40+01:00",
   "new_date:madlenianum:posle-pada-202701131930": "2026-11-24T20:07:38+01:00",
+  "new_date:madlenianum:posle-pada-202702101930": "2026-12-18T16:07:41+01:00",
   "new_date:madlenianum:staklena-menazerija-202611242000": "2026-11-01T09:04:29+01:00",
+  "new_date:madlenianum:staklena-menazerija-202701142000": "2026-12-18T16:07:41+01:00",
   "new_date:madlenianum:tvoje-tajno-oruzje-u-borbi-protiv-neukrotivog-celulita-202611222000": "2026-11-01T09:04:29+01:00",
+  "new_date:madlenianum:tvoje-tajno-oruzje-u-borbi-protiv-neukrotivog-celulita-202701312000": "2026-12-18T16:07:41+01:00",
   "new_date:madlenianum:vesela-udovica-202611091930": "2026-11-01T09:04:29+01:00",
+  "new_date:madlenianum:vesela-udovica-202701181930": "2026-12-18T16:07:41+01:00",
   "new_date:madlenianum:x-y-0-0-202611162000": "2026-11-01T09:04:29+01:00",
   "new_date:madlenianum:x-y-0-0-202612112000": "2026-11-24T20:07:38+01:00",
+  "new_date:madlenianum:x-y-0-0-202701252000": "2026-12-18T16:07:41+01:00",
   "new_date:madlenianum_tickets:27822": "2026-10-27T17:44:58+01:00",
   "new_date:madlenianum_tickets:27825": "2026-10-27T17:44:58+01:00",
   "new_date:madlenianum_tickets:27826": "2026-10-27T17:44:58+01:00",
@@ -1661,7 +1707,6 @@
   "new_date:sava_centar:28292": "2026-11-17T12:07:53+01:00",
   "new_date:sava_centar:28505": "2026-11-25T13:07:35+01:00",
   "new_date:sava_centar:28570": "2026-11-27T11:07:36+01:00",
-  "new_date:terazije:1271": "2026-10-19T14:58:52+02:00",
   "new_date:terazije:1272": "2026-10-23T01:12:55+02:00",
   "new_date:terazije:1273": "2026-10-23T01:12:55+02:00",
   "new_date:terazije:1274": "2026-10-23T01:12:55+02:00",
@@ -1712,8 +1757,10 @@
   "new_show:madlenianum:crvenkapa-vuk-i-deda-mraz-202612231200": "2026-11-24T20:07:38+01:00",
   "new_show:madlenianum:crvenkapa-vuk-i-deda-mraz-202612281000": "2026-11-24T20:07:38+01:00",
   "new_show:madlenianum:crvenkapa-vuk-i-deda-mraz-202612281200": "2026-11-24T20:07:38+01:00",
+  "new_show:madlenianum:da-krenemo-ispocetka-202701211930": "2026-12-18T16:07:41+01:00",
   "new_show:madlenianum:evita-202611281930": "2026-11-17T12:07:53+01:00",
   "new_show:madlenianum:godisnji-koncert-laureat-202612252000": "2026-12-08T12:07:38+01:00",
+  "new_show:madlenianum:gordost-i-predrasude-202701191930": "2026-12-18T16:07:41+01:00",
   "new_show:madlenianum:krcko-orascic-0-202612011700": "2026-11-17T19:30:00+01:00",
   "new_show:madlenianum:krcko-orascic-0-202612011930": "2026-11-17T19:30:00+01:00",
   "new_show:madlenianum:krcko-orascic-0-202612071700": "2026-11-17T19:30:00+01:00",
@@ -1775,7 +1822,6 @@
   "remind:dde60b3d:2026-10-22T09:00:00+02:00": "2026-10-22T12:00:55+02:00",
   "sales_opened:madlenianum:krcko-orascic-0-202612161930": "2026-11-19T10:07:55+01:00",
   "sales_opened:madlenianum:krcko-orascic-0-202612291930": "2026-11-19T10:07:55+01:00",
-  "sales_opened:narodno:6391": "2026-10-19T14:58:52+02:00",
   "sales_opened:narodno:6448": "2026-10-21T21:15:04+02:00",
   "sales_opened:narodno:6449": "2026-10-21T21:15:04+02:00",
   "sales_opened:narodno:6451": "2026-10-22T12:00:55+02:00",
@@ -2051,10 +2097,10 @@
    "venue": "kolarac"
   },
   "madlenianum:crvenkapa-vuk-i-deda-mraz-202612231000": {
-   "available": 79,
+   "available": 77,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1188",
    "extra": {
-    "counted_at": "2026-12-18T14:07:44+01:00",
+    "counted_at": "2026-12-18T16:07:41+01:00",
     "genre": "OPERA ZA DECU",
     "shop_id": "1188"
    },
@@ -2067,6 +2113,66 @@
    "subtitle": "C. Kjui",
    "title": "CRVENKAPA, VUK I DEDA MRAZ",
    "url": "https://operatheatremadlenianum.com/crvenkapa-vuk-i-deda-mraz",
+   "venue": "madlenianum"
+  },
+  "madlenianum:da-krenemo-ispocetka-202701211930": {
+   "available": 142,
+   "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1207",
+   "extra": {
+    "counted_at": "2026-12-18T16:07:41+01:00",
+    "genre": "DRAMA",
+    "shop_id": "1207",
+    "shop_only": true
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "da-krenemo-ispocetka-202701211930",
+   "stage": "Velika scena",
+   "start": "2027-01-21T19:30:00+01:00",
+   "status": "on_sale",
+   "subtitle": "",
+   "title": "DA KRENEMO ISPOČETKA",
+   "url": "https://operatheatremadlenianum.com/da-krenemo-ispocetka",
+   "venue": "madlenianum"
+  },
+  "madlenianum:evita-202701261930": {
+   "available": 142,
+   "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1205",
+   "extra": {
+    "counted_at": "2026-12-18T16:07:41+01:00",
+    "genre": "MJUZIKL",
+    "shop_id": "1205",
+    "shop_only": true
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "evita-202701261930",
+   "stage": "Velika scena",
+   "start": "2027-01-26T19:30:00+01:00",
+   "status": "on_sale",
+   "subtitle": "",
+   "title": "EVITA",
+   "url": "https://operatheatremadlenianum.com/evita",
+   "venue": "madlenianum"
+  },
+  "madlenianum:feliks-i-doris-202701112000": {
+   "available": 32,
+   "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1209",
+   "extra": {
+    "counted_at": "2026-12-18T16:07:41+01:00",
+    "genre": "KOMEDIJA",
+    "shop_id": "1209",
+    "shop_only": true
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "feliks-i-doris-202701112000",
+   "stage": "Mala scena",
+   "start": "2027-01-11T20:00:00+01:00",
+   "status": "on_sale",
+   "subtitle": "",
+   "title": "FELIKS I DORIS",
+   "url": "https://operatheatremadlenianum.com/feliks-i-doris",
    "venue": "madlenianum"
   },
   "madlenianum:godisnji-koncert-laureat-202612252000": {
@@ -2087,11 +2193,31 @@
    "url": "https://operatheatremadlenianum.com/godisnji-koncert-laureat",
    "venue": "madlenianum"
   },
+  "madlenianum:gordost-i-predrasude-202701191930": {
+   "available": 176,
+   "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1206",
+   "extra": {
+    "counted_at": "2026-12-18T16:07:41+01:00",
+    "genre": "DRAMA",
+    "shop_id": "1206",
+    "shop_only": true
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "gordost-i-predrasude-202701191930",
+   "stage": "Velika scena",
+   "start": "2027-01-19T19:30:00+01:00",
+   "status": "on_sale",
+   "subtitle": "",
+   "title": "GORDOST I PREDRASUDE",
+   "url": "https://operatheatremadlenianum.com/gordost-i-predrasude",
+   "venue": "madlenianum"
+  },
   "madlenianum:gospodin-u-cizmama-od-dima-202702011930": {
-   "available": 119,
+   "available": 117,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1202",
    "extra": {
-    "counted_at": "2026-12-18T14:07:44+01:00",
+    "counted_at": "2026-12-18T16:07:41+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1202",
     "shop_only": true
@@ -2107,11 +2233,31 @@
    "url": "https://operatheatremadlenianum.com/gospodin-u-cizmama-od-dima",
    "venue": "madlenianum"
   },
+  "madlenianum:ja-ema-202701281930": {
+   "available": 142,
+   "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1204",
+   "extra": {
+    "counted_at": "2026-12-18T16:07:41+01:00",
+    "genre": "DRAMA",
+    "shop_id": "1204",
+    "shop_only": true
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "ja-ema-202701281930",
+   "stage": "Velika scena",
+   "start": "2027-01-28T19:30:00+01:00",
+   "status": "on_sale",
+   "subtitle": "",
+   "title": "JA, EMA",
+   "url": "https://operatheatremadlenianum.com/ja-ema",
+   "venue": "madlenianum"
+  },
   "madlenianum:krcko-orascic-0-202612291630": {
    "available": 87,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-18T14:07:44+01:00",
+    "counted_at": "2026-12-18T16:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -2130,7 +2276,7 @@
    "available": 100,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-18T14:07:44+01:00",
+    "counted_at": "2026-12-18T16:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -2146,10 +2292,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701091630": {
-   "available": 90,
+   "available": 86,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-18T14:07:44+01:00",
+    "counted_at": "2026-12-18T16:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -2168,7 +2314,7 @@
    "available": 151,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-18T14:07:44+01:00",
+    "counted_at": "2026-12-18T16:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -2187,7 +2333,7 @@
    "available": 200,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-18T14:07:44+01:00",
+    "counted_at": "2026-12-18T16:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -2206,7 +2352,7 @@
    "available": 187,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-18T14:07:44+01:00",
+    "counted_at": "2026-12-18T16:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -2222,10 +2368,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-3-202612211600": {
-   "available": 71,
+   "available": 69,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1200",
    "extra": {
-    "counted_at": "2026-12-18T14:07:44+01:00",
+    "counted_at": "2026-12-18T16:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1200"
    },
@@ -2244,7 +2390,7 @@
    "available": 27,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1201",
    "extra": {
-    "counted_at": "2026-12-18T14:07:44+01:00",
+    "counted_at": "2026-12-18T16:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1201"
    },
@@ -2263,7 +2409,7 @@
    "available": 26,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1197",
    "extra": {
-    "counted_at": "2026-12-18T14:07:44+01:00",
+    "counted_at": "2026-12-18T16:07:41+01:00",
     "genre": "DRAMA",
     "shop_id": "1197",
     "shop_only": true
@@ -2283,7 +2429,7 @@
    "available": 117,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-18T14:07:44+01:00",
+    "counted_at": "2026-12-18T16:07:41+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -2296,6 +2442,46 @@
    "subtitle": "",
    "title": "POSLE PADA",
    "url": "https://operatheatremadlenianum.com/posle-pada",
+   "venue": "madlenianum"
+  },
+  "madlenianum:posle-pada-202702101930": {
+   "available": 142,
+   "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1208",
+   "extra": {
+    "counted_at": "2026-12-18T16:07:41+01:00",
+    "genre": "DRAMA",
+    "shop_id": "1208",
+    "shop_only": true
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "posle-pada-202702101930",
+   "stage": "Velika scena",
+   "start": "2027-02-10T19:30:00+01:00",
+   "status": "on_sale",
+   "subtitle": "",
+   "title": "POSLE PADA",
+   "url": "https://operatheatremadlenianum.com/posle-pada",
+   "venue": "madlenianum"
+  },
+  "madlenianum:staklena-menazerija-202701142000": {
+   "available": 32,
+   "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1210",
+   "extra": {
+    "counted_at": "2026-12-18T16:07:41+01:00",
+    "genre": "DRAMA",
+    "shop_id": "1210",
+    "shop_only": true
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "staklena-menazerija-202701142000",
+   "stage": "Mala scena",
+   "start": "2027-01-14T20:00:00+01:00",
+   "status": "on_sale",
+   "subtitle": "",
+   "title": "STAKLENA MENAŽERIJA",
+   "url": "https://operatheatremadlenianum.com/staklena-menazerija",
    "venue": "madlenianum"
   },
   "madlenianum:svet-je-lep-kada-sanjamo-202612302000": {
@@ -2314,6 +2500,66 @@
    "subtitle": "Hor bratstva i detinjstva",
    "title": "SVET JE LEP KADA SANJAMO",
    "url": "https://operatheatremadlenianum.com/svet-je-lep-kada-sanjamo",
+   "venue": "madlenianum"
+  },
+  "madlenianum:tvoje-tajno-oruzje-u-borbi-protiv-neukrotivog-celulita-202701312000": {
+   "available": 32,
+   "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1212",
+   "extra": {
+    "counted_at": "2026-12-18T16:07:41+01:00",
+    "genre": "KOMEDIJA",
+    "shop_id": "1212",
+    "shop_only": true
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "tvoje-tajno-oruzje-u-borbi-protiv-neukrotivog-celulita-202701312000",
+   "stage": "Mala scena",
+   "start": "2027-01-31T20:00:00+01:00",
+   "status": "on_sale",
+   "subtitle": "",
+   "title": "TVOJE TAJNO ORUŽJE U BORBI PROTIV NEUKROTIVOG CELULITA",
+   "url": "https://operatheatremadlenianum.com/tvoje-tajno-oruzje-u-borbi-protiv-neukrotivog-celulita",
+   "venue": "madlenianum"
+  },
+  "madlenianum:vesela-udovica-202701181930": {
+   "available": 142,
+   "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1203",
+   "extra": {
+    "counted_at": "2026-12-18T16:07:41+01:00",
+    "genre": "MJUZIKL-OPERETA",
+    "shop_id": "1203",
+    "shop_only": true
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "vesela-udovica-202701181930",
+   "stage": "Velika scena",
+   "start": "2027-01-18T19:30:00+01:00",
+   "status": "on_sale",
+   "subtitle": "",
+   "title": "VESELA UDOVICA",
+   "url": "https://operatheatremadlenianum.com/vesela-udovica",
+   "venue": "madlenianum"
+  },
+  "madlenianum:x-y-0-0-202701252000": {
+   "available": 32,
+   "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1211",
+   "extra": {
+    "counted_at": "2026-12-18T16:07:41+01:00",
+    "genre": "KOMEDIJA",
+    "shop_id": "1211",
+    "shop_only": true
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "x-y-0-0-202701252000",
+   "stage": "Mala scena",
+   "start": "2027-01-25T20:00:00+01:00",
+   "status": "on_sale",
+   "subtitle": "",
+   "title": "X + Y = 0",
+   "url": "https://operatheatremadlenianum.com/x-y-0-0",
    "venue": "madlenianum"
   },
   "madlenianum_tickets:28644": {
@@ -2601,36 +2847,36 @@
    "venue": "narodno"
   },
   "narodno:6481": {
-   "available": 1,
-   "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6481",
+   "available": null,
+   "buy_url": "",
    "extra": {
-    "counted_at": "2026-12-18T14:07:30+01:00",
-    "repid": "6481",
-    "seats": 224
+    "repid": "6481"
    },
    "price": "",
    "sales_start": null,
    "source_id": "6481",
    "stage": "Велика сцена",
    "start": "2026-12-20T19:30:00+01:00",
-   "status": "low",
+   "status": "sold_out",
    "subtitle": "комедија Душана Ковачевића",
    "title": "Урнебесна трагедија",
    "url": "https://www.narodnopozoriste.rs/predstave/urnebesna-tragedija?m=x9e3c0de51d2324a237ee4650d26bfb76",
    "venue": "narodno"
   },
   "narodno:6482": {
-   "available": null,
-   "buy_url": "",
+   "available": 2,
+   "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6482",
    "extra": {
-    "repid": "6482"
+    "counted_at": "2026-12-18T16:07:28+01:00",
+    "repid": "6482",
+    "seats": 100
    },
    "price": "",
    "sales_start": null,
    "source_id": "6482",
    "stage": "Велика сцена",
    "start": "2026-12-21T19:30:00+01:00",
-   "status": "sold_out",
+   "status": "low",
    "subtitle": "комедија Бранислава Нушића",
    "title": "Ожалошћена породица",
    "url": "https://www.narodnopozoriste.rs/predstave/ozaloscena-porodica?m=xc74102706ea450bca7cf1ecc336d4219",
@@ -4410,6 +4656,30 @@
    "opened": 0,
    "unknown": 0,
    "venue": "sava_centar"
+  },
+  {
+   "after": "2026-12-18T14:07:44+01:00",
+   "buyable": 14,
+   "by": "2026-12-18T16:07:41+01:00",
+   "listed": 14,
+   "month": "2027-01",
+   "new": 9,
+   "on_sale": 9,
+   "opened": 0,
+   "unknown": 0,
+   "venue": "madlenianum"
+  },
+  {
+   "after": "2026-12-18T14:07:44+01:00",
+   "buyable": 2,
+   "by": "2026-12-18T16:07:41+01:00",
+   "listed": 2,
+   "month": "2027-02",
+   "new": 1,
+   "on_sale": 1,
+   "opened": 0,
+   "unknown": 0,
+   "venue": "madlenianum"
   }
  ],
  "releases": [
@@ -5853,6 +6123,10 @@
     [
      "2026-12-18T00:08:04+01:00",
      79
+    ],
+    [
+     "2026-12-18T16:07:41+01:00",
+     77
     ]
    ],
    "on_sale": "2026-11-24T20:07:38+01:00",
@@ -5926,6 +6200,18 @@
    "on_sale": "2026-11-24T20:07:38+01:00",
    "start": "2026-12-28T12:00:00+01:00",
    "title": "CRVENKAPA, VUK I DEDA MRAZ",
+   "venue": "madlenianum"
+  },
+  "madlenianum:da-krenemo-ispocetka-202701211930": {
+   "counts": [
+    [
+     "2026-12-18T16:07:41+01:00",
+     142
+    ]
+   ],
+   "on_sale": "2026-12-18T16:07:41+01:00",
+   "start": "2027-01-21T19:30:00+01:00",
+   "title": "DA KRENEMO ISPOČETKA",
    "venue": "madlenianum"
   },
   "madlenianum:evita-202611281930": {
@@ -6645,6 +6931,18 @@
    "title": "EVITA",
    "venue": "madlenianum"
   },
+  "madlenianum:evita-202701261930": {
+   "counts": [
+    [
+     "2026-12-18T16:07:41+01:00",
+     142
+    ]
+   ],
+   "on_sale": "2026-12-18T16:07:41+01:00",
+   "start": "2027-01-26T19:30:00+01:00",
+   "title": "EVITA",
+   "venue": "madlenianum"
+  },
   "madlenianum:feliks-i-doris-202612102000": {
    "counts": [
     [
@@ -6797,6 +7095,18 @@
    "title": "FELIKS I DORIS",
    "venue": "madlenianum"
   },
+  "madlenianum:feliks-i-doris-202701112000": {
+   "counts": [
+    [
+     "2026-12-18T16:07:41+01:00",
+     32
+    ]
+   ],
+   "on_sale": "2026-12-18T16:07:41+01:00",
+   "start": "2027-01-11T20:00:00+01:00",
+   "title": "FELIKS I DORIS",
+   "venue": "madlenianum"
+  },
   "madlenianum:godisnji-koncert-laureat-202612252000": {
    "counts": [
     [
@@ -6916,6 +7226,18 @@
    "sold_out": "2026-12-11T20:07:40+01:00",
    "start": "2026-12-25T20:00:00+01:00",
    "title": "GODIŠNJI KONCERT LAUREAT",
+   "venue": "madlenianum"
+  },
+  "madlenianum:gordost-i-predrasude-202701191930": {
+   "counts": [
+    [
+     "2026-12-18T16:07:41+01:00",
+     176
+    ]
+   ],
+   "on_sale": "2026-12-18T16:07:41+01:00",
+   "start": "2027-01-19T19:30:00+01:00",
+   "title": "GORDOST I PREDRASUDE",
    "venue": "madlenianum"
   },
   "madlenianum:gospodin-u-cizmama-od-dima-202612171930": {
@@ -7288,6 +7610,10 @@
     [
      "2026-12-18T14:07:44+01:00",
      119
+    ],
+    [
+     "2026-12-18T16:07:41+01:00",
+     117
     ]
    ],
    "on_sale": "2026-12-17T16:07:44+01:00",
@@ -7729,6 +8055,18 @@
    "on_sale": "2026-11-17T19:30:00+01:00",
    "sold_out": "2026-12-14T12:02:40+01:00",
    "start": "2026-12-15T19:30:00+01:00",
+   "title": "JA, EMA",
+   "venue": "madlenianum"
+  },
+  "madlenianum:ja-ema-202701281930": {
+   "counts": [
+    [
+     "2026-12-18T16:07:41+01:00",
+     142
+    ]
+   ],
+   "on_sale": "2026-12-18T16:07:41+01:00",
+   "start": "2027-01-28T19:30:00+01:00",
    "title": "JA, EMA",
    "venue": "madlenianum"
   },
@@ -10944,6 +11282,10 @@
     [
      "2026-12-18T00:08:04+01:00",
      90
+    ],
+    [
+     "2026-12-18T16:07:41+01:00",
+     86
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -11692,6 +12034,10 @@
     [
      "2026-12-18T14:07:44+01:00",
      71
+    ],
+    [
+     "2026-12-18T16:07:41+01:00",
+     69
     ]
    ],
    "on_sale": "2026-12-14T12:02:40+01:00",
@@ -12271,6 +12617,18 @@
    "title": "POSLE PADA",
    "venue": "madlenianum"
   },
+  "madlenianum:posle-pada-202702101930": {
+   "counts": [
+    [
+     "2026-12-18T16:07:41+01:00",
+     142
+    ]
+   ],
+   "on_sale": "2026-12-18T16:07:41+01:00",
+   "start": "2027-02-10T19:30:00+01:00",
+   "title": "POSLE PADA",
+   "venue": "madlenianum"
+  },
   "madlenianum:snezana-i-sedam-patuljaka-202611301000": {
    "counts": [
     [
@@ -12512,6 +12870,18 @@
    "title": "STAKLENA MENAŽERIJA",
    "venue": "madlenianum"
   },
+  "madlenianum:staklena-menazerija-202701142000": {
+   "counts": [
+    [
+     "2026-12-18T16:07:41+01:00",
+     32
+    ]
+   ],
+   "on_sale": "2026-12-18T16:07:41+01:00",
+   "start": "2027-01-14T20:00:00+01:00",
+   "title": "STAKLENA MENAŽERIJA",
+   "venue": "madlenianum"
+  },
   "madlenianum:svet-je-lep-kada-sanjamo-202612302000": {
    "counts": [
     [
@@ -12551,6 +12921,30 @@
    "sold_out": "2026-11-17T19:30:00+01:00",
    "start": "2026-11-22T20:00:00+01:00",
    "title": "TVOJE TAJNO ORUŽJE U BORBI PROTIV NEUKROTIVOG CELULITA",
+   "venue": "madlenianum"
+  },
+  "madlenianum:tvoje-tajno-oruzje-u-borbi-protiv-neukrotivog-celulita-202701312000": {
+   "counts": [
+    [
+     "2026-12-18T16:07:41+01:00",
+     32
+    ]
+   ],
+   "on_sale": "2026-12-18T16:07:41+01:00",
+   "start": "2027-01-31T20:00:00+01:00",
+   "title": "TVOJE TAJNO ORUŽJE U BORBI PROTIV NEUKROTIVOG CELULITA",
+   "venue": "madlenianum"
+  },
+  "madlenianum:vesela-udovica-202701181930": {
+   "counts": [
+    [
+     "2026-12-18T16:07:41+01:00",
+     142
+    ]
+   ],
+   "on_sale": "2026-12-18T16:07:41+01:00",
+   "start": "2027-01-18T19:30:00+01:00",
+   "title": "VESELA UDOVICA",
    "venue": "madlenianum"
   },
   "madlenianum:x-y-0-0-202612112000": {
@@ -12754,6 +13148,18 @@
    ],
    "on_sale": "2026-11-24T20:07:38+01:00",
    "start": "2026-12-11T20:00:00+01:00",
+   "title": "X + Y = 0",
+   "venue": "madlenianum"
+  },
+  "madlenianum:x-y-0-0-202701252000": {
+   "counts": [
+    [
+     "2026-12-18T16:07:41+01:00",
+     32
+    ]
+   ],
+   "on_sale": "2026-12-18T16:07:41+01:00",
+   "start": "2027-01-25T20:00:00+01:00",
    "title": "X + Y = 0",
    "venue": "madlenianum"
   },
@@ -18977,11 +19383,15 @@
     [
      "2026-12-17T10:07:29+01:00",
      2
+    ],
+    [
+     "2026-12-18T16:07:28+01:00",
+     2
     ]
    ],
    "low": "2026-12-07T10:07:49+01:00",
    "on_sale": "2026-11-20T11:07:52+01:00",
-   "seats": 254,
+   "seats": 100,
    "sold_out": "2026-12-18T10:07:48+01:00",
    "start": "2026-12-21T19:30:00+01:00",
    "title": "Ожалошћена породица",
@@ -21635,14 +22045,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-18T14:07:44+01:00",
-  "jdp": "2026-12-18T14:07:44+01:00",
-  "kolarac": "2026-12-18T14:07:44+01:00",
-  "madlenianum": "2026-12-18T14:07:44+01:00",
-  "madlenianum_tickets": "2026-12-18T14:07:44+01:00",
-  "narodno": "2026-12-18T14:07:44+01:00",
-  "sava_centar": "2026-12-18T14:07:44+01:00",
-  "terazije": "2026-12-18T14:07:44+01:00"
+  "bdp": "2026-12-18T16:07:41+01:00",
+  "jdp": "2026-12-18T16:07:41+01:00",
+  "kolarac": "2026-12-18T16:07:41+01:00",
+  "madlenianum": "2026-12-18T16:07:41+01:00",
+  "madlenianum_tickets": "2026-12-18T16:07:41+01:00",
+  "narodno": "2026-12-18T16:07:41+01:00",
+  "sava_centar": "2026-12-18T16:07:41+01:00",
+  "terazije": "2026-12-18T16:07:41+01:00"
  },
  "season": {
   "live": {
