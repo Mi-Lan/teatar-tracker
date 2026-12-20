@@ -323,148 +323,6 @@
    "ever_on_sale": true,
    "first_seen": "2026-09-23T11:27:59+02:00"
   },
-  "jdp:202611012000-narodni-poslanik": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611022030-slika-dorijana-greja": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611032000-edip": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611032030-moj-muz": {
-   "ever_on_sale": false,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611042000-cudo-u-sarganu": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611052000-razvojni-put-bore-snajdera": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611062000-jesen-fall": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611072000-garderober": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611082000-sveti-georgije-ubiva-azdahu": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611092000-edip": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611092030-beogradska-trilogija": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00",
-   "on_sale_since": "2026-10-27T22:00:45+01:00"
-  },
-  "jdp:202611122000-putujuce-pozoriste-sopalovic": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611132000-edip": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611142000-narodni-poslanik": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611142030-mama": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611152000-vatre": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611172000-ricard-drugi": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611172030-gubitnik": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611182000-gospodjica": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611182030-moj-muz": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00",
-   "on_sale_since": "2026-11-18T16:07:50+01:00"
-  },
-  "jdp:202611192000-mihael-kolhas": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611202000-sofka": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611222000-ricard-drugi": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611222030-preobrazaj": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611232000-pucina": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611242000-hotel-slobodan-promet": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611242030-mama": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611252000-garderober": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611262000-vrat-od-stakla": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611262030-audijencija": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611272000-heda-gabler": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611282000-ricard-drugi": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611292000-narodni-poslanik": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611292030-disko-svinje": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "jdp:202611302000-limeni-dobos": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
   "jdp:202612012000-garderober": {
    "ever_on_sale": false,
    "first_seen": "2026-11-28T08:07:32+01:00"
@@ -916,150 +774,6 @@
   "narodno:6367": {
    "ever_on_sale": true,
    "first_seen": "2026-09-23T11:31:07+02:00"
-  },
-  "narodno:6439": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6440": {
-   "ever_on_sale": false,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6441": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6442": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6443": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6445": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6446": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6447": {
-   "ever_on_sale": false,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6448": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6449": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6450": {
-   "ever_on_sale": false,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6451": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6452": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6453": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6454": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6455": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6456": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6457": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6458": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6459": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6460": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6461": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6462": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6463": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6464": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6465": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6466": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6467": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6468": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6469": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6470": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6471": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6472": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6473": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6474": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
-  },
-  "narodno:6475": {
-   "ever_on_sale": true,
-   "first_seen": "2026-10-21T17:02:42+02:00"
   },
   "narodno:6476": {
    "ever_on_sale": true,
@@ -1549,36 +1263,6 @@
   "drop:madlenianum:2026-11-01": "2026-11-01T09:04:29+01:00",
   "drop:madlenianum_tickets:2026-10-27": "2026-10-27T17:44:58+01:00",
   "drop:sava_centar:2026-10-30": "2026-10-30T15:01:05+01:00",
-  "new_date:jdp:202611012000-narodni-poslanik": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611022030-slika-dorijana-greja": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611032000-edip": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611032030-moj-muz": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611052000-razvojni-put-bore-snajdera": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611072000-garderober": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611082000-sveti-georgije-ubiva-azdahu": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611092000-edip": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611092030-beogradska-trilogija": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611122000-putujuce-pozoriste-sopalovic": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611132000-edip": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611142000-narodni-poslanik": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611142030-mama": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611172000-ricard-drugi": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611172030-gubitnik": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611182000-gospodjica": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611182030-moj-muz": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611192000-mihael-kolhas": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611222000-ricard-drugi": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611222030-preobrazaj": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611232000-pucina": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611242000-hotel-slobodan-promet": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611242030-mama": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611252000-garderober": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611262000-vrat-od-stakla": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611262030-audijencija": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611272000-heda-gabler": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611282000-ricard-drugi": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611292000-narodni-poslanik": "2026-10-21T17:02:42+02:00",
-  "new_date:jdp:202611302000-limeni-dobos": "2026-10-21T17:02:42+02:00",
   "new_date:jdp:202612012000-garderober": "2026-11-28T08:07:32+01:00",
   "new_date:jdp:202612032030-beogradska-trilogija": "2026-11-24T14:07:41+01:00",
   "new_date:jdp:202612042000-sveti-georgije-ubiva-azdahu": "2026-11-24T14:07:41+01:00",
@@ -1650,34 +1334,6 @@
   "new_date:madlenianum_tickets:28646": "2026-12-02T12:07:38+01:00",
   "new_date:madlenianum_tickets:28647": "2026-12-02T12:07:38+01:00",
   "new_date:madlenianum_tickets:28648": "2026-12-02T12:07:38+01:00",
-  "new_date:narodno:6439": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6441": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6442": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6443": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6445": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6446": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6448": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6449": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6453": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6454": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6455": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6456": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6457": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6458": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6459": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6461": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6462": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6463": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6464": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6465": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6466": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6468": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6469": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6470": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6472": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6473": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6474": "2026-10-21T17:02:42+02:00",
-  "new_date:narodno:6475": "2026-10-21T17:02:42+02:00",
   "new_date:narodno:6480": "2026-11-19T22:07:42+01:00",
   "new_date:narodno:6481": "2026-11-19T22:07:42+01:00",
   "new_date:narodno:6482": "2026-11-19T22:07:42+01:00",
@@ -1739,11 +1395,6 @@
   "new_date:terazije:1309": "2026-11-27T00:07:40+01:00",
   "new_show:bdp:202612031930-nora-mgl": "2026-11-29T13:41:54+01:00",
   "new_show:bdp:202612041200-sebastijan-kavaca": "2026-11-27T15:07:30+01:00",
-  "new_show:jdp:202611042000-cudo-u-sarganu": "2026-10-21T17:02:42+02:00",
-  "new_show:jdp:202611062000-jesen-fall": "2026-10-21T17:02:42+02:00",
-  "new_show:jdp:202611152000-vatre": "2026-10-21T17:02:42+02:00",
-  "new_show:jdp:202611202000-sofka": "2026-10-21T17:02:42+02:00",
-  "new_show:jdp:202611292030-disko-svinje": "2026-10-21T17:02:42+02:00",
   "new_show:jdp:202612232000-karijera-gospodina-dizme": "2026-11-24T14:07:41+01:00",
   "new_show:jdp:202612242000-karijera-gospodina-dizme": "2026-11-24T14:07:41+01:00",
   "new_show:jdp:202612262000-karijera-gospodina-dizme": "2026-11-24T14:07:41+01:00",
@@ -1770,14 +1421,6 @@
   "new_show:madlenianum_tickets:27827": "2026-10-27T17:44:58+01:00",
   "new_show:madlenianum_tickets:27828": "2026-10-27T17:44:58+01:00",
   "new_show:madlenianum_tickets:28644": "2026-12-02T12:07:38+01:00",
-  "new_show:narodno:6440": "2026-10-21T17:02:42+02:00",
-  "new_show:narodno:6447": "2026-10-21T17:02:42+02:00",
-  "new_show:narodno:6450": "2026-10-21T17:02:42+02:00",
-  "new_show:narodno:6451": "2026-10-21T17:02:42+02:00",
-  "new_show:narodno:6452": "2026-10-21T17:02:42+02:00",
-  "new_show:narodno:6460": "2026-10-21T17:02:42+02:00",
-  "new_show:narodno:6467": "2026-10-21T17:02:42+02:00",
-  "new_show:narodno:6471": "2026-10-21T17:02:42+02:00",
   "new_show:narodno:6476": "2026-11-19T14:07:35+01:00",
   "new_show:narodno:6478": "2026-11-19T22:07:42+01:00",
   "new_show:narodno:6479": "2026-11-19T22:07:42+01:00",
@@ -2074,7 +1717,7 @@
    "available": 68,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1188",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "OPERA ZA DECU",
     "shop_id": "1188"
    },
@@ -2093,7 +1736,7 @@
    "available": 142,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1207",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "DRAMA",
     "shop_id": "1207",
     "shop_only": true
@@ -2113,7 +1756,7 @@
    "available": 138,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1205",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "MJUZIKL",
     "shop_id": "1205",
     "shop_only": true
@@ -2133,7 +1776,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1209",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1209",
     "shop_only": true
@@ -2171,7 +1814,7 @@
    "available": 176,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1206",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "DRAMA",
     "shop_id": "1206",
     "shop_only": true
@@ -2191,7 +1834,7 @@
    "available": 115,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1202",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1202",
     "shop_only": true
@@ -2211,7 +1854,7 @@
    "available": 138,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1204",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "DRAMA",
     "shop_id": "1204",
     "shop_only": true
@@ -2228,10 +1871,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291630": {
-   "available": 62,
+   "available": 61,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -2250,7 +1893,7 @@
    "available": 76,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -2269,7 +1912,7 @@
    "available": 83,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -2288,7 +1931,7 @@
    "available": 140,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -2307,7 +1950,7 @@
    "available": 196,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -2326,7 +1969,7 @@
    "available": 183,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -2342,10 +1985,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-3-202612211600": {
-   "available": 43,
+   "available": 40,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1200",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "BALET",
     "shop_id": "1200"
    },
@@ -2364,7 +2007,7 @@
    "available": 7,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1201",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "BALET",
     "shop_id": "1201"
    },
@@ -2383,7 +2026,7 @@
    "available": 25,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1197",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "DRAMA",
     "shop_id": "1197",
     "shop_only": true
@@ -2403,7 +2046,7 @@
    "available": 117,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -2422,7 +2065,7 @@
    "available": 142,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1208",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "DRAMA",
     "shop_id": "1208",
     "shop_only": true
@@ -2442,7 +2085,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1210",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "DRAMA",
     "shop_id": "1210",
     "shop_only": true
@@ -2480,7 +2123,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1212",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1212",
     "shop_only": true
@@ -2500,7 +2143,7 @@
    "available": 140,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1203",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "MJUZIKL-OPERETA",
     "shop_id": "1203",
     "shop_only": true
@@ -2520,7 +2163,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1211",
    "extra": {
-    "counted_at": "2026-12-20T16:17:31+01:00",
+    "counted_at": "2026-12-20T17:07:40+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1211",
     "shop_only": true
@@ -10674,6 +10317,10 @@
     [
      "2026-12-20T14:12:11+01:00",
      62
+    ],
+    [
+     "2026-12-20T17:07:40+01:00",
+     61
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -12406,6 +12053,10 @@
     [
      "2026-12-20T15:08:00+01:00",
      43
+    ],
+    [
+     "2026-12-20T17:07:40+01:00",
+     40
     ]
    ],
    "on_sale": "2026-12-14T12:02:40+01:00",
@@ -22648,14 +22299,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-20T16:17:31+01:00",
-  "jdp": "2026-12-20T16:17:31+01:00",
-  "kolarac": "2026-12-20T16:17:31+01:00",
-  "madlenianum": "2026-12-20T16:17:31+01:00",
-  "madlenianum_tickets": "2026-12-20T16:17:31+01:00",
-  "narodno": "2026-12-20T16:17:31+01:00",
-  "sava_centar": "2026-12-20T16:17:31+01:00",
-  "terazije": "2026-12-20T16:17:31+01:00"
+  "bdp": "2026-12-20T17:07:40+01:00",
+  "jdp": "2026-12-20T17:07:40+01:00",
+  "kolarac": "2026-12-20T17:07:40+01:00",
+  "madlenianum": "2026-12-20T17:07:40+01:00",
+  "madlenianum_tickets": "2026-12-20T17:07:40+01:00",
+  "narodno": "2026-12-20T17:07:40+01:00",
+  "sava_centar": "2026-12-20T17:07:40+01:00",
+  "terazije": "2026-12-20T17:07:40+01:00"
  },
  "season": {
   "live": {
