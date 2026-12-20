@@ -1,10 +1,5 @@
 {
- "health": {
-  "jdp": {
-   "fails": 1,
-   "last_error": "returned 0 performances"
-  }
- },
+ "health": {},
  "initialized": true,
  "known_titles": {
   "bdp": [
@@ -135,6 +130,7 @@
    "dervis i smrt",
    "dodela nagrade fondacije braca karic",
    "dodela nagrade vitez poziva",
+   "don karlos",
    "dostojevski moj zivot",
    "eho dve obale 70 godina uspostavljanja diplomatskih odnosa tunisa i srbije",
    "equalvoise summit ringier",
@@ -145,10 +141,12 @@
    "grk zorba",
    "hasanaginica",
    "karmen",
+   "kavalerija rustikana i djani skiki",
    "ko to tamo peva",
    "koncert hora glinka",
    "krcko orascic",
    "labudovo jezero",
+   "ljubav ispisana baletom",
    "ljubinka bobic",
    "lutka sa kreveta br 21",
    "majstor i margarita",
@@ -1081,6 +1079,102 @@
    "ever_on_sale": false,
    "first_seen": "2026-12-20T21:07:46+01:00"
   },
+  "narodno:6547": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6548": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6549": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6550": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6551": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6552": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6553": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6554": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6555": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6556": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6557": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6558": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6559": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6560": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6561": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6562": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6563": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6564": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6565": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6566": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6567": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6568": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6569": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
+  "narodno:6570": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-20T22:07:41+01:00"
+  },
   "sava_centar:22507": {
    "ever_on_sale": true,
    "first_seen": "2026-09-23T11:27:59+02:00"
@@ -1590,6 +1684,25 @@
   "new_date:narodno:6544": "2026-12-20T21:07:46+01:00",
   "new_date:narodno:6545": "2026-12-20T21:07:46+01:00",
   "new_date:narodno:6546": "2026-12-20T21:07:46+01:00",
+  "new_date:narodno:6547": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6548": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6549": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6550": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6552": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6553": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6554": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6555": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6557": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6558": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6560": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6561": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6563": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6564": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6565": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6567": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6568": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6569": "2026-12-20T22:07:41+01:00",
+  "new_date:narodno:6570": "2026-12-20T22:07:41+01:00",
   "new_date:sava_centar:25049": "2026-12-15T12:07:37+01:00",
   "new_date:sava_centar:27306": "2026-12-15T12:07:37+01:00",
   "new_date:sava_centar:27853": "2026-10-29T17:02:02+01:00",
@@ -1672,6 +1785,11 @@
   "new_show:narodno:6516": "2026-12-20T21:07:46+01:00",
   "new_show:narodno:6522": "2026-12-20T21:07:46+01:00",
   "new_show:narodno:6542": "2026-12-20T21:07:46+01:00",
+  "new_show:narodno:6551": "2026-12-20T22:07:41+01:00",
+  "new_show:narodno:6556": "2026-12-20T22:07:41+01:00",
+  "new_show:narodno:6559": "2026-12-20T22:07:41+01:00",
+  "new_show:narodno:6562": "2026-12-20T22:07:41+01:00",
+  "new_show:narodno:6566": "2026-12-20T22:07:41+01:00",
   "new_show:sava_centar:27304": "2026-10-30T15:01:05+01:00",
   "new_show:sava_centar:27566": "2026-11-12T12:07:37+01:00",
   "new_show:sava_centar:27770": "2026-10-23T16:54:25+02:00",
@@ -1708,14 +1826,7 @@
   "remind:dde60b3d:2026-10-22T09:00:00+02:00": "2026-10-22T12:00:55+02:00",
   "sales_opened:madlenianum:krcko-orascic-0-202612161930": "2026-11-19T10:07:55+01:00",
   "sales_opened:madlenianum:krcko-orascic-0-202612291930": "2026-11-19T10:07:55+01:00",
-  "sales_opened:narodno:6448": "2026-10-21T21:15:04+02:00",
-  "sales_opened:narodno:6449": "2026-10-21T21:15:04+02:00",
   "sales_opened:narodno:6451": "2026-10-22T12:00:55+02:00",
-  "sales_opened:narodno:6471": "2026-10-21T21:15:04+02:00",
-  "sales_opened:narodno:6472": "2026-10-21T21:15:04+02:00",
-  "sales_opened:narodno:6473": "2026-10-21T21:15:04+02:00",
-  "sales_opened:narodno:6474": "2026-10-21T21:15:04+02:00",
-  "sales_opened:narodno:6475": "2026-10-21T21:15:04+02:00",
   "sales_opened:narodno:6480": "2026-11-20T11:07:52+01:00",
   "sales_opened:narodno:6481": "2026-11-20T11:07:52+01:00",
   "sales_opened:narodno:6482": "2026-11-20T11:07:52+01:00",
@@ -1961,7 +2072,7 @@
    "available": 68,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1188",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "OPERA ZA DECU",
     "shop_id": "1188"
    },
@@ -1980,7 +2091,7 @@
    "available": 142,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1207",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "DRAMA",
     "shop_id": "1207",
     "shop_only": true
@@ -1997,10 +2108,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:evita-202701261930": {
-   "available": 138,
+   "available": 136,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1205",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "MJUZIKL",
     "shop_id": "1205",
     "shop_only": true
@@ -2020,7 +2131,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1209",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1209",
     "shop_only": true
@@ -2055,10 +2166,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:gordost-i-predrasude-202701191930": {
-   "available": 176,
+   "available": 174,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1206",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "DRAMA",
     "shop_id": "1206",
     "shop_only": true
@@ -2078,7 +2189,7 @@
    "available": 113,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1202",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1202",
     "shop_only": true
@@ -2098,7 +2209,7 @@
    "available": 138,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1204",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "DRAMA",
     "shop_id": "1204",
     "shop_only": true
@@ -2115,10 +2226,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291630": {
-   "available": 56,
+   "available": 59,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -2134,10 +2245,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291930": {
-   "available": 71,
+   "available": 70,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -2156,7 +2267,7 @@
    "available": 83,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -2172,10 +2283,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701091930": {
-   "available": 136,
+   "available": 137,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -2191,10 +2302,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701221630": {
-   "available": 195,
+   "available": 196,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -2213,7 +2324,7 @@
    "available": 183,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -2232,7 +2343,7 @@
    "available": 40,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1200",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1200"
    },
@@ -2269,7 +2380,7 @@
    "available": 25,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1197",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "DRAMA",
     "shop_id": "1197",
     "shop_only": true
@@ -2289,7 +2400,7 @@
    "available": 117,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -2308,7 +2419,7 @@
    "available": 142,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1208",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "DRAMA",
     "shop_id": "1208",
     "shop_only": true
@@ -2328,7 +2439,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1210",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "DRAMA",
     "shop_id": "1210",
     "shop_only": true
@@ -2366,7 +2477,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1212",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1212",
     "shop_only": true
@@ -2386,7 +2497,7 @@
    "available": 140,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1203",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "MJUZIKL-OPERETA",
     "shop_id": "1203",
     "shop_only": true
@@ -2406,7 +2517,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1211",
    "extra": {
-    "counted_at": "2026-12-20T21:07:46+01:00",
+    "counted_at": "2026-12-20T22:07:41+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1211",
     "shop_only": true
@@ -2998,11 +3109,11 @@
    "sales_start": null,
    "source_id": "6507",
    "stage": "Велика сцена",
-   "start": "2027-01-24T19:00:00+01:00",
+   "start": "2027-01-24T19:30:00+01:00",
    "status": "not_on_sale",
    "subtitle": "комедија Бранислава Нушића",
    "title": "Мистер Долар",
-   "url": "https://www.narodnopozoriste.rs/predstave/mister-dolar?m=x2f0c686920fc006b5d68a5a4639762d6",
+   "url": "https://www.narodnopozoriste.rs/predstave/mister-dolar?m=xf9d4333894704e73366ee21314a6c24b",
    "venue": "narodno"
   },
   "narodno:6508": {
@@ -3049,11 +3160,11 @@
    "sales_start": null,
    "source_id": "6510",
    "stage": "Велика сцена",
-   "start": "2027-01-27T19:30:00+01:00",
+   "start": "2027-01-27T19:00:00+01:00",
    "status": "not_on_sale",
    "subtitle": "балет на музику Микиса Теодоракиса, у кореографији Константина Костјукова",
    "title": "Грк Зорба",
-   "url": "https://www.narodnopozoriste.rs/predstave/grk-zorba?m=x72af83ab8c33d468baa4ef7b17f3e8c1",
+   "url": "https://www.narodnopozoriste.rs/predstave/grk-zorba?m=xef2d0c617813377e89adfaf2d878df3f",
    "venue": "narodno"
   },
   "narodno:6511": {
@@ -3151,11 +3262,11 @@
    "sales_start": null,
    "source_id": "6516",
    "stage": "Велика сцена",
-   "start": "2027-02-03T19:30:00+01:00",
+   "start": "2027-02-03T19:00:00+01:00",
    "status": "not_on_sale",
    "subtitle": "опера Ђузепеа Вердија",
    "title": "Риголето",
-   "url": "https://www.narodnopozoriste.rs/predstave/rigoleto?m=x85a18c908970be923959f27543b87328",
+   "url": "https://www.narodnopozoriste.rs/predstave/rigoleto?m=x32603f7aef266a3e3451af3187b17287",
    "venue": "narodno"
   },
   "narodno:6517": {
@@ -3666,6 +3777,414 @@
    "subtitle": "драма Иване Жигон",
    "title": "Андрић и Јелена",
    "url": "https://www.narodnopozoriste.rs/predstave/andric-i-jelena?m=x57b8374692649c314a32a799fad629b3",
+   "venue": "narodno"
+  },
+  "narodno:6547": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6547"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6547",
+   "stage": "Велика сцена",
+   "start": "2027-02-06T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "опера Ђакома Пучинија",
+   "title": "Боеми",
+   "url": "https://www.narodnopozoriste.rs/predstave/boemi?m=x809bb2dc0145347ccade8e2c3449e9b5",
+   "venue": "narodno"
+  },
+  "narodno:6548": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6548"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6548",
+   "stage": "Велика сцена",
+   "start": "2027-02-09T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "балет на музику Микиса Теодоракиса, у кореографији Константина Костјукова",
+   "title": "Грк Зорба",
+   "url": "https://www.narodnopozoriste.rs/predstave/grk-zorba?m=x3a84ebc5735ee7e95fb699ea8c5cdc1c",
+   "venue": "narodno"
+  },
+  "narodno:6549": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6549"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6549",
+   "stage": "Велика сцена",
+   "start": "2027-02-10T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "балет на музику Микиса Теодоракиса, у кореографији Константина Костјукова",
+   "title": "Грк Зорба",
+   "url": "https://www.narodnopozoriste.rs/predstave/grk-zorba?m=x23b7713f765e265c1d505564069d8c72",
+   "venue": "narodno"
+  },
+  "narodno:6550": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6550"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6550",
+   "stage": "Велика сцена",
+   "start": "2027-02-13T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "опера Ђузепа Вердија",
+   "title": "Травијата",
+   "url": "https://www.narodnopozoriste.rs/predstave/travijata?m=xb318c02f328070884f2037860a3237ac",
+   "venue": "narodno"
+  },
+  "narodno:6551": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6551"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6551",
+   "stage": "Велика сцена",
+   "start": "2027-02-14T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "балетски гала концерт",
+   "title": "Љубав исписана балетом",
+   "url": "https://www.narodnopozoriste.rs/predstave/ljubav-ispisana-baletom?m=x7b6e1299f93fd237f7957dfc58b61c20",
+   "venue": "narodno"
+  },
+  "narodno:6552": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6552"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6552",
+   "stage": "Велика сцена",
+   "start": "2027-02-18T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "балет на музику Војислава Вокија Костића",
+   "title": "Ко то тамо пева",
+   "url": "https://www.narodnopozoriste.rs/predstave/ko-to-tamo-peva?m=xaa5b86267b51d86f2ebe23cc1a7c6994",
+   "venue": "narodno"
+  },
+  "narodno:6553": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6553"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6553",
+   "stage": "Велика сцена",
+   "start": "2027-02-20T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "опера Ђакома Пучинија",
+   "title": "Боеми",
+   "url": "https://www.narodnopozoriste.rs/predstave/boemi?m=xc6a5682587d604881164f06cacedb32d",
+   "venue": "narodno"
+  },
+  "narodno:6554": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6554"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6554",
+   "stage": "Велика сцена",
+   "start": "2027-02-23T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "балет Адолфа Адама",
+   "title": "Жизела",
+   "url": "https://www.narodnopozoriste.rs/predstave/zizela?m=xbc1ee41fb995db0df7f574317fbf6ff8",
+   "venue": "narodno"
+  },
+  "narodno:6555": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6555"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6555",
+   "stage": "Велика сцена",
+   "start": "2027-02-24T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "балет Адолфа Адама",
+   "title": "Жизела",
+   "url": "https://www.narodnopozoriste.rs/predstave/zizela?m=xbddbbcad529526e0fd9400a64e902e6b",
+   "venue": "narodno"
+  },
+  "narodno:6556": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6556"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6556",
+   "stage": "Велика сцена",
+   "start": "2027-02-27T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "опера Ђузепеа Вердија",
+   "title": "Дон Карлос",
+   "url": "https://www.narodnopozoriste.rs/predstave/don-karlos?m=x6b6fcc2fdda9e6e8b7ccd429a411464a",
+   "venue": "narodno"
+  },
+  "narodno:6557": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6557"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6557",
+   "stage": "Велика сцена",
+   "start": "2027-03-02T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "балет Адолфа Адама",
+   "title": "Жизела",
+   "url": "https://www.narodnopozoriste.rs/predstave/zizela?m=x2a9ad955e8bfccd558f4310c495a090d",
+   "venue": "narodno"
+  },
+  "narodno:6558": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6558"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6558",
+   "stage": "Велика сцена",
+   "start": "2027-03-03T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "балет Адолфа Адама",
+   "title": "Жизела",
+   "url": "https://www.narodnopozoriste.rs/predstave/zizela?m=x8e8ac1180b20f018fc6185a14b2efef7",
+   "venue": "narodno"
+  },
+  "narodno:6559": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6559"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6559",
+   "stage": "Велика сцена",
+   "start": "2027-03-06T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "опере Пјетра Маскањија и Ђакома Пучинија · Премијера",
+   "title": "Кавалерија рустикана и Ђани Скики",
+   "url": "https://www.narodnopozoriste.rs/predstave/kavalerija-rustikana-i-djani-skiki?m=x0196e076d3f9297550fefe3ec0a2b0ed",
+   "venue": "narodno"
+  },
+  "narodno:6560": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6560"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6560",
+   "stage": "Велика сцена",
+   "start": "2027-03-09T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "балет Петра Иљича Чајковског",
+   "title": "Лабудово језеро",
+   "url": "https://www.narodnopozoriste.rs/predstave/labudovo-jezero-1?m=x20db8aa2db06ec1c7088d1f6f360540d",
+   "venue": "narodno"
+  },
+  "narodno:6561": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6561"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6561",
+   "stage": "Велика сцена",
+   "start": "2027-03-12T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "балет Петра Иљича Чајковског",
+   "title": "Лабудово језеро",
+   "url": "https://www.narodnopozoriste.rs/predstave/labudovo-jezero-1?m=xc644bd5d8b4b3f4a5cedb431d2ec0d54",
+   "venue": "narodno"
+  },
+  "narodno:6562": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6562"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6562",
+   "stage": "Велика сцена",
+   "start": "2027-03-13T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "опере Пјетра Маскањија и Ђакома Пучинија",
+   "title": "Кавалерија рустикана и Ђани Скики",
+   "url": "https://www.narodnopozoriste.rs/predstave/kavalerija-rustikana-i-djani-skiki?m=xe75e1804d40210bae37f7de8f5f5d863",
+   "venue": "narodno"
+  },
+  "narodno:6563": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6563"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6563",
+   "stage": "Велика сцена",
+   "start": "2027-03-16T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "балет Петра Иљича Чајковског",
+   "title": "Лабудово језеро",
+   "url": "https://www.narodnopozoriste.rs/predstave/labudovo-jezero-1?m=x35aaa2fd105899f5022fe86c4b2737dc",
+   "venue": "narodno"
+  },
+  "narodno:6564": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6564"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6564",
+   "stage": "Велика сцена",
+   "start": "2027-03-18T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "балет Петра Иљича Чајковског",
+   "title": "Лабудово језеро",
+   "url": "https://www.narodnopozoriste.rs/predstave/labudovo-jezero-1?m=xc26fc6c3d6cf0a6b91e6a32335617568",
+   "venue": "narodno"
+  },
+  "narodno:6565": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6565"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6565",
+   "stage": "Велика сцена",
+   "start": "2027-03-19T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "балет Петра Иљича Чајковског",
+   "title": "Лабудово језеро",
+   "url": "https://www.narodnopozoriste.rs/predstave/labudovo-jezero-1?m=x29cef8a4c5be86123740e0515a19f0eb",
+   "venue": "narodno"
+  },
+  "narodno:6566": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6566"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6566",
+   "stage": "Велика сцена",
+   "start": "2027-03-20T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "опере Пјетра Маскањија и Ђакома Пучинија",
+   "title": "Кавалерија рустикана и Ђани Скики",
+   "url": "https://www.narodnopozoriste.rs/predstave/kavalerija-rustikana-i-djani-skiki?m=x7b487d25d8c9489739d1dbc6a8fc178f",
+   "venue": "narodno"
+  },
+  "narodno:6567": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6567"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6567",
+   "stage": "Велика сцена",
+   "start": "2027-03-23T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "балет на музику Војислава Вокија Костића",
+   "title": "Ко то тамо пева",
+   "url": "https://www.narodnopozoriste.rs/predstave/ko-to-tamo-peva?m=x07ed451b6ad96af215c5783584af5c95",
+   "venue": "narodno"
+  },
+  "narodno:6568": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6568"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6568",
+   "stage": "Велика сцена",
+   "start": "2027-03-24T19:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "опера Петра Иљича Чајковског",
+   "title": "Евгеније Оњегин",
+   "url": "https://www.narodnopozoriste.rs/predstave/evgenije-onjegin-3?m=xe9a5a3fcc52dc0e84785230bb07ed522",
+   "venue": "narodno"
+  },
+  "narodno:6569": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6569"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6569",
+   "stage": "Велика сцена",
+   "start": "2027-03-31T19:00:00+02:00",
+   "status": "not_on_sale",
+   "subtitle": "опера Ђузепеа Вердија",
+   "title": "Набуко",
+   "url": "https://www.narodnopozoriste.rs/predstave/nabuko?m=xcabf97002cd426b5b5485bf43db9eff0",
+   "venue": "narodno"
+  },
+  "narodno:6570": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "repid": "6570"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "6570",
+   "stage": "Сцена „Раша Плаовић”",
+   "start": "2027-03-27T13:00:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "опера за децу В. А. Моцарта,  у извођењу Оперског студија „Борислав Поповић“",
+   "title": "Чаробна фрула",
+   "url": "https://www.narodnopozoriste.rs/predstave/carobna-frula-1?m=x800f9b1f71f5d120073bfff379c6ae37",
    "venue": "narodno"
   },
   "sava_centar:22507": {
@@ -5351,6 +5870,30 @@
    "listed": 10,
    "month": "2027-02",
    "new": 10,
+   "on_sale": 0,
+   "opened": 0,
+   "unknown": 0,
+   "venue": "narodno"
+  },
+  {
+   "after": "2026-12-20T21:07:46+01:00",
+   "buyable": 0,
+   "by": "2026-12-20T22:07:41+01:00",
+   "listed": 20,
+   "month": "2027-02",
+   "new": 10,
+   "on_sale": 0,
+   "opened": 0,
+   "unknown": 0,
+   "venue": "narodno"
+  },
+  {
+   "after": "2026-12-20T21:07:46+01:00",
+   "buyable": 0,
+   "by": "2026-12-20T22:07:41+01:00",
+   "listed": 14,
+   "month": "2027-03",
+   "new": 14,
    "on_sale": 0,
    "opened": 0,
    "unknown": 0,
@@ -7692,6 +8235,10 @@
     [
      "2026-12-20T08:01:31+01:00",
      138
+    ],
+    [
+     "2026-12-20T22:07:41+01:00",
+     136
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -8005,6 +8552,10 @@
     [
      "2026-12-20T00:07:29+01:00",
      176
+    ],
+    [
+     "2026-12-20T22:07:41+01:00",
+     174
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -11418,6 +11969,10 @@
     [
      "2026-12-20T21:07:46+01:00",
      56
+    ],
+    [
+     "2026-12-20T22:07:41+01:00",
+     59
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -12010,6 +12565,10 @@
     [
      "2026-12-20T21:07:46+01:00",
      71
+    ],
+    [
+     "2026-12-20T22:07:41+01:00",
+     70
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -12506,6 +13065,10 @@
     [
      "2026-12-20T21:07:46+01:00",
      136
+    ],
+    [
+     "2026-12-20T22:07:41+01:00",
+     137
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -12558,6 +13121,10 @@
     [
      "2026-12-20T21:07:46+01:00",
      195
+    ],
+    [
+     "2026-12-20T22:07:41+01:00",
+     196
     ]
    ],
    "on_sale": "2026-12-16T16:07:40+01:00",
@@ -23449,14 +24016,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-20T21:07:46+01:00",
-  "jdp": "2026-12-20T20:35:42+01:00",
-  "kolarac": "2026-12-20T21:07:46+01:00",
-  "madlenianum": "2026-12-20T21:07:46+01:00",
-  "madlenianum_tickets": "2026-12-20T21:07:46+01:00",
-  "narodno": "2026-12-20T21:07:46+01:00",
-  "sava_centar": "2026-12-20T21:07:46+01:00",
-  "terazije": "2026-12-20T21:07:46+01:00"
+  "bdp": "2026-12-20T22:07:41+01:00",
+  "jdp": "2026-12-20T22:07:41+01:00",
+  "kolarac": "2026-12-20T22:07:41+01:00",
+  "madlenianum": "2026-12-20T22:07:41+01:00",
+  "madlenianum_tickets": "2026-12-20T22:07:41+01:00",
+  "narodno": "2026-12-20T22:07:41+01:00",
+  "sava_centar": "2026-12-20T22:07:41+01:00",
+  "terazije": "2026-12-20T22:07:41+01:00"
  },
  "season": {
   "live": {
