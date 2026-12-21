@@ -1,11 +1,11 @@
 {
  "health": {
   "jdp": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "returned 0 performances"
   },
   "madlenianum": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "ConnectTimeout: timed out"
   }
  },
@@ -24069,14 +24069,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-21T05:09:56+01:00",
+  "bdp": "2026-12-21T06:09:55+01:00",
   "jdp": "2026-12-21T04:07:40+01:00",
-  "kolarac": "2026-12-21T05:09:56+01:00",
+  "kolarac": "2026-12-21T06:09:55+01:00",
   "madlenianum": "2026-12-21T04:07:40+01:00",
-  "madlenianum_tickets": "2026-12-21T05:09:56+01:00",
-  "narodno": "2026-12-21T05:09:56+01:00",
-  "sava_centar": "2026-12-21T05:09:56+01:00",
-  "terazije": "2026-12-21T05:09:56+01:00"
+  "madlenianum_tickets": "2026-12-21T06:09:55+01:00",
+  "narodno": "2026-12-21T06:09:55+01:00",
+  "sava_centar": "2026-12-21T06:09:55+01:00",
+  "terazije": "2026-12-21T06:09:55+01:00"
  },
  "season": {
   "live": {
