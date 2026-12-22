@@ -1,7 +1,7 @@
 {
  "health": {
   "jdp": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "returned 0 performances"
   }
  },
@@ -1938,19 +1938,18 @@
  "performances": {
   "bdp:202612221930-crno-zlato": {
    "available": null,
-   "buy_url": "https://app.sixtix.com/events/5323ddcc597a",
+   "buy_url": "",
    "extra": {
     "guest": false,
     "guest_place": "",
-    "site_ticket_link": "https://app.sixtix.rs/iframes/22c6e158",
-    "sixtix": "5323ddcc597a"
+    "site_ticket_link": "https://app.sixtix.rs/iframes/22c6e158"
    },
    "price": "",
    "sales_start": null,
    "source_id": "202612221930-crno-zlato",
    "stage": "Velika scena \"Olivera i Rade\"",
    "start": "2026-12-22T19:30:00+01:00",
-   "status": "on_sale",
+   "status": "not_on_sale",
    "subtitle": "",
    "title": "Црно злато",
    "url": "https://www.bdp.rs/cir/predstave-cir/crno-zlato-2",
@@ -2131,7 +2130,7 @@
    "available": 100,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1188",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "OPERA ZA DECU",
     "shop_id": "1188"
    },
@@ -2150,7 +2149,7 @@
    "available": 136,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1207",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "DRAMA",
     "shop_id": "1207"
    },
@@ -2169,7 +2168,7 @@
    "available": 80,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1205",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "MJUZIKL",
     "shop_id": "1205"
    },
@@ -2188,7 +2187,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1209",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1209"
    },
@@ -2204,10 +2203,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:godisnji-koncert-laureat-202612252000": {
-   "available": 14,
+   "available": 15,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1198",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "GOSTUJUĆI PROGRAM",
     "shop_id": "1198"
    },
@@ -2226,7 +2225,7 @@
    "available": 172,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1206",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "DRAMA",
     "shop_id": "1206"
    },
@@ -2245,7 +2244,7 @@
    "available": 113,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1202",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1202"
    },
@@ -2264,7 +2263,7 @@
    "available": 138,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1204",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "DRAMA",
     "shop_id": "1204"
    },
@@ -2280,10 +2279,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291630": {
-   "available": 120,
+   "available": 118,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -2302,7 +2301,7 @@
    "available": 93,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -2321,7 +2320,7 @@
    "available": 181,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -2340,7 +2339,7 @@
    "available": 172,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -2359,7 +2358,7 @@
    "available": 196,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -2378,7 +2377,7 @@
    "available": 179,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -2397,7 +2396,7 @@
    "available": 25,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1197",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "DRAMA",
     "shop_id": "1197"
    },
@@ -2416,7 +2415,7 @@
    "available": 142,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -2435,7 +2434,7 @@
    "available": 142,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1208",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "DRAMA",
     "shop_id": "1208"
    },
@@ -2454,7 +2453,7 @@
    "available": 30,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1210",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "DRAMA",
     "shop_id": "1210"
    },
@@ -2491,7 +2490,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1212",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1212"
    },
@@ -2510,7 +2509,7 @@
    "available": 140,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1203",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "MJUZIKL-OPERETA",
     "shop_id": "1203"
    },
@@ -2529,7 +2528,7 @@
    "available": 29,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1211",
    "extra": {
-    "counted_at": "2026-12-22T20:07:56+01:00",
+    "counted_at": "2026-12-22T21:08:05+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1211"
    },
@@ -8984,6 +8983,10 @@
     [
      "2026-12-22T20:07:56+01:00",
      14
+    ],
+    [
+     "2026-12-22T21:08:05+01:00",
+     15
     ]
    ],
    "on_sale": "2026-12-08T12:07:38+01:00",
@@ -12550,6 +12553,10 @@
     [
      "2026-12-22T16:07:44+01:00",
      120
+    ],
+    [
+     "2026-12-22T21:08:05+01:00",
+     118
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -26322,14 +26329,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-22T20:07:56+01:00",
+  "bdp": "2026-12-22T21:08:05+01:00",
   "jdp": "2026-12-22T19:07:44+01:00",
-  "kolarac": "2026-12-22T20:07:56+01:00",
-  "madlenianum": "2026-12-22T20:07:56+01:00",
-  "madlenianum_tickets": "2026-12-22T20:07:56+01:00",
-  "narodno": "2026-12-22T20:07:56+01:00",
-  "sava_centar": "2026-12-22T20:07:56+01:00",
-  "terazije": "2026-12-22T20:07:56+01:00"
+  "kolarac": "2026-12-22T21:08:05+01:00",
+  "madlenianum": "2026-12-22T21:08:05+01:00",
+  "madlenianum_tickets": "2026-12-22T21:08:05+01:00",
+  "narodno": "2026-12-22T21:08:05+01:00",
+  "sava_centar": "2026-12-22T21:08:05+01:00",
+  "terazije": "2026-12-22T21:08:05+01:00"
  },
  "season": {
   "live": {
