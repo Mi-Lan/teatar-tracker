@@ -1,5 +1,14 @@
 {
- "health": {},
+ "health": {
+  "jdp": {
+   "fails": 1,
+   "last_error": "returned 0 performances"
+  },
+  "madlenianum": {
+   "fails": 1,
+   "last_error": "ConnectTimeout: timed out"
+  }
+ },
  "initialized": true,
  "known_titles": {
   "bdp": [
@@ -5287,7 +5296,7 @@
    "source_id": "1305",
    "stage": "Велика сцена",
    "start": "2026-12-22T19:30:00+01:00",
-   "status": "low",
+   "status": "sold_out",
    "subtitle": "Мјузикл у режији Кокана Младеновића",
    "title": "ЗОНА ЗАМФИРОВА",
    "url": "https://pozoristeterazije.com/predstave/zona-zamfirova/",
@@ -26290,14 +26299,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-22T17:07:40+01:00",
+  "bdp": "2026-12-22T18:09:54+01:00",
   "jdp": "2026-12-22T17:07:40+01:00",
-  "kolarac": "2026-12-22T17:07:40+01:00",
+  "kolarac": "2026-12-22T18:09:54+01:00",
   "madlenianum": "2026-12-22T17:07:40+01:00",
-  "madlenianum_tickets": "2026-12-22T17:07:40+01:00",
-  "narodno": "2026-12-22T17:07:40+01:00",
-  "sava_centar": "2026-12-22T17:07:40+01:00",
-  "terazije": "2026-12-22T17:07:40+01:00"
+  "madlenianum_tickets": "2026-12-22T18:09:54+01:00",
+  "narodno": "2026-12-22T18:09:54+01:00",
+  "sava_centar": "2026-12-22T18:09:54+01:00",
+  "terazije": "2026-12-22T18:09:54+01:00"
  },
  "season": {
   "live": {
