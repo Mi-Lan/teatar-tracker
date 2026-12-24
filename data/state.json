@@ -1,5 +1,10 @@
 {
- "health": {},
+ "health": {
+  "jdp": {
+   "fails": 1,
+   "last_error": "returned 0 performances"
+  }
+ },
  "initialized": true,
  "known_titles": {
   "bdp": [
@@ -2134,7 +2139,7 @@
    "available": 136,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1207",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "DRAMA",
     "shop_id": "1207"
    },
@@ -2150,10 +2155,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:evita-202701261930": {
-   "available": 71,
+   "available": 98,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1205",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "MJUZIKL",
     "shop_id": "1205"
    },
@@ -2172,7 +2177,7 @@
    "available": 46,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1209",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1209"
    },
@@ -2209,7 +2214,7 @@
    "available": 172,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1206",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "DRAMA",
     "shop_id": "1206"
    },
@@ -2225,10 +2230,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:gospodin-u-cizmama-od-dima-202702011930": {
-   "available": 103,
+   "available": 101,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1202",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1202"
    },
@@ -2247,7 +2252,7 @@
    "available": 138,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1204",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "DRAMA",
     "shop_id": "1204"
    },
@@ -2263,10 +2268,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291630": {
-   "available": 109,
+   "available": 116,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -2285,7 +2290,7 @@
    "available": 81,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -2301,10 +2306,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701091630": {
-   "available": 197,
+   "available": 194,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -2323,7 +2328,7 @@
    "available": 221,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -2339,10 +2344,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701221630": {
-   "available": 150,
+   "available": 169,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -2358,10 +2363,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701221930": {
-   "available": 173,
+   "available": 186,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -2380,7 +2385,7 @@
    "available": 43,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1197",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "DRAMA",
     "shop_id": "1197"
    },
@@ -2396,10 +2401,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:posle-pada-202701131930": {
-   "available": 164,
+   "available": 166,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -2415,10 +2420,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:posle-pada-202702101930": {
-   "available": 141,
+   "available": 142,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1208",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "DRAMA",
     "shop_id": "1208"
    },
@@ -2437,7 +2442,7 @@
    "available": 48,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1210",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "DRAMA",
     "shop_id": "1210"
    },
@@ -2474,7 +2479,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1212",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1212"
    },
@@ -2490,10 +2495,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:vesela-udovica-202701181930": {
-   "available": 136,
+   "available": 191,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1203",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "MJUZIKL-OPERETA",
     "shop_id": "1203"
    },
@@ -2512,7 +2517,7 @@
    "available": 47,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1211",
    "extra": {
-    "counted_at": "2026-12-24T16:07:38+01:00",
+    "counted_at": "2026-12-24T17:07:52+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1211"
    },
@@ -2852,19 +2857,17 @@
    "venue": "narodno"
   },
   "narodno:6363": {
-   "available": 2,
-   "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6363",
+   "available": null,
+   "buy_url": "",
    "extra": {
-    "counted_at": "2026-12-24T16:07:24+01:00",
-    "repid": "6363",
-    "seats": 224
+    "repid": "6363"
    },
    "price": "",
    "sales_start": null,
    "source_id": "6363",
    "stage": "Велика сцена",
    "start": "2026-12-25T19:00:00+01:00",
-   "status": "low",
+   "status": "sold_out",
    "subtitle": "балет П. И. Чајковског",
    "title": "Крцко Орашчић",
    "url": "https://www.narodnopozoriste.rs/predstave/krcko-orascic?m=x089bb05e206a8409fee0673681b06501",
@@ -5399,7 +5402,7 @@
    "source_id": "1318",
    "stage": "Велика сцена",
    "start": "2027-01-17T19:30:00+01:00",
-   "status": "on_sale",
+   "status": "low",
    "subtitle": "Mјузикл у режији Југа Радивојевића",
    "title": "MAMMA MIA!",
    "url": "https://pozoristeterazije.com/predstave/mamma-mia/",
@@ -5453,7 +5456,7 @@
    "source_id": "1321",
    "stage": "Велика сцена",
    "start": "2027-01-22T19:30:00+01:00",
-   "status": "on_sale",
+   "status": "low",
    "subtitle": "Mјузикл у режији Југа Радивојевића",
    "title": "MAMMA MIA!",
    "url": "https://pozoristeterazije.com/predstave/mamma-mia/",
@@ -8855,6 +8858,10 @@
     [
      "2026-12-24T16:07:38+01:00",
      71
+    ],
+    [
+     "2026-12-24T17:07:52+01:00",
+     98
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -9733,6 +9740,10 @@
     [
      "2026-12-24T15:07:41+01:00",
      103
+    ],
+    [
+     "2026-12-24T17:07:52+01:00",
+     101
     ]
    ],
    "on_sale": "2026-12-17T16:07:44+01:00",
@@ -12961,6 +12972,10 @@
     [
      "2026-12-24T16:07:38+01:00",
      109
+    ],
+    [
+     "2026-12-24T17:07:52+01:00",
+     116
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -14037,6 +14052,10 @@
     [
      "2026-12-24T12:07:47+01:00",
      197
+    ],
+    [
+     "2026-12-24T17:07:52+01:00",
+     194
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -14433,6 +14452,10 @@
     [
      "2026-12-24T00:07:39+01:00",
      150
+    ],
+    [
+     "2026-12-24T17:07:52+01:00",
+     169
     ]
    ],
    "on_sale": "2026-12-16T16:07:40+01:00",
@@ -14537,6 +14560,10 @@
     [
      "2026-12-24T16:07:38+01:00",
      173
+    ],
+    [
+     "2026-12-24T17:07:52+01:00",
+     186
     ]
    ],
    "on_sale": "2026-12-16T16:07:40+01:00",
@@ -15914,6 +15941,10 @@
     [
      "2026-12-24T16:07:38+01:00",
      164
+    ],
+    [
+     "2026-12-24T17:07:52+01:00",
+     166
     ]
    ],
    "on_sale": "2026-11-24T20:07:38+01:00",
@@ -15962,6 +15993,10 @@
     [
      "2026-12-24T16:07:38+01:00",
      141
+    ],
+    [
+     "2026-12-24T17:07:52+01:00",
+     142
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -16388,6 +16423,10 @@
     [
      "2026-12-24T16:07:38+01:00",
      136
+    ],
+    [
+     "2026-12-24T17:07:52+01:00",
+     191
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -27683,6 +27722,7 @@
    "venue": "terazije"
   },
   "terazije:1318": {
+   "low": "2026-12-24T17:07:52+01:00",
    "on_sale": "2026-12-24T00:07:39+01:00",
    "start": "2027-01-17T19:30:00+01:00",
    "title": "MAMMA MIA!",
@@ -27701,6 +27741,7 @@
    "venue": "terazije"
   },
   "terazije:1321": {
+   "low": "2026-12-24T17:07:52+01:00",
    "on_sale": "2026-12-24T00:07:39+01:00",
    "start": "2027-01-22T19:30:00+01:00",
    "title": "MAMMA MIA!",
@@ -27722,14 +27763,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-24T16:07:38+01:00",
+  "bdp": "2026-12-24T17:07:52+01:00",
   "jdp": "2026-12-24T16:07:38+01:00",
-  "kolarac": "2026-12-24T16:07:38+01:00",
-  "madlenianum": "2026-12-24T16:07:38+01:00",
-  "madlenianum_tickets": "2026-12-24T16:07:38+01:00",
-  "narodno": "2026-12-24T16:07:38+01:00",
-  "sava_centar": "2026-12-24T16:07:38+01:00",
-  "terazije": "2026-12-24T16:07:38+01:00"
+  "kolarac": "2026-12-24T17:07:52+01:00",
+  "madlenianum": "2026-12-24T17:07:52+01:00",
+  "madlenianum_tickets": "2026-12-24T17:07:52+01:00",
+  "narodno": "2026-12-24T17:07:52+01:00",
+  "sava_centar": "2026-12-24T17:07:52+01:00",
+  "terazije": "2026-12-24T17:07:52+01:00"
  },
  "season": {
   "live": {
