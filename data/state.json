@@ -2127,7 +2127,7 @@
    "available": 136,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1207",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "DRAMA",
     "shop_id": "1207"
    },
@@ -2143,10 +2143,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:evita-202701261930": {
-   "available": 75,
+   "available": 73,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1205",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "MJUZIKL",
     "shop_id": "1205"
    },
@@ -2165,7 +2165,7 @@
    "available": 48,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1209",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1209"
    },
@@ -2181,19 +2181,18 @@
    "venue": "madlenianum"
   },
   "madlenianum:godisnji-koncert-laureat-202612252000": {
-   "available": 1,
-   "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1198",
+   "available": null,
+   "buy_url": "https://tickets.operatheatremadlenianum.com/sr",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
     "genre": "GOSTUJUĆI PROGRAM",
-    "shop_id": "1198"
+    "shop_id": ""
    },
    "price": "",
    "sales_start": null,
    "source_id": "godisnji-koncert-laureat-202612252000",
    "stage": "Velika scena",
    "start": "2026-12-25T20:00:00+01:00",
-   "status": "on_sale",
+   "status": "sold_out",
    "subtitle": "AKUD ŠPANAC",
    "title": "GODIŠNJI KONCERT LAUREAT",
    "url": "https://operatheatremadlenianum.com/godisnji-koncert-laureat",
@@ -2203,7 +2202,7 @@
    "available": 172,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1206",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "DRAMA",
     "shop_id": "1206"
    },
@@ -2219,10 +2218,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:gospodin-u-cizmama-od-dima-202702011930": {
-   "available": 105,
+   "available": 103,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1202",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1202"
    },
@@ -2241,7 +2240,7 @@
    "available": 138,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1204",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "DRAMA",
     "shop_id": "1204"
    },
@@ -2257,10 +2256,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291630": {
-   "available": 116,
+   "available": 114,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -2279,7 +2278,7 @@
    "available": 81,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -2298,7 +2297,7 @@
    "available": 197,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -2317,7 +2316,7 @@
    "available": 221,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -2336,7 +2335,7 @@
    "available": 150,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -2352,10 +2351,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701221930": {
-   "available": 173,
+   "available": 171,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -2374,7 +2373,7 @@
    "available": 43,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1197",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "DRAMA",
     "shop_id": "1197"
    },
@@ -2393,7 +2392,7 @@
    "available": 166,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -2412,7 +2411,7 @@
    "available": 142,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1208",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "DRAMA",
     "shop_id": "1208"
    },
@@ -2431,7 +2430,7 @@
    "available": 48,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1210",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "DRAMA",
     "shop_id": "1210"
    },
@@ -2468,7 +2467,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1212",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1212"
    },
@@ -2487,7 +2486,7 @@
    "available": 138,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1203",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "MJUZIKL-OPERETA",
     "shop_id": "1203"
    },
@@ -2506,7 +2505,7 @@
    "available": 47,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1211",
    "extra": {
-    "counted_at": "2026-12-24T14:07:39+01:00",
+    "counted_at": "2026-12-24T15:07:41+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1211"
    },
@@ -2979,7 +2978,7 @@
    "source_id": "6494",
    "stage": "Сцена „Раша Плаовић”",
    "start": "2026-12-27T20:30:00+01:00",
-   "status": "on_sale",
+   "status": "low",
    "subtitle": "драма Иване Жигон, по мотивима живота и дела Ива Андрића",
    "title": "Андрић и Јелена",
    "url": "https://www.narodnopozoriste.rs/predstave/andric-i-jelena?m=x63507fcf398f762863839de626edc91c",
@@ -3299,7 +3298,7 @@
    "stage": "Велика сцена",
    "start": "2027-01-30T19:00:00+01:00",
    "status": "on_sale",
-   "subtitle": "опера Ђузепеа Вердија",
+   "subtitle": "опера Ђузепа Вердија",
    "title": "Риголето",
    "url": "https://www.narodnopozoriste.rs/predstave/rigoleto?m=xa39ab22138996466367ebe18791c6c3b",
    "venue": "narodno"
@@ -3375,7 +3374,7 @@
    "stage": "Велика сцена",
    "start": "2027-02-03T19:00:00+01:00",
    "status": "on_sale",
-   "subtitle": "опера Ђузепеа Вердија",
+   "subtitle": "опера Ђузепа Вердија",
    "title": "Риголето",
    "url": "https://www.narodnopozoriste.rs/predstave/rigoleto?m=x32603f7aef266a3e3451af3187b17287",
    "venue": "narodno"
@@ -4135,7 +4134,7 @@
    "stage": "Велика сцена",
    "start": "2027-02-27T19:00:00+01:00",
    "status": "on_sale",
-   "subtitle": "опера Ђузепеа Вердија",
+   "subtitle": "опера Ђузепа Вердија",
    "title": "Дон Карлос",
    "url": "https://www.narodnopozoriste.rs/predstave/don-karlos?m=x6b6fcc2fdda9e6e8b7ccd429a411464a",
    "venue": "narodno"
@@ -4382,7 +4381,7 @@
    "stage": "Велика сцена",
    "start": "2027-03-31T19:00:00+02:00",
    "status": "on_sale",
-   "subtitle": "опера Ђузепеа Вердија",
+   "subtitle": "опера Ђузепа Вердија",
    "title": "Набуко",
    "url": "https://www.narodnopozoriste.rs/predstave/nabuko?m=xcabf97002cd426b5b5485bf43db9eff0",
    "venue": "narodno"
@@ -4420,7 +4419,7 @@
    "stage": "Велика сцена",
    "start": "2027-01-23T19:00:00+01:00",
    "status": "on_sale",
-   "subtitle": "опера Ђузепеа Вердија",
+   "subtitle": "опера Ђузепа Вердија",
    "title": "Набуко",
    "url": "https://www.narodnopozoriste.rs/predstave/nabuko?m=x841bda7f3da0562a601cb737ba1d3c6b",
    "venue": "narodno"
@@ -8809,6 +8808,10 @@
     [
      "2026-12-24T13:07:43+01:00",
      75
+    ],
+    [
+     "2026-12-24T15:07:41+01:00",
+     73
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -9679,6 +9682,10 @@
     [
      "2026-12-24T08:07:54+01:00",
      105
+    ],
+    [
+     "2026-12-24T15:07:41+01:00",
+     103
     ]
    ],
    "on_sale": "2026-12-17T16:07:44+01:00",
@@ -12899,6 +12906,10 @@
     [
      "2026-12-24T13:07:43+01:00",
      116
+    ],
+    [
+     "2026-12-24T15:07:41+01:00",
+     114
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -14467,6 +14478,10 @@
     [
      "2026-12-24T00:07:39+01:00",
      173
+    ],
+    [
+     "2026-12-24T15:07:41+01:00",
+     171
     ]
    ],
    "on_sale": "2026-12-16T16:07:40+01:00",
@@ -24111,6 +24126,7 @@
      64
     ]
    ],
+   "low": "2026-12-24T15:07:41+01:00",
    "on_sale": "2026-11-20T11:07:52+01:00",
    "seats": 323,
    "start": "2026-12-27T20:30:00+01:00",
@@ -27628,14 +27644,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-24T14:07:39+01:00",
-  "jdp": "2026-12-24T14:07:39+01:00",
-  "kolarac": "2026-12-24T14:07:39+01:00",
-  "madlenianum": "2026-12-24T14:07:39+01:00",
-  "madlenianum_tickets": "2026-12-24T14:07:39+01:00",
-  "narodno": "2026-12-24T14:07:39+01:00",
-  "sava_centar": "2026-12-24T14:07:39+01:00",
-  "terazije": "2026-12-24T14:07:39+01:00"
+  "bdp": "2026-12-24T15:07:41+01:00",
+  "jdp": "2026-12-24T15:07:41+01:00",
+  "kolarac": "2026-12-24T15:07:41+01:00",
+  "madlenianum": "2026-12-24T15:07:41+01:00",
+  "madlenianum_tickets": "2026-12-24T15:07:41+01:00",
+  "narodno": "2026-12-24T15:07:41+01:00",
+  "sava_centar": "2026-12-24T15:07:41+01:00",
+  "terazije": "2026-12-24T15:07:41+01:00"
  },
  "season": {
   "live": {
