@@ -1,10 +1,5 @@
 {
- "health": {
-  "jdp": {
-   "fails": 1,
-   "last_error": "returned 0 performances"
-  }
- },
+ "health": {},
  "initialized": true,
  "known_titles": {
   "bdp": [
@@ -2274,17 +2269,16 @@
   },
   "jdp:202701122000-karijera-gospodina-dizme": {
    "available": null,
-   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1293",
+   "buy_url": "",
    "extra": {
-    "label": "Manje od 10% slobodnih mesta",
-    "prostorterminid": "1293"
+    "label": "Rasprodato"
    },
    "price": "",
    "sales_start": null,
    "source_id": "202701122000-karijera-gospodina-dizme",
    "stage": "SCENA LJUBA TADIĆ",
    "start": "2027-01-12T20:00:00+01:00",
-   "status": "low",
+   "status": "sold_out",
    "subtitle": "Tadeuš Dolenga Mostovič",
    "title": "Karijera gospodina Dizme",
    "url": "https://www.jdp.rs/performance/karijera-gospodina-dizme/",
@@ -2363,17 +2357,16 @@
   },
   "jdp:202701182000-karijera-gospodina-dizme": {
    "available": null,
-   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1297",
+   "buy_url": "",
    "extra": {
-    "label": "Manje od 10% slobodnih mesta",
-    "prostorterminid": "1297"
+    "label": "Rasprodato"
    },
    "price": "",
    "sales_start": null,
    "source_id": "202701182000-karijera-gospodina-dizme",
    "stage": "SCENA LJUBA TADIĆ",
    "start": "2027-01-18T20:00:00+01:00",
-   "status": "low",
+   "status": "sold_out",
    "subtitle": "Tadeuš Dolenga Mostovič",
    "title": "Karijera gospodina Dizme",
    "url": "https://www.jdp.rs/performance/karijera-gospodina-dizme/",
@@ -2508,7 +2501,7 @@
    "available": null,
    "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1317",
    "extra": {
-    "label": "Manje od 10% slobodnih mesta",
+    "label": "",
     "prostorterminid": "1317"
    },
    "price": "",
@@ -2516,7 +2509,7 @@
    "source_id": "202701232030-inter-alia",
    "stage": "STUDIO ĆIRILOV",
    "start": "2027-01-23T20:30:00+01:00",
-   "status": "low",
+   "status": "on_sale",
    "subtitle": "Suzie Miller",
    "title": "Inter Alia",
    "url": "https://www.jdp.rs/performance/inter-alia/",
@@ -2594,17 +2587,16 @@
   },
   "jdp:202701272000-edip": {
    "available": null,
-   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1303",
+   "buy_url": "",
    "extra": {
-    "label": "Manje od 10% slobodnih mesta",
-    "prostorterminid": "1303"
+    "label": "Rasprodato"
    },
    "price": "",
    "sales_start": null,
    "source_id": "202701272000-edip",
    "stage": "SCENA LJUBA TADIĆ",
    "start": "2027-01-27T20:00:00+01:00",
-   "status": "low",
+   "status": "sold_out",
    "subtitle": "Sofokle",
    "title": "Edip",
    "url": "https://www.jdp.rs/performance/edip/",
@@ -2683,17 +2675,16 @@
   },
   "jdp:202701312000-narodni-poslanik": {
    "available": null,
-   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1306",
+   "buy_url": "",
    "extra": {
-    "label": "Manje od 10% slobodnih mesta",
-    "prostorterminid": "1306"
+    "label": "Rasprodato"
    },
    "price": "",
    "sales_start": null,
    "source_id": "202701312000-narodni-poslanik",
    "stage": "SCENA LJUBA TADIĆ",
    "start": "2027-01-31T20:00:00+01:00",
-   "status": "low",
+   "status": "sold_out",
    "subtitle": "Branislav Nušić",
    "title": "Narodni poslanik",
    "url": "https://www.jdp.rs/performance/narodni-poslanik/%20%20%20",
@@ -2736,10 +2727,10 @@
    "venue": "kolarac"
   },
   "madlenianum:da-krenemo-ispocetka-202701211930": {
-   "available": 128,
+   "available": 126,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1207",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "DRAMA",
     "shop_id": "1207"
    },
@@ -2755,10 +2746,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:evita-202701261930": {
-   "available": 77,
+   "available": 76,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1205",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "MJUZIKL",
     "shop_id": "1205"
    },
@@ -2777,7 +2768,7 @@
    "available": 36,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1209",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1209"
    },
@@ -2811,10 +2802,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:gordost-i-predrasude-202701191930": {
-   "available": 170,
+   "available": 168,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1206",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "DRAMA",
     "shop_id": "1206"
    },
@@ -2833,7 +2824,7 @@
    "available": 78,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1202",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1202"
    },
@@ -2852,7 +2843,7 @@
    "available": 131,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1204",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "DRAMA",
     "shop_id": "1204"
    },
@@ -2868,10 +2859,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291630": {
-   "available": 106,
+   "available": 104,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -2890,7 +2881,7 @@
    "available": 55,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -2906,10 +2897,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701091630": {
-   "available": 156,
+   "available": 154,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -2928,7 +2919,7 @@
    "available": 195,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -2947,7 +2938,7 @@
    "available": 163,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -2966,7 +2957,7 @@
    "available": 167,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -2985,7 +2976,7 @@
    "available": 28,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1197",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "DRAMA",
     "shop_id": "1197"
    },
@@ -3004,7 +2995,7 @@
    "available": 147,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -3023,7 +3014,7 @@
    "available": 142,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1208",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "DRAMA",
     "shop_id": "1208"
    },
@@ -3042,7 +3033,7 @@
    "available": 39,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1210",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "DRAMA",
     "shop_id": "1210"
    },
@@ -3079,7 +3070,7 @@
    "available": 13,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1212",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1212"
    },
@@ -3098,7 +3089,7 @@
    "available": 178,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1203",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "MJUZIKL-OPERETA",
     "shop_id": "1203"
    },
@@ -3117,7 +3108,7 @@
    "available": 39,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1211",
    "extra": {
-    "counted_at": "2026-12-25T17:28:22+01:00",
+    "counted_at": "2026-12-25T18:07:39+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1211"
    },
@@ -5803,7 +5794,7 @@
    "source_id": "1307",
    "stage": "Велика сцена",
    "start": "2026-12-25T19:30:00+01:00",
-   "status": "sold_out",
+   "status": "low",
    "subtitle": "Мјузикл у режији Југа Радивојевића",
    "title": "ФАНТОМ ИЗ ОПЕРЕ",
    "url": "https://pozoristeterazije.com/predstave/fantom-iz-opere/",
@@ -8014,6 +8005,7 @@
   "jdp:202701122000-karijera-gospodina-dizme": {
    "low": "2026-12-25T14:07:46+01:00",
    "on_sale": "2026-12-25T13:07:43+01:00",
+   "sold_out": "2026-12-25T18:07:39+01:00",
    "start": "2027-01-12T20:00:00+01:00",
    "title": "Karijera gospodina Dizme",
    "venue": "jdp"
@@ -8048,6 +8040,7 @@
   "jdp:202701182000-karijera-gospodina-dizme": {
    "low": "2026-12-25T13:07:43+01:00",
    "on_sale": "2026-12-25T13:07:43+01:00",
+   "sold_out": "2026-12-25T18:07:39+01:00",
    "start": "2027-01-18T20:00:00+01:00",
    "title": "Karijera gospodina Dizme",
    "venue": "jdp"
@@ -8824,6 +8817,10 @@
     [
      "2026-12-25T16:07:43+01:00",
      128
+    ],
+    [
+     "2026-12-25T18:07:39+01:00",
+     126
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -9717,6 +9714,10 @@
     [
      "2026-12-25T17:28:22+01:00",
      77
+    ],
+    [
+     "2026-12-25T18:07:39+01:00",
+     76
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -10238,6 +10239,10 @@
     [
      "2026-12-25T13:07:43+01:00",
      170
+    ],
+    [
+     "2026-12-25T18:07:39+01:00",
+     168
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -14027,6 +14032,10 @@
     [
      "2026-12-25T16:07:43+01:00",
      106
+    ],
+    [
+     "2026-12-25T18:07:39+01:00",
+     104
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -15203,6 +15212,10 @@
     [
      "2026-12-25T17:28:22+01:00",
      156
+    ],
+    [
+     "2026-12-25T18:07:39+01:00",
+     154
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -29538,14 +29551,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-25T17:28:22+01:00",
-  "jdp": "2026-12-25T17:07:46+01:00",
-  "kolarac": "2026-12-25T17:28:22+01:00",
-  "madlenianum": "2026-12-25T17:28:22+01:00",
-  "madlenianum_tickets": "2026-12-25T17:28:22+01:00",
-  "narodno": "2026-12-25T17:28:22+01:00",
-  "sava_centar": "2026-12-25T17:28:22+01:00",
-  "terazije": "2026-12-25T17:28:22+01:00"
+  "bdp": "2026-12-25T18:07:39+01:00",
+  "jdp": "2026-12-25T18:07:39+01:00",
+  "kolarac": "2026-12-25T18:07:39+01:00",
+  "madlenianum": "2026-12-25T18:07:39+01:00",
+  "madlenianum_tickets": "2026-12-25T18:07:39+01:00",
+  "narodno": "2026-12-25T18:07:39+01:00",
+  "sava_centar": "2026-12-25T18:07:39+01:00",
+  "terazije": "2026-12-25T18:07:39+01:00"
  },
  "season": {
   "live": {
