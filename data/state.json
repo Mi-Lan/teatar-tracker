@@ -36,6 +36,7 @@
    "gubitnik",
    "heda gabler",
    "hotel slobodan promet",
+   "inter alia",
    "jesen fall",
    "karijera gospodina dizme",
    "limeni dobos",
@@ -53,7 +54,8 @@
    "sofka",
    "sveti georgije ubiva azdahu",
    "vatre",
-   "vrat od stakla"
+   "vrat od stakla",
+   "zasto je poludeo gospodin r"
   ],
   "kolarac": [
    "58 bemus arkadij volodos klavir",
@@ -438,6 +440,114 @@
    "ever_on_sale": true,
    "first_seen": "2026-11-24T14:07:41+01:00",
    "on_sale_since": "2026-11-24T17:07:36+01:00"
+  },
+  "jdp:202701102000-mihael-kolhas": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701112000-karijera-gospodina-dizme": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701122000-karijera-gospodina-dizme": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701142000-razvojni-put-bore-snajdera": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701152000-putujuce-pozoriste-sopalovic": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701172000-garderober": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701172030-inter-alia": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701182000-karijera-gospodina-dizme": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701182030-moj-muz": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701192000-cudo-u-sarganu": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701192030-gubitnik": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701202000-narodni-poslanik": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701202030-mama": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701212000-heda-gabler": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701222030-preobrazaj": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701232030-inter-alia": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701242030-moj-muz": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701252000-vatre": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701252030-slika-dorijana-greja": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701262000-ricard-drugi": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701272000-edip": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701282000-zasto-je-poludeo-gospodin-r": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701292000-sirano": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701292030-inter-alia": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701302030-beogradska-trilogija": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701312000-narodni-poslanik": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-25T13:07:43+01:00"
+  },
+  "jdp:202701312030-mama": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-25T13:07:43+01:00"
   },
   "kolarac:27040": {
    "ever_on_sale": true,
@@ -1631,6 +1741,29 @@
   "new_date:jdp:202612272000-edip": "2026-11-24T14:07:41+01:00",
   "new_date:jdp:202612282000-narodni-poslanik": "2026-11-24T14:07:41+01:00",
   "new_date:jdp:202612292000-narodni-poslanik": "2026-11-24T14:07:41+01:00",
+  "new_date:jdp:202701102000-mihael-kolhas": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701112000-karijera-gospodina-dizme": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701122000-karijera-gospodina-dizme": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701142000-razvojni-put-bore-snajdera": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701152000-putujuce-pozoriste-sopalovic": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701172000-garderober": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701182000-karijera-gospodina-dizme": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701182030-moj-muz": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701192000-cudo-u-sarganu": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701192030-gubitnik": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701202000-narodni-poslanik": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701202030-mama": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701212000-heda-gabler": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701222030-preobrazaj": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701242030-moj-muz": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701252000-vatre": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701252030-slika-dorijana-greja": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701262000-ricard-drugi": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701272000-edip": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701292000-sirano": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701302030-beogradska-trilogija": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701312000-narodni-poslanik": "2026-12-25T13:07:43+01:00",
+  "new_date:jdp:202701312030-mama": "2026-12-25T13:07:43+01:00",
   "new_date:madlenianum:evita-202612021930": "2026-11-17T19:30:00+01:00",
   "new_date:madlenianum:evita-202701261930": "2026-12-18T16:07:41+01:00",
   "new_date:madlenianum:feliks-i-doris-202612102000": "2026-11-24T20:07:38+01:00",
@@ -1807,6 +1940,10 @@
   "new_show:jdp:202612232000-karijera-gospodina-dizme": "2026-11-24T14:07:41+01:00",
   "new_show:jdp:202612242000-karijera-gospodina-dizme": "2026-11-24T14:07:41+01:00",
   "new_show:jdp:202612262000-karijera-gospodina-dizme": "2026-11-24T14:07:41+01:00",
+  "new_show:jdp:202701172030-inter-alia": "2026-12-25T13:07:43+01:00",
+  "new_show:jdp:202701232030-inter-alia": "2026-12-25T13:07:43+01:00",
+  "new_show:jdp:202701282000-zasto-je-poludeo-gospodin-r": "2026-12-25T13:07:43+01:00",
+  "new_show:jdp:202701292030-inter-alia": "2026-12-25T13:07:43+01:00",
   "new_show:kolarac:28564": "2026-11-25T14:07:35+01:00",
   "new_show:madlenianum:;-202611291200": "2026-11-25T12:07:36+01:00",
   "new_show:madlenianum:;-202612252000": "2026-12-04T12:07:39+01:00",
@@ -2093,6 +2230,485 @@
    "url": "https://www.jdp.rs/performance/narodni-poslanik/%20%20%20",
    "venue": "jdp"
   },
+  "jdp:202701102000-mihael-kolhas": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1291",
+   "extra": {
+    "label": "",
+    "prostorterminid": "1291"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701102000-mihael-kolhas",
+   "stage": "SCENA LJUBA TADIĆ",
+   "start": "2027-01-10T20:00:00+01:00",
+   "status": "on_sale",
+   "subtitle": "Hajnrih fon Klajst",
+   "title": "Mihael Kolhas",
+   "url": "https://www.jdp.rs/performance/mihael-kolhas/",
+   "venue": "jdp"
+  },
+  "jdp:202701112000-karijera-gospodina-dizme": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1292",
+   "extra": {
+    "label": "Manje od 10% slobodnih mesta",
+    "prostorterminid": "1292"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701112000-karijera-gospodina-dizme",
+   "stage": "SCENA LJUBA TADIĆ",
+   "start": "2027-01-11T20:00:00+01:00",
+   "status": "low",
+   "subtitle": "Tadeuš Dolenga Mostovič",
+   "title": "Karijera gospodina Dizme",
+   "url": "https://www.jdp.rs/performance/karijera-gospodina-dizme/",
+   "venue": "jdp"
+  },
+  "jdp:202701122000-karijera-gospodina-dizme": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1293",
+   "extra": {
+    "label": "",
+    "prostorterminid": "1293"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701122000-karijera-gospodina-dizme",
+   "stage": "SCENA LJUBA TADIĆ",
+   "start": "2027-01-12T20:00:00+01:00",
+   "status": "on_sale",
+   "subtitle": "Tadeuš Dolenga Mostovič",
+   "title": "Karijera gospodina Dizme",
+   "url": "https://www.jdp.rs/performance/karijera-gospodina-dizme/",
+   "venue": "jdp"
+  },
+  "jdp:202701142000-razvojni-put-bore-snajdera": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1294",
+   "extra": {
+    "label": "",
+    "prostorterminid": "1294"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701142000-razvojni-put-bore-snajdera",
+   "stage": "SCENA LJUBA TADIĆ",
+   "start": "2027-01-14T20:00:00+01:00",
+   "status": "on_sale",
+   "subtitle": "Aleksandar Popović",
+   "title": "Razvojni put Bore šnajdera",
+   "url": "https://www.jdp.rs/performance/razvojni-put-bore-snajdera/",
+   "venue": "jdp"
+  },
+  "jdp:202701152000-putujuce-pozoriste-sopalovic": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "label": "Rasprodato"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701152000-putujuce-pozoriste-sopalovic",
+   "stage": "SCENA LJUBA TADIĆ",
+   "start": "2027-01-15T20:00:00+01:00",
+   "status": "sold_out",
+   "subtitle": "Ljubomir Simović",
+   "title": "Putujuće pozorište Šopalović",
+   "url": "https://www.jdp.rs/performance/putujuce-pozoriste-sopalovic/",
+   "venue": "jdp"
+  },
+  "jdp:202701172000-garderober": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1296",
+   "extra": {
+    "label": "",
+    "prostorterminid": "1296"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701172000-garderober",
+   "stage": "SCENA LJUBA TADIĆ",
+   "start": "2027-01-17T20:00:00+01:00",
+   "status": "on_sale",
+   "subtitle": "Ronald Harvud",
+   "title": "Garderober",
+   "url": "https://www.jdp.rs/en/performance/the-dresser/",
+   "venue": "jdp"
+  },
+  "jdp:202701172030-inter-alia": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1316",
+   "extra": {
+    "label": "",
+    "prostorterminid": "1316"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701172030-inter-alia",
+   "stage": "STUDIO ĆIRILOV",
+   "start": "2027-01-17T20:30:00+01:00",
+   "status": "on_sale",
+   "subtitle": "Suzie Miller",
+   "title": "Inter Alia",
+   "url": "https://www.jdp.rs/performance/inter-alia/",
+   "venue": "jdp"
+  },
+  "jdp:202701182000-karijera-gospodina-dizme": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1297",
+   "extra": {
+    "label": "Manje od 10% slobodnih mesta",
+    "prostorterminid": "1297"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701182000-karijera-gospodina-dizme",
+   "stage": "SCENA LJUBA TADIĆ",
+   "start": "2027-01-18T20:00:00+01:00",
+   "status": "low",
+   "subtitle": "Tadeuš Dolenga Mostovič",
+   "title": "Karijera gospodina Dizme",
+   "url": "https://www.jdp.rs/performance/karijera-gospodina-dizme/",
+   "venue": "jdp"
+  },
+  "jdp:202701182030-moj-muz": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "label": "Rasprodato"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701182030-moj-muz",
+   "stage": "STUDIO ĆIRILOV",
+   "start": "2027-01-18T20:30:00+01:00",
+   "status": "sold_out",
+   "subtitle": "Rumena Bužarovska",
+   "title": "Moj muž",
+   "url": "https://www.jdp.rs/rs/performance/%d0%ba%d0%b0%d1%81%d0%bf%d0%b0%d1%80-2/",
+   "venue": "jdp"
+  },
+  "jdp:202701192000-cudo-u-sarganu": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1298",
+   "extra": {
+    "label": "",
+    "prostorterminid": "1298"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701192000-cudo-u-sarganu",
+   "stage": "SCENA LJUBA TADIĆ",
+   "start": "2027-01-19T20:00:00+01:00",
+   "status": "on_sale",
+   "subtitle": "Ljubomir Simović",
+   "title": "Čudo u Šarganu",
+   "url": "https://www.jdp.rs/performance/cudo-u-sarganu/",
+   "venue": "jdp"
+  },
+  "jdp:202701192030-gubitnik": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1308",
+   "extra": {
+    "label": "",
+    "prostorterminid": "1308"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701192030-gubitnik",
+   "stage": "STUDIO ĆIRILOV",
+   "start": "2027-01-19T20:30:00+01:00",
+   "status": "on_sale",
+   "subtitle": "Tomas Bernhard / Aleksandar Sergejevič Puškin",
+   "title": "Gubitnik",
+   "url": "https://www.jdp.rs/performance/gubitnik/",
+   "venue": "jdp"
+  },
+  "jdp:202701202000-narodni-poslanik": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1299",
+   "extra": {
+    "label": "Manje od 10% slobodnih mesta",
+    "prostorterminid": "1299"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701202000-narodni-poslanik",
+   "stage": "SCENA LJUBA TADIĆ",
+   "start": "2027-01-20T20:00:00+01:00",
+   "status": "low",
+   "subtitle": "Branislav Nušić",
+   "title": "Narodni poslanik",
+   "url": "https://www.jdp.rs/performance/narodni-poslanik/%20%20%20",
+   "venue": "jdp"
+  },
+  "jdp:202701202030-mama": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1309",
+   "extra": {
+    "label": "",
+    "prostorterminid": "1309"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701202030-mama",
+   "stage": "STUDIO ĆIRILOV",
+   "start": "2027-01-20T20:30:00+01:00",
+   "status": "on_sale",
+   "subtitle": "Maga Magazinović",
+   "title": "MaMa",
+   "url": "https://www.jdp.rs/performance/mama/",
+   "venue": "jdp"
+  },
+  "jdp:202701212000-heda-gabler": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1300",
+   "extra": {
+    "label": "",
+    "prostorterminid": "1300"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701212000-heda-gabler",
+   "stage": "SCENA LJUBA TADIĆ",
+   "start": "2027-01-21T20:00:00+01:00",
+   "status": "on_sale",
+   "subtitle": "Henrik Ibzen",
+   "title": "Heda Gabler",
+   "url": "https://www.jdp.rs/rs/performance/hedda-gabler/",
+   "venue": "jdp"
+  },
+  "jdp:202701222030-preobrazaj": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1310",
+   "extra": {
+    "label": "",
+    "prostorterminid": "1310"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701222030-preobrazaj",
+   "stage": "STUDIO ĆIRILOV",
+   "start": "2027-01-22T20:30:00+01:00",
+   "status": "on_sale",
+   "subtitle": "Franc Kafka",
+   "title": "Preobražaj",
+   "url": "https://www.jdp.rs/performance/preobrazaj/",
+   "venue": "jdp"
+  },
+  "jdp:202701232030-inter-alia": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1317",
+   "extra": {
+    "label": "",
+    "prostorterminid": "1317"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701232030-inter-alia",
+   "stage": "STUDIO ĆIRILOV",
+   "start": "2027-01-23T20:30:00+01:00",
+   "status": "on_sale",
+   "subtitle": "Suzie Miller",
+   "title": "Inter Alia",
+   "url": "https://www.jdp.rs/performance/inter-alia/",
+   "venue": "jdp"
+  },
+  "jdp:202701242030-moj-muz": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "label": "Rasprodato"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701242030-moj-muz",
+   "stage": "STUDIO ĆIRILOV",
+   "start": "2027-01-24T20:30:00+01:00",
+   "status": "sold_out",
+   "subtitle": "Rumena Bužarovska",
+   "title": "Moj muž",
+   "url": "https://www.jdp.rs/rs/performance/%d0%ba%d0%b0%d1%81%d0%bf%d0%b0%d1%80-2/",
+   "venue": "jdp"
+  },
+  "jdp:202701252000-vatre": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1301",
+   "extra": {
+    "label": "",
+    "prostorterminid": "1301"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701252000-vatre",
+   "stage": "SCENA LJUBA TADIĆ",
+   "start": "2027-01-25T20:00:00+01:00",
+   "status": "on_sale",
+   "subtitle": "Marija Velasko (na osnovu proze `Vatre` Margerit Jursenar © Gallimard)",
+   "title": "Vatre",
+   "url": "https://www.jdp.rs/performance/vatre/",
+   "venue": "jdp"
+  },
+  "jdp:202701252030-slika-dorijana-greja": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "label": "Rasprodato"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701252030-slika-dorijana-greja",
+   "stage": "STUDIO ĆIRILOV",
+   "start": "2027-01-25T20:30:00+01:00",
+   "status": "sold_out",
+   "subtitle": "Oskar Vajld",
+   "title": "Slika Dorijana Greja",
+   "url": "https://www.jdp.rs/performance/slika-dorijana-greja/",
+   "venue": "jdp"
+  },
+  "jdp:202701262000-ricard-drugi": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1302",
+   "extra": {
+    "label": "",
+    "prostorterminid": "1302"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701262000-ricard-drugi",
+   "stage": "SCENA LJUBA TADIĆ",
+   "start": "2027-01-26T20:00:00+01:00",
+   "status": "on_sale",
+   "subtitle": "Vilijam Šekspir",
+   "title": "Ričard Drugi",
+   "url": "https://www.jdp.rs/performance/ricard-drugi/",
+   "venue": "jdp"
+  },
+  "jdp:202701272000-edip": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "label": "Rasprodato"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701272000-edip",
+   "stage": "SCENA LJUBA TADIĆ",
+   "start": "2027-01-27T20:00:00+01:00",
+   "status": "sold_out",
+   "subtitle": "Sofokle",
+   "title": "Edip",
+   "url": "https://www.jdp.rs/performance/edip/",
+   "venue": "jdp"
+  },
+  "jdp:202701282000-zasto-je-poludeo-gospodin-r": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1304",
+   "extra": {
+    "label": "",
+    "prostorterminid": "1304"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701282000-zasto-je-poludeo-gospodin-r",
+   "stage": "SCENA LJUBA TADIĆ",
+   "start": "2027-01-28T20:00:00+01:00",
+   "status": "on_sale",
+   "subtitle": "Rajner Verner Fasbinder\nMihael Fengler",
+   "title": "Zašto je poludeo gospodin R?",
+   "url": "https://www.jdp.rs/performance/zasto-je-poludeo-gospodin-r/",
+   "venue": "jdp"
+  },
+  "jdp:202701292000-sirano": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1305",
+   "extra": {
+    "label": "",
+    "prostorterminid": "1305"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701292000-sirano",
+   "stage": "SCENA LJUBA TADIĆ",
+   "start": "2027-01-29T20:00:00+01:00",
+   "status": "on_sale",
+   "subtitle": "Edmon Rostan",
+   "title": "Sirano",
+   "url": "https://www.jdp.rs/rs/performance/sirano/",
+   "venue": "jdp"
+  },
+  "jdp:202701292030-inter-alia": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1318",
+   "extra": {
+    "label": "",
+    "prostorterminid": "1318"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701292030-inter-alia",
+   "stage": "STUDIO ĆIRILOV",
+   "start": "2027-01-29T20:30:00+01:00",
+   "status": "on_sale",
+   "subtitle": "Suzie Miller",
+   "title": "Inter Alia",
+   "url": "https://www.jdp.rs/performance/inter-alia/",
+   "venue": "jdp"
+  },
+  "jdp:202701302030-beogradska-trilogija": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "label": "Rasprodato"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701302030-beogradska-trilogija",
+   "stage": "STUDIO ĆIRILOV",
+   "start": "2027-01-30T20:30:00+01:00",
+   "status": "sold_out",
+   "subtitle": "Biljana Srbljanović",
+   "title": "Beogradska trilogija",
+   "url": "https://www.jdp.rs/performance/beogradska-trilogija/",
+   "venue": "jdp"
+  },
+  "jdp:202701312000-narodni-poslanik": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "label": "Rasprodato"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701312000-narodni-poslanik",
+   "stage": "SCENA LJUBA TADIĆ",
+   "start": "2027-01-31T20:00:00+01:00",
+   "status": "sold_out",
+   "subtitle": "Branislav Nušić",
+   "title": "Narodni poslanik",
+   "url": "https://www.jdp.rs/performance/narodni-poslanik/%20%20%20",
+   "venue": "jdp"
+  },
+  "jdp:202701312030-mama": {
+   "available": null,
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1319",
+   "extra": {
+    "label": "",
+    "prostorterminid": "1319"
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202701312030-mama",
+   "stage": "STUDIO ĆIRILOV",
+   "start": "2027-01-31T20:30:00+01:00",
+   "status": "on_sale",
+   "subtitle": "Maga Magazinović",
+   "title": "MaMa",
+   "url": "https://www.jdp.rs/performance/mama/",
+   "venue": "jdp"
+  },
   "kolarac:27040": {
    "available": null,
    "buy_url": "https://tickets.rs/event/nikolaj_kuznjecov_28486",
@@ -2115,7 +2731,7 @@
    "available": 132,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1207",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "DRAMA",
     "shop_id": "1207"
    },
@@ -2131,10 +2747,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:evita-202701261930": {
-   "available": 84,
+   "available": 83,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1205",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "MJUZIKL",
     "shop_id": "1205"
    },
@@ -2150,10 +2766,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:feliks-i-doris-202701112000": {
-   "available": 40,
+   "available": 42,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1209",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1209"
    },
@@ -2169,10 +2785,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:godisnji-koncert-laureat-202612252000": {
-   "available": 2,
+   "available": 1,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1198",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "GOSTUJUĆI PROGRAM",
     "shop_id": "1198"
    },
@@ -2188,10 +2804,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:gordost-i-predrasude-202701191930": {
-   "available": 169,
+   "available": 170,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1206",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "DRAMA",
     "shop_id": "1206"
    },
@@ -2210,7 +2826,7 @@
    "available": 82,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1202",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1202"
    },
@@ -2229,7 +2845,7 @@
    "available": 133,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1204",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "DRAMA",
     "shop_id": "1204"
    },
@@ -2245,10 +2861,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291630": {
-   "available": 108,
+   "available": 107,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -2264,10 +2880,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291930": {
-   "available": 78,
+   "available": 68,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -2283,10 +2899,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701091630": {
-   "available": 183,
+   "available": 182,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -2302,10 +2918,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701091930": {
-   "available": 212,
+   "available": 205,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -2324,7 +2940,7 @@
    "available": 168,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -2343,7 +2959,7 @@
    "available": 181,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -2359,10 +2975,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:pluca-202612282000": {
-   "available": 37,
+   "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1197",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "DRAMA",
     "shop_id": "1197"
    },
@@ -2378,10 +2994,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:posle-pada-202701131930": {
-   "available": 152,
+   "available": 149,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -2400,7 +3016,7 @@
    "available": 142,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1208",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "DRAMA",
     "shop_id": "1208"
    },
@@ -2419,7 +3035,7 @@
    "available": 39,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1210",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "DRAMA",
     "shop_id": "1210"
    },
@@ -2456,7 +3072,7 @@
    "available": 18,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1212",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1212"
    },
@@ -2475,7 +3091,7 @@
    "available": 180,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1203",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "MJUZIKL-OPERETA",
     "shop_id": "1203"
    },
@@ -2491,10 +3107,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:x-y-0-0-202701252000": {
-   "available": 38,
+   "available": 39,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1211",
    "extra": {
-    "counted_at": "2026-12-25T12:07:43+01:00",
+    "counted_at": "2026-12-25T13:07:43+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1211"
    },
@@ -2930,7 +3546,7 @@
    "stage": "Сцена „Раша Плаовић”",
    "start": "2026-12-26T20:30:00+01:00",
    "status": "not_on_sale",
-   "subtitle": "драма Иване Жигон, по мотивима живота и дела Ива Андрића (Представа садржи интезивне светлосне ефекте који могу изазвати тегобе код особа са фотосензитивношћу.) · Премијера",
+   "subtitle": "драма Иване Жигон, по мотивима живота и дела Ива Андрића (представа садржи интезивне светлосне ефекте који могу изазвати тегобе код особа са фотосензитивношћу) · Премијера",
    "title": "Андрић и Јелена",
    "url": "https://www.narodnopozoriste.rs/predstave/andric-i-jelena?m=x1030fd4da47cda7070412987c3436ed1",
    "venue": "narodno"
@@ -2949,7 +3565,7 @@
    "stage": "Сцена „Раша Плаовић”",
    "start": "2026-12-27T20:30:00+01:00",
    "status": "low",
-   "subtitle": "драма Иване Жигон, по мотивима живота и дела Ива Андрића (Представа садржи интезивне светлосне ефекте који могу изазвати тегобе код особа са фотосензитивношћу.)",
+   "subtitle": "драма Иване Жигон, по мотивима живота и дела Ива Андрића (представа садржи интезивне светлосне ефекте који могу изазвати тегобе код особа са фотосензитивношћу)",
    "title": "Андрић и Јелена",
    "url": "https://www.narodnopozoriste.rs/predstave/andric-i-jelena?m=x63507fcf398f762863839de626edc91c",
    "venue": "narodno"
@@ -3591,7 +4207,7 @@
    "stage": "Сцена „Раша Плаовић”",
    "start": "2027-01-20T20:30:00+01:00",
    "status": "on_sale",
-   "subtitle": "драма Иване Жигон, по мотивима живота и дела Ива Андрића (Представа садржи интезивне светлосне ефекте који могу изазвати тегобе код особа са фотосензитивношћу.)",
+   "subtitle": "драма Иване Жигон, по мотивима живота и дела Ива Андрића (представа садржи интезивне светлосне ефекте који могу изазвати тегобе код особа са фотосензитивношћу)",
    "title": "Андрић и Јелена",
    "url": "https://www.narodnopozoriste.rs/predstave/andric-i-jelena?m=x8ec19b22edbd491213a66a82698edb5b",
    "venue": "narodno"
@@ -3914,7 +4530,7 @@
    "stage": "Сцена „Раша Плаовић”",
    "start": "2027-02-05T20:30:00+01:00",
    "status": "on_sale",
-   "subtitle": "драма Иване Жигон, по мотивима живота и дела Ива Андрића (Представа садржи интезивне светлосне ефекте који могу изазвати тегобе код особа са фотосензитивношћу.)",
+   "subtitle": "драма Иване Жигон, по мотивима живота и дела Ива Андрића (представа садржи интезивне светлосне ефекте који могу изазвати тегобе код особа са фотосензитивношћу)",
    "title": "Андрић и Јелена",
    "url": "https://www.narodnopozoriste.rs/predstave/andric-i-jelena?m=x57b8374692649c314a32a799fad629b3",
    "venue": "narodno"
@@ -5216,7 +5832,7 @@
    "source_id": "1309",
    "stage": "Велика сцена",
    "start": "2026-12-27T19:30:00+01:00",
-   "status": "low",
+   "status": "sold_out",
    "subtitle": "Мјузикл у режији Владимира Лазића",
    "title": "ЦИГАНИ ЛЕТЕ У НЕБО",
    "url": "https://pozoristeterazije.com/predstave/cigani-lete-u-nebo/",
@@ -5414,7 +6030,7 @@
    "source_id": "1321",
    "stage": "Велика сцена",
    "start": "2027-01-22T19:30:00+01:00",
-   "status": "low",
+   "status": "on_sale",
    "subtitle": "Mјузикл у режији Југа Радивојевића",
    "title": "MAMMA MIA!",
    "url": "https://pozoristeterazije.com/predstave/mamma-mia/",
@@ -6327,6 +6943,18 @@
    "opened": 0,
    "unknown": 0,
    "venue": "sava_centar"
+  },
+  {
+   "after": "2026-12-25T12:07:43+01:00",
+   "buyable": 20,
+   "by": "2026-12-25T13:07:43+01:00",
+   "listed": 27,
+   "month": "2027-01",
+   "new": 27,
+   "on_sale": 20,
+   "opened": 0,
+   "unknown": 0,
+   "venue": "jdp"
   }
  ],
  "releases": [
@@ -7360,6 +7988,178 @@
    "sold_out": "2026-11-24T14:07:41+01:00",
    "start": "2026-12-29T20:00:00+01:00",
    "title": "Narodni poslanik",
+   "venue": "jdp"
+  },
+  "jdp:202701102000-mihael-kolhas": {
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-10T20:00:00+01:00",
+   "title": "Mihael Kolhas",
+   "venue": "jdp"
+  },
+  "jdp:202701112000-karijera-gospodina-dizme": {
+   "low": "2026-12-25T13:07:43+01:00",
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-11T20:00:00+01:00",
+   "title": "Karijera gospodina Dizme",
+   "venue": "jdp"
+  },
+  "jdp:202701122000-karijera-gospodina-dizme": {
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-12T20:00:00+01:00",
+   "title": "Karijera gospodina Dizme",
+   "venue": "jdp"
+  },
+  "jdp:202701142000-razvojni-put-bore-snajdera": {
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-14T20:00:00+01:00",
+   "title": "Razvojni put Bore šnajdera",
+   "venue": "jdp"
+  },
+  "jdp:202701152000-putujuce-pozoriste-sopalovic": {
+   "instant": true,
+   "sold_out": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-15T20:00:00+01:00",
+   "title": "Putujuće pozorište Šopalović",
+   "venue": "jdp"
+  },
+  "jdp:202701172000-garderober": {
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-17T20:00:00+01:00",
+   "title": "Garderober",
+   "venue": "jdp"
+  },
+  "jdp:202701172030-inter-alia": {
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-17T20:30:00+01:00",
+   "title": "Inter Alia",
+   "venue": "jdp"
+  },
+  "jdp:202701182000-karijera-gospodina-dizme": {
+   "low": "2026-12-25T13:07:43+01:00",
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-18T20:00:00+01:00",
+   "title": "Karijera gospodina Dizme",
+   "venue": "jdp"
+  },
+  "jdp:202701182030-moj-muz": {
+   "instant": true,
+   "sold_out": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-18T20:30:00+01:00",
+   "title": "Moj muž",
+   "venue": "jdp"
+  },
+  "jdp:202701192000-cudo-u-sarganu": {
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-19T20:00:00+01:00",
+   "title": "Čudo u Šarganu",
+   "venue": "jdp"
+  },
+  "jdp:202701192030-gubitnik": {
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-19T20:30:00+01:00",
+   "title": "Gubitnik",
+   "venue": "jdp"
+  },
+  "jdp:202701202000-narodni-poslanik": {
+   "low": "2026-12-25T13:07:43+01:00",
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-20T20:00:00+01:00",
+   "title": "Narodni poslanik",
+   "venue": "jdp"
+  },
+  "jdp:202701202030-mama": {
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-20T20:30:00+01:00",
+   "title": "MaMa",
+   "venue": "jdp"
+  },
+  "jdp:202701212000-heda-gabler": {
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-21T20:00:00+01:00",
+   "title": "Heda Gabler",
+   "venue": "jdp"
+  },
+  "jdp:202701222030-preobrazaj": {
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-22T20:30:00+01:00",
+   "title": "Preobražaj",
+   "venue": "jdp"
+  },
+  "jdp:202701232030-inter-alia": {
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-23T20:30:00+01:00",
+   "title": "Inter Alia",
+   "venue": "jdp"
+  },
+  "jdp:202701242030-moj-muz": {
+   "instant": true,
+   "sold_out": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-24T20:30:00+01:00",
+   "title": "Moj muž",
+   "venue": "jdp"
+  },
+  "jdp:202701252000-vatre": {
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-25T20:00:00+01:00",
+   "title": "Vatre",
+   "venue": "jdp"
+  },
+  "jdp:202701252030-slika-dorijana-greja": {
+   "instant": true,
+   "sold_out": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-25T20:30:00+01:00",
+   "title": "Slika Dorijana Greja",
+   "venue": "jdp"
+  },
+  "jdp:202701262000-ricard-drugi": {
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-26T20:00:00+01:00",
+   "title": "Ričard Drugi",
+   "venue": "jdp"
+  },
+  "jdp:202701272000-edip": {
+   "instant": true,
+   "sold_out": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-27T20:00:00+01:00",
+   "title": "Edip",
+   "venue": "jdp"
+  },
+  "jdp:202701282000-zasto-je-poludeo-gospodin-r": {
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-28T20:00:00+01:00",
+   "title": "Zašto je poludeo gospodin R?",
+   "venue": "jdp"
+  },
+  "jdp:202701292000-sirano": {
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-29T20:00:00+01:00",
+   "title": "Sirano",
+   "venue": "jdp"
+  },
+  "jdp:202701292030-inter-alia": {
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-29T20:30:00+01:00",
+   "title": "Inter Alia",
+   "venue": "jdp"
+  },
+  "jdp:202701302030-beogradska-trilogija": {
+   "instant": true,
+   "sold_out": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-30T20:30:00+01:00",
+   "title": "Beogradska trilogija",
+   "venue": "jdp"
+  },
+  "jdp:202701312000-narodni-poslanik": {
+   "instant": true,
+   "sold_out": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-31T20:00:00+01:00",
+   "title": "Narodni poslanik",
+   "venue": "jdp"
+  },
+  "jdp:202701312030-mama": {
+   "on_sale": "2026-12-25T13:07:43+01:00",
+   "start": "2027-01-31T20:30:00+01:00",
+   "title": "MaMa",
    "venue": "jdp"
   },
   "kolarac:24462": {
@@ -8877,6 +9677,10 @@
     [
      "2026-12-25T12:07:43+01:00",
      84
+    ],
+    [
+     "2026-12-25T13:07:43+01:00",
+     83
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -9089,6 +9893,10 @@
     [
      "2026-12-25T12:07:43+01:00",
      40
+    ],
+    [
+     "2026-12-25T13:07:43+01:00",
+     42
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -9301,6 +10109,10 @@
     [
      "2026-12-25T10:07:39+01:00",
      2
+    ],
+    [
+     "2026-12-25T13:07:43+01:00",
+     1
     ]
    ],
    "on_sale": "2026-12-08T12:07:38+01:00",
@@ -9374,6 +10186,10 @@
     [
      "2026-12-25T12:07:43+01:00",
      169
+    ],
+    [
+     "2026-12-25T13:07:43+01:00",
+     170
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -13139,6 +13955,10 @@
     [
      "2026-12-25T12:07:43+01:00",
      108
+    ],
+    [
+     "2026-12-25T13:07:43+01:00",
+     107
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -13895,6 +14715,10 @@
     [
      "2026-12-25T12:07:43+01:00",
      78
+    ],
+    [
+     "2026-12-25T13:07:43+01:00",
+     68
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -14275,6 +15099,10 @@
     [
      "2026-12-25T12:07:43+01:00",
      183
+    ],
+    [
+     "2026-12-25T13:07:43+01:00",
+     182
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -14619,6 +15447,10 @@
     [
      "2026-12-25T12:07:43+01:00",
      212
+    ],
+    [
+     "2026-12-25T13:07:43+01:00",
+     205
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -16008,6 +16840,10 @@
     [
      "2026-12-25T09:08:18+01:00",
      37
+    ],
+    [
+     "2026-12-25T13:07:43+01:00",
+     32
     ]
    ],
    "on_sale": "2026-11-30T16:07:40+01:00",
@@ -16280,6 +17116,10 @@
     [
      "2026-12-25T12:07:43+01:00",
      152
+    ],
+    [
+     "2026-12-25T13:07:43+01:00",
+     149
     ]
    ],
    "on_sale": "2026-11-24T20:07:38+01:00",
@@ -17098,6 +17938,10 @@
     [
      "2026-12-25T12:07:43+01:00",
      38
+    ],
+    [
+     "2026-12-25T13:07:43+01:00",
+     39
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -28508,14 +29352,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-25T12:07:43+01:00",
-  "jdp": "2026-12-25T12:07:43+01:00",
-  "kolarac": "2026-12-25T12:07:43+01:00",
-  "madlenianum": "2026-12-25T12:07:43+01:00",
-  "madlenianum_tickets": "2026-12-25T12:07:43+01:00",
-  "narodno": "2026-12-25T12:07:43+01:00",
-  "sava_centar": "2026-12-25T12:07:43+01:00",
-  "terazije": "2026-12-25T12:07:43+01:00"
+  "bdp": "2026-12-25T13:07:43+01:00",
+  "jdp": "2026-12-25T13:07:43+01:00",
+  "kolarac": "2026-12-25T13:07:43+01:00",
+  "madlenianum": "2026-12-25T13:07:43+01:00",
+  "madlenianum_tickets": "2026-12-25T13:07:43+01:00",
+  "narodno": "2026-12-25T13:07:43+01:00",
+  "sava_centar": "2026-12-25T13:07:43+01:00",
+  "terazije": "2026-12-25T13:07:43+01:00"
  },
  "season": {
   "live": {
@@ -28523,7 +29367,7 @@
     "out": false
    },
    "jdp": {
-    "out": false
+    "out": true
    },
    "kolarac": {
     "out": true
@@ -28546,6 +29390,10 @@
   },
   "month": "2027-01",
   "released": {
+   "jdp": {
+    "after": "2026-12-25T12:07:43+01:00",
+    "by": "2026-12-25T13:07:43+01:00"
+   },
    "kolarac": {
     "after": "2026-12-12T14:07:34+01:00",
     "by": "2026-12-12T16:07:42+01:00"
