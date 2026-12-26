@@ -1,10 +1,5 @@
 {
- "health": {
-  "jdp": {
-   "fails": 2,
-   "last_error": "returned 0 performances"
-  }
- },
+ "health": {},
  "initialized": true,
  "known_titles": {
   "bdp": [
@@ -2114,17 +2109,16 @@
  "performances": {
   "jdp:202612262000-karijera-gospodina-dizme": {
    "available": null,
-   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1289",
+   "buy_url": "",
    "extra": {
-    "label": "Manje od 10% slobodnih mesta",
-    "prostorterminid": "1289"
+    "label": "Rasprodato"
    },
    "price": "",
    "sales_start": null,
    "source_id": "202612262000-karijera-gospodina-dizme",
    "stage": "SCENA LJUBA TADIĆ",
    "start": "2026-12-26T20:00:00+01:00",
-   "status": "low",
+   "status": "sold_out",
    "subtitle": "Tadeuš Dolenga Mostovič",
    "title": "Karijera gospodina Dizme",
    "url": "https://www.jdp.rs/performance/karijera-gospodina-dizme/",
@@ -2308,7 +2302,7 @@
    "available": null,
    "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1316",
    "extra": {
-    "label": "",
+    "label": "Manje od 10% slobodnih mesta",
     "prostorterminid": "1316"
    },
    "price": "",
@@ -2316,7 +2310,7 @@
    "source_id": "202701172030-inter-alia",
    "stage": "STUDIO ĆIRILOV",
    "start": "2027-01-17T20:30:00+01:00",
-   "status": "on_sale",
+   "status": "low",
    "subtitle": "Suzie Miller",
    "title": "Inter Alia",
    "url": "https://www.jdp.rs/performance/inter-alia/",
@@ -2358,17 +2352,16 @@
   },
   "jdp:202701192000-cudo-u-sarganu": {
    "available": null,
-   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1298",
+   "buy_url": "",
    "extra": {
-    "label": "Manje od 10% slobodnih mesta",
-    "prostorterminid": "1298"
+    "label": "Rasprodato"
    },
    "price": "",
    "sales_start": null,
    "source_id": "202701192000-cudo-u-sarganu",
    "stage": "SCENA LJUBA TADIĆ",
    "start": "2027-01-19T20:00:00+01:00",
-   "status": "low",
+   "status": "sold_out",
    "subtitle": "Ljubomir Simović",
    "title": "Čudo u Šarganu",
    "url": "https://www.jdp.rs/performance/cudo-u-sarganu/",
@@ -2394,17 +2387,16 @@
   },
   "jdp:202701202000-narodni-poslanik": {
    "available": null,
-   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1299",
+   "buy_url": "",
    "extra": {
-    "label": "Manje od 10% slobodnih mesta",
-    "prostorterminid": "1299"
+    "label": "Rasprodato"
    },
    "price": "",
    "sales_start": null,
    "source_id": "202701202000-narodni-poslanik",
    "stage": "SCENA LJUBA TADIĆ",
    "start": "2027-01-20T20:00:00+01:00",
-   "status": "low",
+   "status": "sold_out",
    "subtitle": "Branislav Nušić",
    "title": "Narodni poslanik",
    "url": "https://www.jdp.rs/performance/narodni-poslanik/%20%20%20",
@@ -2698,7 +2690,7 @@
    "available": 125,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1207",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "DRAMA",
     "shop_id": "1207"
    },
@@ -2717,7 +2709,7 @@
    "available": 76,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1205",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "MJUZIKL",
     "shop_id": "1205"
    },
@@ -2736,7 +2728,7 @@
    "available": 31,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1209",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1209"
    },
@@ -2755,7 +2747,7 @@
    "available": 166,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1206",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "DRAMA",
     "shop_id": "1206"
    },
@@ -2774,7 +2766,7 @@
    "available": 62,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1202",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1202"
    },
@@ -2793,7 +2785,7 @@
    "available": 127,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1204",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "DRAMA",
     "shop_id": "1204"
    },
@@ -2809,10 +2801,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291630": {
-   "available": 93,
+   "available": 91,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -2828,10 +2820,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291930": {
-   "available": 44,
+   "available": 42,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -2850,7 +2842,7 @@
    "available": 142,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -2869,7 +2861,7 @@
    "available": 163,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -2888,7 +2880,7 @@
    "available": 156,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -2907,7 +2899,7 @@
    "available": 156,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -2926,7 +2918,7 @@
    "available": 27,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1197",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "DRAMA",
     "shop_id": "1197"
    },
@@ -2945,7 +2937,7 @@
    "available": 140,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -2964,7 +2956,7 @@
    "available": 140,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1208",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "DRAMA",
     "shop_id": "1208"
    },
@@ -2983,7 +2975,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1210",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "DRAMA",
     "shop_id": "1210"
    },
@@ -3020,7 +3012,7 @@
    "available": 13,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1212",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1212"
    },
@@ -3039,7 +3031,7 @@
    "available": 176,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1203",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "MJUZIKL-OPERETA",
     "shop_id": "1203"
    },
@@ -3058,7 +3050,7 @@
    "available": 37,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1211",
    "extra": {
-    "counted_at": "2026-12-26T14:08:02+01:00",
+    "counted_at": "2026-12-26T15:07:42+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1211"
    },
@@ -3447,19 +3439,17 @@
    "venue": "narodno"
   },
   "narodno:6483": {
-   "available": 3,
-   "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6483",
+   "available": null,
+   "buy_url": "",
    "extra": {
-    "counted_at": "2026-12-26T09:07:31+01:00",
-    "repid": "6483",
-    "seats": 254
+    "repid": "6483"
    },
    "price": "",
    "sales_start": null,
    "source_id": "6483",
    "stage": "Велика сцена",
    "start": "2026-12-27T19:30:00+01:00",
-   "status": "low",
+   "status": "sold_out",
    "subtitle": "драматизација Федора Шилија по роману Л. Н. Толстоја · руски титл",
    "title": "Рат и мир",
    "url": "https://www.narodnopozoriste.rs/predstave/rat-i-mir?m=xa023ac8e3b73d1cfdda019b71a2c0454",
@@ -7981,6 +7971,7 @@
   "jdp:202701192000-cudo-u-sarganu": {
    "low": "2026-12-25T14:07:46+01:00",
    "on_sale": "2026-12-25T13:07:43+01:00",
+   "sold_out": "2026-12-26T15:07:42+01:00",
    "start": "2027-01-19T20:00:00+01:00",
    "title": "Čudo u Šarganu",
    "venue": "jdp"
@@ -14091,6 +14082,10 @@
     [
      "2026-12-26T14:08:02+01:00",
      93
+    ],
+    [
+     "2026-12-26T15:07:42+01:00",
+     91
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -14891,6 +14886,10 @@
     [
      "2026-12-26T11:07:43+01:00",
      44
+    ],
+    [
+     "2026-12-26T15:07:42+01:00",
+     42
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -25051,6 +25050,7 @@
    "low": "2026-12-12T14:07:34+01:00",
    "on_sale": "2026-11-20T11:07:52+01:00",
    "seats": 254,
+   "sold_out": "2026-12-26T15:07:42+01:00",
    "start": "2026-12-27T19:30:00+01:00",
    "title": "Рат и мир",
    "venue": "narodno"
@@ -30172,14 +30172,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-26T14:08:02+01:00",
-  "jdp": "2026-12-26T12:07:40+01:00",
-  "kolarac": "2026-12-26T14:08:02+01:00",
-  "madlenianum": "2026-12-26T14:08:02+01:00",
-  "madlenianum_tickets": "2026-12-26T14:08:02+01:00",
-  "narodno": "2026-12-26T14:08:02+01:00",
-  "sava_centar": "2026-12-26T14:08:02+01:00",
-  "terazije": "2026-12-26T14:08:02+01:00"
+  "bdp": "2026-12-26T15:07:42+01:00",
+  "jdp": "2026-12-26T15:07:42+01:00",
+  "kolarac": "2026-12-26T15:07:42+01:00",
+  "madlenianum": "2026-12-26T15:07:42+01:00",
+  "madlenianum_tickets": "2026-12-26T15:07:42+01:00",
+  "narodno": "2026-12-26T15:07:42+01:00",
+  "sava_centar": "2026-12-26T15:07:42+01:00",
+  "terazije": "2026-12-26T15:07:42+01:00"
  },
  "season": {
   "live": {
