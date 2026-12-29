@@ -265,6 +265,7 @@
    "marko milosevic",
    "matija cvek",
    "mira skoric",
+   "mirza selimovic",
    "musical moliere",
    "new year 2027 aca lukas matine",
    "new year 2027 aleksandra prijovic",
@@ -1946,6 +1947,10 @@
    "ever_on_sale": true,
    "first_seen": "2026-11-13T20:07:36+01:00"
   },
+  "sava_centar:28254": {
+   "ever_on_sale": true,
+   "first_seen": "2026-12-29T10:08:16+01:00"
+  },
   "sava_centar:28275": {
    "ever_on_sale": true,
    "first_seen": "2026-11-16T12:07:39+01:00"
@@ -2526,6 +2531,7 @@
   "new_show:sava_centar:28223": "2026-11-23T12:50:16+01:00",
   "new_show:sava_centar:28238": "2026-11-10T16:07:41+01:00",
   "new_show:sava_centar:28239": "2026-11-10T16:07:41+01:00",
+  "new_show:sava_centar:28254": "2026-12-29T10:08:16+01:00",
   "new_show:sava_centar:28275": "2026-11-16T12:07:39+01:00",
   "new_show:sava_centar:28294": "2026-11-17T16:07:40+01:00",
   "new_show:sava_centar:28604": "2026-11-30T12:07:32+01:00",
@@ -5277,7 +5283,7 @@
    "available": 123,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1207",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "DRAMA",
     "shop_id": "1207"
    },
@@ -5293,10 +5299,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:evita-202701261930": {
-   "available": 67,
+   "available": 66,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1205",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "MJUZIKL",
     "shop_id": "1205"
    },
@@ -5312,10 +5318,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:feliks-i-doris-202701112000": {
-   "available": 12,
+   "available": 11,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1209",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1209"
    },
@@ -5334,7 +5340,7 @@
    "available": 160,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1206",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "DRAMA",
     "shop_id": "1206"
    },
@@ -5350,10 +5356,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:gospodin-u-cizmama-od-dima-202702011930": {
-   "available": 55,
+   "available": 52,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1202",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1202"
    },
@@ -5372,7 +5378,7 @@
    "available": 120,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1204",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "DRAMA",
     "shop_id": "1204"
    },
@@ -5388,10 +5394,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291630": {
-   "available": 65,
+   "available": 62,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -5407,10 +5413,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291930": {
-   "available": 18,
+   "available": 15,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -5426,10 +5432,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701091630": {
-   "available": 127,
+   "available": 122,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -5445,10 +5451,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701091930": {
-   "available": 154,
+   "available": 150,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -5467,7 +5473,7 @@
    "available": 152,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -5483,10 +5489,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701221930": {
-   "available": 156,
+   "available": 148,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -5505,7 +5511,7 @@
    "available": 140,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -5524,7 +5530,7 @@
    "available": 140,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1208",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "DRAMA",
     "shop_id": "1208"
    },
@@ -5543,7 +5549,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1210",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "DRAMA",
     "shop_id": "1210"
    },
@@ -5580,7 +5586,7 @@
    "available": 11,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1212",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1212"
    },
@@ -5599,7 +5605,7 @@
    "available": 176,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1203",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "MJUZIKL-OPERETA",
     "shop_id": "1203"
    },
@@ -5615,10 +5621,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:x-y-0-0-202701252000": {
-   "available": 35,
+   "available": 34,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1211",
    "extra": {
-    "counted_at": "2026-12-29T08:07:48+01:00",
+    "counted_at": "2026-12-29T10:08:16+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1211"
    },
@@ -5849,10 +5855,10 @@
    "venue": "narodno"
   },
   "narodno:6345": {
-   "available": 64,
+   "available": 54,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6345",
    "extra": {
-    "counted_at": "2026-12-28T10:07:29+01:00",
+    "counted_at": "2026-12-29T10:07:25+01:00",
     "repid": "6345",
     "seats": 691
    },
@@ -5902,10 +5908,10 @@
    "venue": "narodno"
   },
   "narodno:6348": {
-   "available": 195,
+   "available": 199,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6348",
    "extra": {
-    "counted_at": "2026-12-28T10:07:33+01:00",
+    "counted_at": "2026-12-29T10:07:29+01:00",
     "repid": "6348",
     "seats": 691
    },
@@ -5955,10 +5961,10 @@
    "venue": "narodno"
   },
   "narodno:6497": {
-   "available": 30,
+   "available": 7,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6497",
    "extra": {
-    "counted_at": "2026-12-28T10:07:28+01:00",
+    "counted_at": "2026-12-29T10:07:24+01:00",
     "repid": "6497",
     "seats": 323
    },
@@ -5991,10 +5997,10 @@
    "venue": "narodno"
   },
   "narodno:6499": {
-   "available": 116,
+   "available": 108,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6499",
    "extra": {
-    "counted_at": "2026-12-28T10:07:32+01:00",
+    "counted_at": "2026-12-29T10:07:28+01:00",
     "repid": "6499",
     "seats": 467
    },
@@ -6010,10 +6016,10 @@
    "venue": "narodno"
   },
   "narodno:6500": {
-   "available": 189,
+   "available": 163,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6500",
    "extra": {
-    "counted_at": "2026-12-28T10:07:34+01:00",
+    "counted_at": "2026-12-29T10:07:30+01:00",
     "repid": "6500",
     "seats": 691
    },
@@ -6029,10 +6035,10 @@
    "venue": "narodno"
   },
   "narodno:6501": {
-   "available": 214,
+   "available": 185,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6501",
    "extra": {
-    "counted_at": "2026-12-28T10:07:35+01:00",
+    "counted_at": "2026-12-29T10:07:31+01:00",
     "repid": "6501",
     "seats": 691
    },
@@ -6048,10 +6054,10 @@
    "venue": "narodno"
   },
   "narodno:6502": {
-   "available": 319,
+   "available": 308,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6502",
    "extra": {
-    "counted_at": "2026-12-28T10:07:36+01:00",
+    "counted_at": "2026-12-29T10:07:32+01:00",
     "repid": "6502",
     "seats": 691
    },
@@ -6067,10 +6073,10 @@
    "venue": "narodno"
   },
   "narodno:6503": {
-   "available": 173,
+   "available": 151,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6503",
    "extra": {
-    "counted_at": "2026-12-28T10:07:37+01:00",
+    "counted_at": "2026-12-29T10:07:33+01:00",
     "repid": "6503",
     "seats": 691
    },
@@ -6086,10 +6092,10 @@
    "venue": "narodno"
   },
   "narodno:6504": {
-   "available": 256,
+   "available": 251,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6504",
    "extra": {
-    "counted_at": "2026-12-28T10:07:38+01:00",
+    "counted_at": "2026-12-29T10:07:34+01:00",
     "repid": "6504",
     "seats": 691
    },
@@ -6105,10 +6111,10 @@
    "venue": "narodno"
   },
   "narodno:6505": {
-   "available": 158,
+   "available": 148,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6505",
    "extra": {
-    "counted_at": "2026-12-28T10:07:39+01:00",
+    "counted_at": "2026-12-29T10:07:35+01:00",
     "repid": "6505",
     "seats": 691
    },
@@ -6124,10 +6130,10 @@
    "venue": "narodno"
   },
   "narodno:6507": {
-   "available": 335,
+   "available": 331,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6507",
    "extra": {
-    "counted_at": "2026-12-28T10:07:41+01:00",
+    "counted_at": "2026-12-29T10:07:37+01:00",
     "repid": "6507",
     "seats": 691
    },
@@ -6143,10 +6149,10 @@
    "venue": "narodno"
   },
   "narodno:6508": {
-   "available": 316,
+   "available": 307,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6508",
    "extra": {
-    "counted_at": "2026-12-28T10:07:42+01:00",
+    "counted_at": "2026-12-29T10:07:38+01:00",
     "repid": "6508",
     "seats": 691
    },
@@ -6165,7 +6171,7 @@
    "available": 226,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6509",
    "extra": {
-    "counted_at": "2026-12-28T10:07:43+01:00",
+    "counted_at": "2026-12-29T10:07:39+01:00",
     "repid": "6509",
     "seats": 691
    },
@@ -6181,10 +6187,10 @@
    "venue": "narodno"
   },
   "narodno:6510": {
-   "available": 290,
+   "available": 279,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6510",
    "extra": {
-    "counted_at": "2026-12-28T10:07:44+01:00",
+    "counted_at": "2026-12-29T10:07:40+01:00",
     "repid": "6510",
     "seats": 691
    },
@@ -6200,10 +6206,10 @@
    "venue": "narodno"
   },
   "narodno:6511": {
-   "available": 319,
+   "available": 313,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6511",
    "extra": {
-    "counted_at": "2026-12-28T10:07:45+01:00",
+    "counted_at": "2026-12-29T10:07:41+01:00",
     "repid": "6511",
     "seats": 691
    },
@@ -6219,10 +6225,10 @@
    "venue": "narodno"
   },
   "narodno:6512": {
-   "available": 342,
+   "available": 337,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6512",
    "extra": {
-    "counted_at": "2026-12-28T10:07:47+01:00",
+    "counted_at": "2026-12-29T10:07:43+01:00",
     "repid": "6512",
     "seats": 691
    },
@@ -6238,10 +6244,10 @@
    "venue": "narodno"
   },
   "narodno:6513": {
-   "available": 173,
+   "available": 155,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6513",
    "extra": {
-    "counted_at": "2026-12-28T10:07:48+01:00",
+    "counted_at": "2026-12-29T10:07:44+01:00",
     "repid": "6513",
     "seats": 691
    },
@@ -6257,10 +6263,10 @@
    "venue": "narodno"
   },
   "narodno:6514": {
-   "available": 294,
+   "available": 290,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6514",
    "extra": {
-    "counted_at": "2026-12-28T10:07:49+01:00",
+    "counted_at": "2026-12-29T10:07:45+01:00",
     "repid": "6514",
     "seats": 691
    },
@@ -6276,10 +6282,10 @@
    "venue": "narodno"
   },
   "narodno:6515": {
-   "available": 94,
+   "available": 86,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6515",
    "extra": {
-    "counted_at": "2026-12-28T10:07:50+01:00",
+    "counted_at": "2026-12-29T10:07:46+01:00",
     "repid": "6515",
     "seats": 367
    },
@@ -6295,10 +6301,10 @@
    "venue": "narodno"
   },
   "narodno:6516": {
-   "available": 369,
+   "available": 367,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6516",
    "extra": {
-    "counted_at": "2026-12-28T10:07:51+01:00",
+    "counted_at": "2026-12-29T10:07:47+01:00",
     "repid": "6516",
     "seats": 691
    },
@@ -6314,10 +6320,10 @@
    "venue": "narodno"
   },
   "narodno:6517": {
-   "available": 99,
+   "available": 92,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6517",
    "extra": {
-    "counted_at": "2026-12-28T10:07:51+01:00",
+    "counted_at": "2026-12-29T10:07:47+01:00",
     "repid": "6517",
     "seats": 367
    },
@@ -6333,10 +6339,10 @@
    "venue": "narodno"
   },
   "narodno:6518": {
-   "available": 202,
+   "available": 192,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6518",
    "extra": {
-    "counted_at": "2026-12-28T10:07:53+01:00",
+    "counted_at": "2026-12-29T10:07:49+01:00",
     "repid": "6518",
     "seats": 691
    },
@@ -6352,10 +6358,10 @@
    "venue": "narodno"
   },
   "narodno:6519": {
-   "available": 216,
+   "available": 186,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6519",
    "extra": {
-    "counted_at": "2026-12-28T10:07:29+01:00",
+    "counted_at": "2026-12-29T10:07:25+01:00",
     "repid": "6519",
     "seats": 323
    },
@@ -6371,10 +6377,10 @@
    "venue": "narodno"
   },
   "narodno:6520": {
-   "available": 189,
+   "available": 159,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6520",
    "extra": {
-    "counted_at": "2026-12-28T10:07:30+01:00",
+    "counted_at": "2026-12-29T10:07:25+01:00",
     "repid": "6520",
     "seats": 323
    },
@@ -6390,10 +6396,10 @@
    "venue": "narodno"
   },
   "narodno:6521": {
-   "available": 202,
+   "available": 189,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6521",
    "extra": {
-    "counted_at": "2026-12-28T10:07:30+01:00",
+    "counted_at": "2026-12-29T10:07:26+01:00",
     "repid": "6521",
     "seats": 323
    },
@@ -6409,10 +6415,10 @@
    "venue": "narodno"
   },
   "narodno:6522": {
-   "available": 202,
+   "available": 193,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6522",
    "extra": {
-    "counted_at": "2026-12-28T10:07:31+01:00",
+    "counted_at": "2026-12-29T10:07:26+01:00",
     "repid": "6522",
     "seats": 323
    },
@@ -6428,10 +6434,10 @@
    "venue": "narodno"
   },
   "narodno:6523": {
-   "available": 245,
+   "available": 239,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6523",
    "extra": {
-    "counted_at": "2026-12-28T10:07:31+01:00",
+    "counted_at": "2026-12-29T10:07:27+01:00",
     "repid": "6523",
     "seats": 323
    },
@@ -6450,7 +6456,7 @@
    "available": 231,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6524",
    "extra": {
-    "counted_at": "2026-12-28T10:07:32+01:00",
+    "counted_at": "2026-12-29T10:07:28+01:00",
     "repid": "6524",
     "seats": 323
    },
@@ -6466,10 +6472,10 @@
    "venue": "narodno"
   },
   "narodno:6525": {
-   "available": 133,
+   "available": 128,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6525",
    "extra": {
-    "counted_at": "2026-12-28T10:07:33+01:00",
+    "counted_at": "2026-12-29T10:07:29+01:00",
     "repid": "6525",
     "seats": 323
    },
@@ -6485,10 +6491,10 @@
    "venue": "narodno"
   },
   "narodno:6526": {
-   "available": 216,
+   "available": 211,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6526",
    "extra": {
-    "counted_at": "2026-12-28T10:07:34+01:00",
+    "counted_at": "2026-12-29T10:07:30+01:00",
     "repid": "6526",
     "seats": 323
    },
@@ -6507,7 +6513,7 @@
    "available": 259,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6527",
    "extra": {
-    "counted_at": "2026-12-28T10:07:35+01:00",
+    "counted_at": "2026-12-29T10:07:31+01:00",
     "repid": "6527",
     "seats": 323
    },
@@ -6526,7 +6532,7 @@
    "available": 223,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6528",
    "extra": {
-    "counted_at": "2026-12-28T10:07:36+01:00",
+    "counted_at": "2026-12-29T10:07:32+01:00",
     "repid": "6528",
     "seats": 323
    },
@@ -6542,10 +6548,10 @@
    "venue": "narodno"
   },
   "narodno:6529": {
-   "available": 231,
+   "available": 217,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6529",
    "extra": {
-    "counted_at": "2026-12-28T10:07:37+01:00",
+    "counted_at": "2026-12-29T10:07:33+01:00",
     "repid": "6529",
     "seats": 323
    },
@@ -6561,10 +6567,10 @@
    "venue": "narodno"
   },
   "narodno:6530": {
-   "available": 175,
+   "available": 169,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6530",
    "extra": {
-    "counted_at": "2026-12-28T10:07:38+01:00",
+    "counted_at": "2026-12-29T10:07:34+01:00",
     "repid": "6530",
     "seats": 323
    },
@@ -6580,10 +6586,10 @@
    "venue": "narodno"
   },
   "narodno:6531": {
-   "available": 201,
+   "available": 191,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6531",
    "extra": {
-    "counted_at": "2026-12-28T10:07:39+01:00",
+    "counted_at": "2026-12-29T10:07:35+01:00",
     "repid": "6531",
     "seats": 323
    },
@@ -6599,10 +6605,10 @@
    "venue": "narodno"
   },
   "narodno:6532": {
-   "available": 242,
+   "available": 237,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6532",
    "extra": {
-    "counted_at": "2026-12-28T10:07:40+01:00",
+    "counted_at": "2026-12-29T10:07:36+01:00",
     "repid": "6532",
     "seats": 323
    },
@@ -6621,7 +6627,7 @@
    "available": 181,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6533",
    "extra": {
-    "counted_at": "2026-12-28T10:07:40+01:00",
+    "counted_at": "2026-12-29T10:07:36+01:00",
     "repid": "6533",
     "seats": 323
    },
@@ -6637,10 +6643,10 @@
    "venue": "narodno"
   },
   "narodno:6534": {
-   "available": 5,
+   "available": 4,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6534",
    "extra": {
-    "counted_at": "2026-12-28T10:07:42+01:00",
+    "counted_at": "2026-12-29T10:07:38+01:00",
     "repid": "6534",
     "seats": 323
    },
@@ -6656,10 +6662,10 @@
    "venue": "narodno"
   },
   "narodno:6535": {
-   "available": 173,
+   "available": 164,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6535",
    "extra": {
-    "counted_at": "2026-12-28T10:07:43+01:00",
+    "counted_at": "2026-12-29T10:07:39+01:00",
     "repid": "6535",
     "seats": 323
    },
@@ -6675,10 +6681,10 @@
    "venue": "narodno"
   },
   "narodno:6536": {
-   "available": 178,
+   "available": 176,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6536",
    "extra": {
-    "counted_at": "2026-12-28T10:07:44+01:00",
+    "counted_at": "2026-12-29T10:07:40+01:00",
     "repid": "6536",
     "seats": 323
    },
@@ -6697,7 +6703,7 @@
    "available": 250,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6537",
    "extra": {
-    "counted_at": "2026-12-28T10:07:45+01:00",
+    "counted_at": "2026-12-29T10:07:41+01:00",
     "repid": "6537",
     "seats": 323
    },
@@ -6713,10 +6719,10 @@
    "venue": "narodno"
   },
   "narodno:6538": {
-   "available": 8,
+   "available": 5,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6538",
    "extra": {
-    "counted_at": "2026-12-28T10:07:45+01:00",
+    "counted_at": "2026-12-29T10:07:41+01:00",
     "repid": "6538",
     "seats": 323
    },
@@ -6732,10 +6738,10 @@
    "venue": "narodno"
   },
   "narodno:6539": {
-   "available": 222,
+   "available": 221,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6539",
    "extra": {
-    "counted_at": "2026-12-28T10:07:46+01:00",
+    "counted_at": "2026-12-29T10:07:42+01:00",
     "repid": "6539",
     "seats": 323
    },
@@ -6751,10 +6757,10 @@
    "venue": "narodno"
   },
   "narodno:6540": {
-   "available": 263,
+   "available": 259,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6540",
    "extra": {
-    "counted_at": "2026-12-28T10:07:47+01:00",
+    "counted_at": "2026-12-29T10:07:43+01:00",
     "repid": "6540",
     "seats": 323
    },
@@ -6770,10 +6776,10 @@
    "venue": "narodno"
   },
   "narodno:6541": {
-   "available": 201,
+   "available": 199,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6541",
    "extra": {
-    "counted_at": "2026-12-28T10:07:49+01:00",
+    "counted_at": "2026-12-29T10:07:45+01:00",
     "repid": "6541",
     "seats": 323
    },
@@ -6789,10 +6795,10 @@
    "venue": "narodno"
   },
   "narodno:6542": {
-   "available": 256,
+   "available": 252,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6542",
    "extra": {
-    "counted_at": "2026-12-28T10:07:48+01:00",
+    "counted_at": "2026-12-29T10:07:44+01:00",
     "repid": "6542",
     "seats": 323
    },
@@ -6808,10 +6814,10 @@
    "venue": "narodno"
   },
   "narodno:6543": {
-   "available": 235,
+   "available": 229,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6543",
    "extra": {
-    "counted_at": "2026-12-28T10:07:49+01:00",
+    "counted_at": "2026-12-29T10:07:45+01:00",
     "repid": "6543",
     "seats": 323
    },
@@ -6827,10 +6833,10 @@
    "venue": "narodno"
   },
   "narodno:6544": {
-   "available": 242,
+   "available": 238,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6544",
    "extra": {
-    "counted_at": "2026-12-28T10:07:51+01:00",
+    "counted_at": "2026-12-29T10:07:47+01:00",
     "repid": "6544",
     "seats": 323
    },
@@ -6849,7 +6855,7 @@
    "available": 263,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6545",
    "extra": {
-    "counted_at": "2026-12-28T10:07:52+01:00",
+    "counted_at": "2026-12-29T10:07:48+01:00",
     "repid": "6545",
     "seats": 323
    },
@@ -6865,10 +6871,10 @@
    "venue": "narodno"
   },
   "narodno:6546": {
-   "available": 162,
+   "available": 131,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6546",
    "extra": {
-    "counted_at": "2026-12-28T10:07:53+01:00",
+    "counted_at": "2026-12-29T10:07:49+01:00",
     "repid": "6546",
     "seats": 323
    },
@@ -6884,10 +6890,10 @@
    "venue": "narodno"
   },
   "narodno:6547": {
-   "available": 363,
+   "available": 361,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6547",
    "extra": {
-    "counted_at": "2026-12-28T10:07:54+01:00",
+    "counted_at": "2026-12-29T10:07:50+01:00",
     "repid": "6547",
     "seats": 691
    },
@@ -6903,10 +6909,10 @@
    "venue": "narodno"
   },
   "narodno:6548": {
-   "available": 327,
+   "available": 325,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6548",
    "extra": {
-    "counted_at": "2026-12-28T10:07:54+01:00",
+    "counted_at": "2026-12-29T10:07:50+01:00",
     "repid": "6548",
     "seats": 691
    },
@@ -6922,10 +6928,10 @@
    "venue": "narodno"
   },
   "narodno:6549": {
-   "available": 328,
+   "available": 326,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6549",
    "extra": {
-    "counted_at": "2026-12-28T10:07:55+01:00",
+    "counted_at": "2026-12-29T10:07:51+01:00",
     "repid": "6549",
     "seats": 691
    },
@@ -6944,7 +6950,7 @@
    "available": 367,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6550",
    "extra": {
-    "counted_at": "2026-12-28T10:07:55+01:00",
+    "counted_at": "2026-12-29T10:07:51+01:00",
     "repid": "6550",
     "seats": 691
    },
@@ -6960,10 +6966,10 @@
    "venue": "narodno"
   },
   "narodno:6551": {
-   "available": 319,
+   "available": 317,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6551",
    "extra": {
-    "counted_at": "2026-12-28T10:07:56+01:00",
+    "counted_at": "2026-12-29T10:07:52+01:00",
     "repid": "6551",
     "seats": 691
    },
@@ -6979,10 +6985,10 @@
    "venue": "narodno"
   },
   "narodno:6552": {
-   "available": 337,
+   "available": 335,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6552",
    "extra": {
-    "counted_at": "2026-12-28T10:07:56+01:00",
+    "counted_at": "2026-12-29T10:07:52+01:00",
     "repid": "6552",
     "seats": 691
    },
@@ -6998,10 +7004,10 @@
    "venue": "narodno"
   },
   "narodno:6553": {
-   "available": 376,
+   "available": 372,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6553",
    "extra": {
-    "counted_at": "2026-12-28T10:07:57+01:00",
+    "counted_at": "2026-12-29T10:07:53+01:00",
     "repid": "6553",
     "seats": 691
    },
@@ -7020,7 +7026,7 @@
    "available": 358,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6554",
    "extra": {
-    "counted_at": "2026-12-28T10:07:57+01:00",
+    "counted_at": "2026-12-29T10:07:53+01:00",
     "repid": "6554",
     "seats": 691
    },
@@ -7039,7 +7045,7 @@
    "available": 355,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6555",
    "extra": {
-    "counted_at": "2026-12-28T10:07:58+01:00",
+    "counted_at": "2026-12-29T10:07:54+01:00",
     "repid": "6555",
     "seats": 691
    },
@@ -7055,10 +7061,10 @@
    "venue": "narodno"
   },
   "narodno:6556": {
-   "available": 364,
+   "available": 362,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6556",
    "extra": {
-    "counted_at": "2026-12-28T10:07:58+01:00",
+    "counted_at": "2026-12-29T10:07:54+01:00",
     "repid": "6556",
     "seats": 691
    },
@@ -7077,7 +7083,7 @@
    "available": 356,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6557",
    "extra": {
-    "counted_at": "2026-12-28T10:07:59+01:00",
+    "counted_at": "2026-12-29T10:07:54+01:00",
     "repid": "6557",
     "seats": 691
    },
@@ -7093,10 +7099,10 @@
    "venue": "narodno"
   },
   "narodno:6558": {
-   "available": 368,
+   "available": 366,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6558",
    "extra": {
-    "counted_at": "2026-12-28T10:07:59+01:00",
+    "counted_at": "2026-12-29T10:07:55+01:00",
     "repid": "6558",
     "seats": 691
    },
@@ -7115,7 +7121,7 @@
    "available": 132,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6559",
    "extra": {
-    "counted_at": "2026-12-28T10:07:59+01:00",
+    "counted_at": "2026-12-29T10:07:55+01:00",
     "repid": "6559",
     "seats": 367
    },
@@ -7131,10 +7137,10 @@
    "venue": "narodno"
   },
   "narodno:6560": {
-   "available": 306,
+   "available": 296,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6560",
    "extra": {
-    "counted_at": "2026-12-28T10:08:00+01:00",
+    "counted_at": "2026-12-29T10:07:56+01:00",
     "repid": "6560",
     "seats": 691
    },
@@ -7150,10 +7156,10 @@
    "venue": "narodno"
   },
   "narodno:6561": {
-   "available": 289,
+   "available": 284,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6561",
    "extra": {
-    "counted_at": "2026-12-28T10:08:01+01:00",
+    "counted_at": "2026-12-29T10:07:56+01:00",
     "repid": "6561",
     "seats": 691
    },
@@ -7172,7 +7178,7 @@
    "available": 350,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6562",
    "extra": {
-    "counted_at": "2026-12-28T10:08:01+01:00",
+    "counted_at": "2026-12-29T10:07:57+01:00",
     "repid": "6562",
     "seats": 691
    },
@@ -7188,10 +7194,10 @@
    "venue": "narodno"
   },
   "narodno:6563": {
-   "available": 331,
+   "available": 327,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6563",
    "extra": {
-    "counted_at": "2026-12-28T10:08:02+01:00",
+    "counted_at": "2026-12-29T10:07:58+01:00",
     "repid": "6563",
     "seats": 691
    },
@@ -7210,7 +7216,7 @@
    "available": 336,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6564",
    "extra": {
-    "counted_at": "2026-12-28T10:08:02+01:00",
+    "counted_at": "2026-12-29T10:07:58+01:00",
     "repid": "6564",
     "seats": 691
    },
@@ -7226,10 +7232,10 @@
    "venue": "narodno"
   },
   "narodno:6565": {
-   "available": 279,
+   "available": 275,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6565",
    "extra": {
-    "counted_at": "2026-12-28T10:08:03+01:00",
+    "counted_at": "2026-12-29T10:07:59+01:00",
     "repid": "6565",
     "seats": 691
    },
@@ -7248,7 +7254,7 @@
    "available": 374,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6566",
    "extra": {
-    "counted_at": "2026-12-28T10:08:03+01:00",
+    "counted_at": "2026-12-29T10:07:59+01:00",
     "repid": "6566",
     "seats": 691
    },
@@ -7264,10 +7270,10 @@
    "venue": "narodno"
   },
   "narodno:6567": {
-   "available": 371,
+   "available": 369,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6567",
    "extra": {
-    "counted_at": "2026-12-28T10:08:04+01:00",
+    "counted_at": "2026-12-29T10:08:00+01:00",
     "repid": "6567",
     "seats": 691
    },
@@ -7286,7 +7292,7 @@
    "available": 354,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6568",
    "extra": {
-    "counted_at": "2026-12-28T10:08:04+01:00",
+    "counted_at": "2026-12-29T10:08:00+01:00",
     "repid": "6568",
     "seats": 691
    },
@@ -7305,7 +7311,7 @@
    "available": 378,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6569",
    "extra": {
-    "counted_at": "2026-12-28T10:08:05+01:00",
+    "counted_at": "2026-12-29T10:08:01+01:00",
     "repid": "6569",
     "seats": 691
    },
@@ -7324,7 +7330,7 @@
    "available": 265,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6570",
    "extra": {
-    "counted_at": "2026-12-28T10:08:04+01:00",
+    "counted_at": "2026-12-29T10:08:00+01:00",
     "repid": "6570",
     "seats": 323
    },
@@ -7340,10 +7346,10 @@
    "venue": "narodno"
   },
   "narodno:6571": {
-   "available": 303,
+   "available": 281,
    "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6571",
    "extra": {
-    "counted_at": "2026-12-28T10:07:40+01:00",
+    "counted_at": "2026-12-29T10:07:36+01:00",
     "repid": "6571",
     "seats": 691
    },
@@ -7824,6 +7830,24 @@
    "subtitle": "",
    "title": "Nikola Rokvić",
    "url": "https://tickets.rs/event/nikola_rokvic_29704",
+   "venue": "sava_centar"
+  },
+  "sava_centar:28254": {
+   "available": null,
+   "buy_url": "https://tickets.rs/event/mirza_selimovic_29705",
+   "extra": {
+    "end_date": "2027-04-03",
+    "event_status": ""
+   },
+   "price": "od 2500 RSD",
+   "sales_start": null,
+   "source_id": "28254",
+   "stage": "Plava dvorana",
+   "start": "2027-04-03T20:00:00+02:00",
+   "status": "on_sale",
+   "subtitle": "",
+   "title": "Mirza Selimović",
+   "url": "https://tickets.rs/event/mirza_selimovic_29705",
    "venue": "sava_centar"
   },
   "sava_centar:28275": {
@@ -9399,6 +9423,18 @@
    "opened": 0,
    "unknown": 0,
    "venue": "bdp"
+  },
+  {
+   "after": "2026-12-29T08:07:48+01:00",
+   "buyable": 5,
+   "by": "2026-12-29T10:08:16+01:00",
+   "listed": 5,
+   "month": "2027-04",
+   "new": 1,
+   "on_sale": 1,
+   "opened": 0,
+   "unknown": 0,
+   "venue": "sava_centar"
   }
  ],
  "releases": [
@@ -12278,6 +12314,10 @@
     [
      "2026-12-29T08:07:48+01:00",
      67
+    ],
+    [
+     "2026-12-29T10:08:16+01:00",
+     66
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -12542,6 +12582,10 @@
     [
      "2026-12-29T00:07:38+01:00",
      12
+    ],
+    [
+     "2026-12-29T10:08:16+01:00",
+     11
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -13412,6 +13456,10 @@
     [
      "2026-12-29T00:07:38+01:00",
      55
+    ],
+    [
+     "2026-12-29T10:08:16+01:00",
+     52
     ]
    ],
    "on_sale": "2026-12-17T16:07:44+01:00",
@@ -16892,6 +16940,10 @@
     [
      "2026-12-29T08:07:48+01:00",
      65
+    ],
+    [
+     "2026-12-29T10:08:16+01:00",
+     62
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -17772,6 +17824,10 @@
     [
      "2026-12-29T02:07:40+01:00",
      18
+    ],
+    [
+     "2026-12-29T10:08:16+01:00",
+     15
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -18256,6 +18312,10 @@
     [
      "2026-12-29T03:19:10+01:00",
      127
+    ],
+    [
+     "2026-12-29T10:08:16+01:00",
+     122
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -18724,6 +18784,10 @@
     [
      "2026-12-29T00:07:38+01:00",
      154
+    ],
+    [
+     "2026-12-29T10:08:16+01:00",
+     150
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -19068,6 +19132,10 @@
     [
      "2026-12-29T00:07:38+01:00",
      156
+    ],
+    [
+     "2026-12-29T10:08:16+01:00",
+     148
     ]
    ],
    "on_sale": "2026-12-16T16:07:40+01:00",
@@ -21603,6 +21671,10 @@
     [
      "2026-12-29T00:07:38+01:00",
      35
+    ],
+    [
+     "2026-12-29T10:08:16+01:00",
+     34
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -22158,6 +22230,10 @@
     [
      "2026-12-28T10:07:29+01:00",
      64
+    ],
+    [
+     "2026-12-29T10:07:25+01:00",
+     54
     ]
    ],
    "low": "2026-12-28T10:08:19+01:00",
@@ -22647,6 +22723,10 @@
     [
      "2026-12-28T10:07:33+01:00",
      195
+    ],
+    [
+     "2026-12-29T10:07:29+01:00",
+     199
     ]
    ],
    "seats": 691,
@@ -29574,6 +29654,10 @@
     [
      "2026-12-28T10:07:28+01:00",
      30
+    ],
+    [
+     "2026-12-29T10:07:24+01:00",
+     7
     ]
    ],
    "low": "2026-12-28T10:08:19+01:00",
@@ -29767,6 +29851,10 @@
     [
      "2026-12-28T10:07:32+01:00",
      116
+    ],
+    [
+     "2026-12-29T10:07:28+01:00",
+     108
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -29808,6 +29896,10 @@
     [
      "2026-12-28T10:07:34+01:00",
      189
+    ],
+    [
+     "2026-12-29T10:07:30+01:00",
+     163
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -29849,6 +29941,10 @@
     [
      "2026-12-28T10:07:35+01:00",
      214
+    ],
+    [
+     "2026-12-29T10:07:31+01:00",
+     185
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -29890,6 +29986,10 @@
     [
      "2026-12-28T10:07:36+01:00",
      319
+    ],
+    [
+     "2026-12-29T10:07:32+01:00",
+     308
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -29931,6 +30031,10 @@
     [
      "2026-12-28T10:07:37+01:00",
      173
+    ],
+    [
+     "2026-12-29T10:07:33+01:00",
+     151
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -29972,6 +30076,10 @@
     [
      "2026-12-28T10:07:38+01:00",
      256
+    ],
+    [
+     "2026-12-29T10:07:34+01:00",
+     251
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30013,6 +30121,10 @@
     [
      "2026-12-28T10:07:39+01:00",
      158
+    ],
+    [
+     "2026-12-29T10:07:35+01:00",
+     148
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30054,6 +30166,10 @@
     [
      "2026-12-28T10:07:41+01:00",
      335
+    ],
+    [
+     "2026-12-29T10:07:37+01:00",
+     331
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30095,6 +30211,10 @@
     [
      "2026-12-28T10:07:42+01:00",
      316
+    ],
+    [
+     "2026-12-29T10:07:38+01:00",
+     307
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30135,6 +30255,10 @@
     ],
     [
      "2026-12-28T10:07:43+01:00",
+     226
+    ],
+    [
+     "2026-12-29T10:07:39+01:00",
      226
     ]
    ],
@@ -30177,6 +30301,10 @@
     [
      "2026-12-28T10:07:44+01:00",
      290
+    ],
+    [
+     "2026-12-29T10:07:40+01:00",
+     279
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30218,6 +30346,10 @@
     [
      "2026-12-28T10:07:45+01:00",
      319
+    ],
+    [
+     "2026-12-29T10:07:41+01:00",
+     313
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30259,6 +30391,10 @@
     [
      "2026-12-28T10:07:47+01:00",
      342
+    ],
+    [
+     "2026-12-29T10:07:43+01:00",
+     337
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30300,6 +30436,10 @@
     [
      "2026-12-28T10:07:48+01:00",
      173
+    ],
+    [
+     "2026-12-29T10:07:44+01:00",
+     155
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30341,6 +30481,10 @@
     [
      "2026-12-28T10:07:49+01:00",
      294
+    ],
+    [
+     "2026-12-29T10:07:45+01:00",
+     290
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30382,6 +30526,10 @@
     [
      "2026-12-28T10:07:50+01:00",
      94
+    ],
+    [
+     "2026-12-29T10:07:46+01:00",
+     86
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30423,6 +30571,10 @@
     [
      "2026-12-28T10:07:51+01:00",
      369
+    ],
+    [
+     "2026-12-29T10:07:47+01:00",
+     367
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30464,6 +30616,10 @@
     [
      "2026-12-28T10:07:51+01:00",
      99
+    ],
+    [
+     "2026-12-29T10:07:47+01:00",
+     92
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30505,6 +30661,10 @@
     [
      "2026-12-28T10:07:53+01:00",
      202
+    ],
+    [
+     "2026-12-29T10:07:49+01:00",
+     192
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30546,6 +30706,10 @@
     [
      "2026-12-28T10:07:29+01:00",
      216
+    ],
+    [
+     "2026-12-29T10:07:25+01:00",
+     186
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30587,6 +30751,10 @@
     [
      "2026-12-28T10:07:30+01:00",
      189
+    ],
+    [
+     "2026-12-29T10:07:25+01:00",
+     159
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30628,6 +30796,10 @@
     [
      "2026-12-28T10:07:30+01:00",
      202
+    ],
+    [
+     "2026-12-29T10:07:26+01:00",
+     189
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30669,6 +30841,10 @@
     [
      "2026-12-28T10:07:31+01:00",
      202
+    ],
+    [
+     "2026-12-29T10:07:26+01:00",
+     193
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30710,6 +30886,10 @@
     [
      "2026-12-28T10:07:31+01:00",
      245
+    ],
+    [
+     "2026-12-29T10:07:27+01:00",
+     239
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30750,6 +30930,10 @@
     ],
     [
      "2026-12-28T10:07:32+01:00",
+     231
+    ],
+    [
+     "2026-12-29T10:07:28+01:00",
      231
     ]
    ],
@@ -30792,6 +30976,10 @@
     [
      "2026-12-28T10:07:33+01:00",
      133
+    ],
+    [
+     "2026-12-29T10:07:29+01:00",
+     128
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30833,6 +31021,10 @@
     [
      "2026-12-28T10:07:34+01:00",
      216
+    ],
+    [
+     "2026-12-29T10:07:30+01:00",
+     211
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30873,6 +31065,10 @@
     ],
     [
      "2026-12-28T10:07:35+01:00",
+     259
+    ],
+    [
+     "2026-12-29T10:07:31+01:00",
      259
     ]
    ],
@@ -30915,6 +31111,10 @@
     [
      "2026-12-28T10:07:36+01:00",
      223
+    ],
+    [
+     "2026-12-29T10:07:32+01:00",
+     223
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30956,6 +31156,10 @@
     [
      "2026-12-28T10:07:37+01:00",
      231
+    ],
+    [
+     "2026-12-29T10:07:33+01:00",
+     217
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -30997,6 +31201,10 @@
     [
      "2026-12-28T10:07:38+01:00",
      175
+    ],
+    [
+     "2026-12-29T10:07:34+01:00",
+     169
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31038,6 +31246,10 @@
     [
      "2026-12-28T10:07:39+01:00",
      201
+    ],
+    [
+     "2026-12-29T10:07:35+01:00",
+     191
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31079,6 +31291,10 @@
     [
      "2026-12-28T10:07:40+01:00",
      242
+    ],
+    [
+     "2026-12-29T10:07:36+01:00",
+     237
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31119,6 +31335,10 @@
     ],
     [
      "2026-12-28T10:07:40+01:00",
+     181
+    ],
+    [
+     "2026-12-29T10:07:36+01:00",
      181
     ]
    ],
@@ -31161,6 +31381,10 @@
     [
      "2026-12-28T10:07:42+01:00",
      5
+    ],
+    [
+     "2026-12-29T10:07:38+01:00",
+     4
     ]
    ],
    "low": "2026-12-24T13:07:43+01:00",
@@ -31203,6 +31427,10 @@
     [
      "2026-12-28T10:07:43+01:00",
      173
+    ],
+    [
+     "2026-12-29T10:07:39+01:00",
+     164
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31244,6 +31472,10 @@
     [
      "2026-12-28T10:07:44+01:00",
      178
+    ],
+    [
+     "2026-12-29T10:07:40+01:00",
+     176
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31284,6 +31516,10 @@
     ],
     [
      "2026-12-28T10:07:45+01:00",
+     250
+    ],
+    [
+     "2026-12-29T10:07:41+01:00",
      250
     ]
    ],
@@ -31326,6 +31562,10 @@
     [
      "2026-12-28T10:07:45+01:00",
      8
+    ],
+    [
+     "2026-12-29T10:07:41+01:00",
+     5
     ]
    ],
    "low": "2026-12-24T16:07:38+01:00",
@@ -31368,6 +31608,10 @@
     [
      "2026-12-28T10:07:46+01:00",
      222
+    ],
+    [
+     "2026-12-29T10:07:42+01:00",
+     221
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31409,6 +31653,10 @@
     [
      "2026-12-28T10:07:47+01:00",
      263
+    ],
+    [
+     "2026-12-29T10:07:43+01:00",
+     259
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31450,6 +31698,10 @@
     [
      "2026-12-28T10:07:49+01:00",
      201
+    ],
+    [
+     "2026-12-29T10:07:45+01:00",
+     199
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31491,6 +31743,10 @@
     [
      "2026-12-28T10:07:48+01:00",
      256
+    ],
+    [
+     "2026-12-29T10:07:44+01:00",
+     252
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31532,6 +31788,10 @@
     [
      "2026-12-28T10:07:49+01:00",
      235
+    ],
+    [
+     "2026-12-29T10:07:45+01:00",
+     229
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31573,6 +31833,10 @@
     [
      "2026-12-28T10:07:51+01:00",
      242
+    ],
+    [
+     "2026-12-29T10:07:47+01:00",
+     238
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31613,6 +31877,10 @@
     ],
     [
      "2026-12-28T10:07:52+01:00",
+     263
+    ],
+    [
+     "2026-12-29T10:07:48+01:00",
      263
     ]
    ],
@@ -31655,6 +31923,10 @@
     [
      "2026-12-28T10:07:53+01:00",
      162
+    ],
+    [
+     "2026-12-29T10:07:49+01:00",
+     131
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31696,6 +31968,10 @@
     [
      "2026-12-28T10:07:54+01:00",
      363
+    ],
+    [
+     "2026-12-29T10:07:50+01:00",
+     361
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31737,6 +32013,10 @@
     [
      "2026-12-28T10:07:54+01:00",
      327
+    ],
+    [
+     "2026-12-29T10:07:50+01:00",
+     325
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31778,6 +32058,10 @@
     [
      "2026-12-28T10:07:55+01:00",
      328
+    ],
+    [
+     "2026-12-29T10:07:51+01:00",
+     326
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31818,6 +32102,10 @@
     ],
     [
      "2026-12-28T10:07:55+01:00",
+     367
+    ],
+    [
+     "2026-12-29T10:07:51+01:00",
      367
     ]
    ],
@@ -31860,6 +32148,10 @@
     [
      "2026-12-28T10:07:56+01:00",
      319
+    ],
+    [
+     "2026-12-29T10:07:52+01:00",
+     317
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31901,6 +32193,10 @@
     [
      "2026-12-28T10:07:56+01:00",
      337
+    ],
+    [
+     "2026-12-29T10:07:52+01:00",
+     335
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31942,6 +32238,10 @@
     [
      "2026-12-28T10:07:57+01:00",
      376
+    ],
+    [
+     "2026-12-29T10:07:53+01:00",
+     372
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -31982,6 +32282,10 @@
     ],
     [
      "2026-12-28T10:07:57+01:00",
+     358
+    ],
+    [
+     "2026-12-29T10:07:53+01:00",
      358
     ]
    ],
@@ -32024,6 +32328,10 @@
     [
      "2026-12-28T10:07:58+01:00",
      355
+    ],
+    [
+     "2026-12-29T10:07:54+01:00",
+     355
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -32065,6 +32373,10 @@
     [
      "2026-12-28T10:07:58+01:00",
      364
+    ],
+    [
+     "2026-12-29T10:07:54+01:00",
+     362
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -32105,6 +32417,10 @@
     ],
     [
      "2026-12-28T10:07:59+01:00",
+     356
+    ],
+    [
+     "2026-12-29T10:07:54+01:00",
      356
     ]
    ],
@@ -32147,6 +32463,10 @@
     [
      "2026-12-28T10:07:59+01:00",
      368
+    ],
+    [
+     "2026-12-29T10:07:55+01:00",
+     366
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -32187,6 +32507,10 @@
     ],
     [
      "2026-12-28T10:07:59+01:00",
+     132
+    ],
+    [
+     "2026-12-29T10:07:55+01:00",
      132
     ]
    ],
@@ -32229,6 +32553,10 @@
     [
      "2026-12-28T10:08:00+01:00",
      306
+    ],
+    [
+     "2026-12-29T10:07:56+01:00",
+     296
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -32270,6 +32598,10 @@
     [
      "2026-12-28T10:08:01+01:00",
      289
+    ],
+    [
+     "2026-12-29T10:07:56+01:00",
+     284
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -32310,6 +32642,10 @@
     ],
     [
      "2026-12-28T10:08:01+01:00",
+     350
+    ],
+    [
+     "2026-12-29T10:07:57+01:00",
      350
     ]
    ],
@@ -32352,6 +32688,10 @@
     [
      "2026-12-28T10:08:02+01:00",
      331
+    ],
+    [
+     "2026-12-29T10:07:58+01:00",
+     327
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -32392,6 +32732,10 @@
     ],
     [
      "2026-12-28T10:08:02+01:00",
+     336
+    ],
+    [
+     "2026-12-29T10:07:58+01:00",
      336
     ]
    ],
@@ -32434,6 +32778,10 @@
     [
      "2026-12-28T10:08:03+01:00",
      279
+    ],
+    [
+     "2026-12-29T10:07:59+01:00",
+     275
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -32474,6 +32822,10 @@
     ],
     [
      "2026-12-28T10:08:03+01:00",
+     374
+    ],
+    [
+     "2026-12-29T10:07:59+01:00",
      374
     ]
    ],
@@ -32516,6 +32868,10 @@
     [
      "2026-12-28T10:08:04+01:00",
      371
+    ],
+    [
+     "2026-12-29T10:08:00+01:00",
+     369
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -32556,6 +32912,10 @@
     ],
     [
      "2026-12-28T10:08:04+01:00",
+     354
+    ],
+    [
+     "2026-12-29T10:08:00+01:00",
      354
     ]
    ],
@@ -32598,6 +32958,10 @@
     [
      "2026-12-28T10:08:05+01:00",
      378
+    ],
+    [
+     "2026-12-29T10:08:01+01:00",
+     378
     ]
    ],
    "on_sale": "2026-12-21T11:08:25+01:00",
@@ -32638,6 +33002,10 @@
     ],
     [
      "2026-12-28T10:08:04+01:00",
+     265
+    ],
+    [
+     "2026-12-29T10:08:00+01:00",
      265
     ]
    ],
@@ -32680,6 +33048,10 @@
     [
      "2026-12-28T10:07:40+01:00",
      303
+    ],
+    [
+     "2026-12-29T10:07:36+01:00",
+     281
     ]
    ],
    "on_sale": "2026-12-21T13:07:39+01:00",
@@ -33356,6 +33728,12 @@
    "title": "Nikola Rokvić",
    "venue": "sava_centar"
   },
+  "sava_centar:28254": {
+   "on_sale": "2026-12-29T10:08:16+01:00",
+   "start": "2027-04-03T20:00:00+02:00",
+   "title": "Mirza Selimović",
+   "venue": "sava_centar"
+  },
   "sava_centar:28275": {
    "on_sale": "2026-11-16T12:07:39+01:00",
    "start": "2027-02-27T20:00:00+01:00",
@@ -33975,14 +34353,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-29T08:07:48+01:00",
-  "jdp": "2026-12-29T08:07:48+01:00",
-  "kolarac": "2026-12-29T08:07:48+01:00",
-  "madlenianum": "2026-12-29T08:07:48+01:00",
-  "madlenianum_tickets": "2026-12-29T08:07:48+01:00",
-  "narodno": "2026-12-29T08:07:48+01:00",
-  "sava_centar": "2026-12-29T08:07:48+01:00",
-  "terazije": "2026-12-29T08:07:48+01:00"
+  "bdp": "2026-12-29T10:08:16+01:00",
+  "jdp": "2026-12-29T10:08:16+01:00",
+  "kolarac": "2026-12-29T10:08:16+01:00",
+  "madlenianum": "2026-12-29T10:08:16+01:00",
+  "madlenianum_tickets": "2026-12-29T10:08:16+01:00",
+  "narodno": "2026-12-29T10:08:16+01:00",
+  "sava_centar": "2026-12-29T10:08:16+01:00",
+  "terazije": "2026-12-29T10:08:16+01:00"
  },
  "season": {
   "live": {
