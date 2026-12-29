@@ -1,10 +1,5 @@
 {
- "health": {
-  "jdp": {
-   "fails": 1,
-   "last_error": "returned 0 performances"
-  }
- },
+ "health": {},
  "initialized": true,
  "known_titles": {
   "bdp": [
@@ -26,12 +21,15 @@
    "na cijoj strani ulysses",
    "nora mgl",
    "pra faust",
+   "predmet medeja",
    "prljave ruke czk tivat",
    "ptice",
    "sarlota kasteli",
    "sebastijan kavaca",
+   "sedmorica protiv tebe",
    "svaka ptica svome jatu",
-   "vise od igre 1 2 3 deo"
+   "vise od igre 1 2 3 deo",
+   "vise od igre 1 deo"
   ],
   "jdp": [
    "audijencija",
@@ -357,17 +355,33 @@
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
   },
+  "bdp:202702191930-gospodjica-julija-profesija-glumac": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
+  },
   "bdp:202702200730-gospodjica-julija-profesija-glumac": {
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
+  },
+  "bdp:202702201930-gospodjica-julija-profesija-glumac": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
   },
   "bdp:202702210730-gospodjica-julija-profesija-glumac": {
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
   },
+  "bdp:202702211930-gospodjica-julija-profesija-glumac": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
+  },
   "bdp:202702231930-crno-zlato": {
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
+  },
+  "bdp:202702241930-vise-od-igre-1-deo": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
   },
   "bdp:202702261930-1984": {
    "ever_on_sale": false,
@@ -389,6 +403,10 @@
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
   },
+  "bdp:202703081930-predmet-medeja": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
+  },
   "bdp:202703121800-bozanstvena-komedija": {
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
@@ -397,9 +415,17 @@
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
   },
+  "bdp:202703131930-gospodjica-julija-profesija-glumac": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
+  },
   "bdp:202703141930-gospodjica-julija-profesija-glumac": {
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
+  },
+  "bdp:202703161930-vise-od-igre-1-deo": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
   },
   "bdp:202703171930-1984": {
    "ever_on_sale": false,
@@ -457,6 +483,10 @@
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
   },
+  "bdp:202704241930-vise-od-igre-1-deo": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
+  },
   "bdp:202704251930-svaka-ptica-svome-jatu": {
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
@@ -505,6 +535,10 @@
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
   },
+  "bdp:202705221930-vise-od-igre-1-deo": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
+  },
   "bdp:202705231930-kus-petlic": {
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
@@ -532,6 +566,14 @@
   "bdp:202709121930-gospodjica-julija-profesija-glumac": {
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
+  },
+  "bdp:202709181930-sedmorica-protiv-tebe": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
+  },
+  "bdp:202709191930-sedmorica-protiv-tebe": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
   },
   "bdp:202709231930-divlje-meso": {
    "ever_on_sale": false,
@@ -565,6 +607,10 @@
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
   },
+  "bdp:202710061930-vise-od-igre-1-deo": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
+  },
   "bdp:202710071930-svaka-ptica-svome-jatu": {
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
@@ -589,6 +635,14 @@
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
   },
+  "bdp:202710161930-sedmorica-protiv-tebe": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
+  },
+  "bdp:202710171930-sedmorica-protiv-tebe": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
+  },
   "bdp:202710221930-ptice": {
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
@@ -605,6 +659,10 @@
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
   },
+  "bdp:202711011930-sedmorica-protiv-tebe": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
+  },
   "bdp:202711021930-kus-petlic": {
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
@@ -620,6 +678,10 @@
   "bdp:202711051930-kralj-ibi": {
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
+  },
+  "bdp:202711061930-vise-od-igre-1-deo": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
   },
   "bdp:202711071930-svaka-ptica-svome-jatu": {
    "ever_on_sale": false,
@@ -713,6 +775,10 @@
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
   },
+  "bdp:202712241930-vise-od-igre-1-deo": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
+  },
   "bdp:202712251930-crno-zlato": {
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
@@ -724,6 +790,10 @@
   "bdp:202712271930-pra-faust": {
    "ever_on_sale": false,
    "first_seen": "2026-12-28T14:07:42+01:00"
+  },
+  "bdp:202712281930-sedmorica-protiv-tebe": {
+   "ever_on_sale": false,
+   "first_seen": "2026-12-29T08:07:48+01:00"
   },
   "bdp:202712291930-kralj-ibi": {
    "ever_on_sale": false,
@@ -2072,6 +2142,9 @@
   "new_date:bdp:202702051930-bogojavljenska-noc": "2026-12-28T14:07:42+01:00",
   "new_date:bdp:202702061930-kus-petlic": "2026-12-28T14:07:42+01:00",
   "new_date:bdp:202702071930-kus-petlic": "2026-12-28T14:07:42+01:00",
+  "new_date:bdp:202702191930-gospodjica-julija-profesija-glumac": "2026-12-29T08:07:48+01:00",
+  "new_date:bdp:202702201930-gospodjica-julija-profesija-glumac": "2026-12-29T08:07:48+01:00",
+  "new_date:bdp:202702211930-gospodjica-julija-profesija-glumac": "2026-12-29T08:07:48+01:00",
   "new_date:bdp:202702231930-crno-zlato": "2026-12-28T14:07:42+01:00",
   "new_date:bdp:202702261930-1984": "2026-12-28T14:07:42+01:00",
   "new_date:bdp:202702271930-kralj-ibi": "2026-12-28T14:07:42+01:00",
@@ -2079,6 +2152,7 @@
   "new_date:bdp:202703041930-kralj-ibi": "2026-12-28T14:07:42+01:00",
   "new_date:bdp:202703051930-kralj-ibi": "2026-12-28T14:07:42+01:00",
   "new_date:bdp:202703121800-bozanstvena-komedija": "2026-12-28T14:07:42+01:00",
+  "new_date:bdp:202703131930-gospodjica-julija-profesija-glumac": "2026-12-29T08:07:48+01:00",
   "new_date:bdp:202703171930-1984": "2026-12-28T14:07:42+01:00",
   "new_date:bdp:202703181930-bogojavljenska-noc": "2026-12-28T14:07:42+01:00",
   "new_date:bdp:202703191930-svaka-ptica-svome-jatu": "2026-12-28T14:07:42+01:00",
@@ -2345,27 +2419,39 @@
   "new_show:bdp:202702190730-gospodjica-julija-profesija-glumac": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202702200730-gospodjica-julija-profesija-glumac": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202702210730-gospodjica-julija-profesija-glumac": "2026-12-28T14:07:42+01:00",
+  "new_show:bdp:202702241930-vise-od-igre-1-deo": "2026-12-29T08:07:48+01:00",
+  "new_show:bdp:202703081930-predmet-medeja": "2026-12-29T08:07:48+01:00",
   "new_show:bdp:202703130730-gospodjica-julija-profesija-glumac": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202703141930-gospodjica-julija-profesija-glumac": "2026-12-28T14:07:42+01:00",
+  "new_show:bdp:202703161930-vise-od-igre-1-deo": "2026-12-29T08:07:48+01:00",
   "new_show:bdp:202704151930-beograd": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202704161930-beograd": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202704171930-beograd": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202704181930-beograd": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202704221930-gospodjica-julija-profesija-glumac": "2026-12-28T14:07:42+01:00",
+  "new_show:bdp:202704241930-vise-od-igre-1-deo": "2026-12-29T08:07:48+01:00",
   "new_show:bdp:202705151930-beograd": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202705161930-beograd": "2026-12-28T14:07:42+01:00",
+  "new_show:bdp:202705221930-vise-od-igre-1-deo": "2026-12-29T08:07:48+01:00",
   "new_show:bdp:202705271930-gospodjica-julija-profesija-glumac": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202706271930-gospodjica-julija-profesija-glumac": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202709110730-gospodjica-julija-profesija-glumac": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202709121930-gospodjica-julija-profesija-glumac": "2026-12-28T14:07:42+01:00",
+  "new_show:bdp:202709181930-sedmorica-protiv-tebe": "2026-12-29T08:07:48+01:00",
+  "new_show:bdp:202709191930-sedmorica-protiv-tebe": "2026-12-29T08:07:48+01:00",
   "new_show:bdp:202709291930-beograd": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202709301930-beograd": "2026-12-28T14:07:42+01:00",
+  "new_show:bdp:202710061930-vise-od-igre-1-deo": "2026-12-29T08:07:48+01:00",
   "new_show:bdp:202710101930-gospodjica-julija-profesija-glumac": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202710121930-beograd": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202710131930-beograd": "2026-12-28T14:07:42+01:00",
+  "new_show:bdp:202710161930-sedmorica-protiv-tebe": "2026-12-29T08:07:48+01:00",
+  "new_show:bdp:202710171930-sedmorica-protiv-tebe": "2026-12-29T08:07:48+01:00",
   "new_show:bdp:202710221930-ptice": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202710231930-ptice": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202710241930-ptice": "2026-12-28T14:07:42+01:00",
+  "new_show:bdp:202711011930-sedmorica-protiv-tebe": "2026-12-29T08:07:48+01:00",
+  "new_show:bdp:202711061930-vise-od-igre-1-deo": "2026-12-29T08:07:48+01:00",
   "new_show:bdp:202711161930-beograd": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202711171930-beograd": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202711181930-gospodjica-julija-profesija-glumac": "2026-12-28T14:07:42+01:00",
@@ -2381,6 +2467,8 @@
   "new_show:bdp:202712091930-dugo-putovanje-u-jevropu": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202712101930-gospodjica-julija-profesija-glumac": "2026-12-28T14:07:42+01:00",
   "new_show:bdp:202712111930-beograd": "2026-12-28T14:07:42+01:00",
+  "new_show:bdp:202712241930-vise-od-igre-1-deo": "2026-12-29T08:07:48+01:00",
+  "new_show:bdp:202712281930-sedmorica-protiv-tebe": "2026-12-29T08:07:48+01:00",
   "new_show:jdp:202612232000-karijera-gospodina-dizme": "2026-11-24T14:07:41+01:00",
   "new_show:jdp:202612242000-karijera-gospodina-dizme": "2026-11-24T14:07:41+01:00",
   "new_show:jdp:202612262000-karijera-gospodina-dizme": "2026-11-24T14:07:41+01:00",
@@ -2625,7 +2713,7 @@
    "url": "https://www.bdp.rs/cir/predstave-cir/kus-petlitsh",
    "venue": "bdp"
   },
-  "bdp:202702190730-gospodjica-julija-profesija-glumac": {
+  "bdp:202702191930-gospodjica-julija-profesija-glumac": {
    "available": null,
    "buy_url": "",
    "extra": {
@@ -2635,16 +2723,16 @@
    },
    "price": "",
    "sales_start": null,
-   "source_id": "202702190730-gospodjica-julija-profesija-glumac",
+   "source_id": "202702191930-gospodjica-julija-profesija-glumac",
    "stage": "Velika scena \"Olivera i Rade\"",
-   "start": "2027-02-19T07:30:00+01:00",
+   "start": "2027-02-19T19:30:00+01:00",
    "status": "not_on_sale",
    "subtitle": "",
    "title": "Госпођица Јулија - професија глумац",
    "url": "https://www.bdp.rs/cir/predstave-cir/gospodjica-julija---profesija-glumac",
    "venue": "bdp"
   },
-  "bdp:202702200730-gospodjica-julija-profesija-glumac": {
+  "bdp:202702201930-gospodjica-julija-profesija-glumac": {
    "available": null,
    "buy_url": "",
    "extra": {
@@ -2654,16 +2742,16 @@
    },
    "price": "",
    "sales_start": null,
-   "source_id": "202702200730-gospodjica-julija-profesija-glumac",
+   "source_id": "202702201930-gospodjica-julija-profesija-glumac",
    "stage": "Velika scena \"Olivera i Rade\"",
-   "start": "2027-02-20T07:30:00+01:00",
+   "start": "2027-02-20T19:30:00+01:00",
    "status": "not_on_sale",
    "subtitle": "Премијера",
    "title": "Госпођица Јулија - професија глумац",
    "url": "https://www.bdp.rs/cir/predstave-cir/gospodjica-julija---profesija-glumac",
    "venue": "bdp"
   },
-  "bdp:202702210730-gospodjica-julija-profesija-glumac": {
+  "bdp:202702211930-gospodjica-julija-profesija-glumac": {
    "available": null,
    "buy_url": "",
    "extra": {
@@ -2673,9 +2761,9 @@
    },
    "price": "",
    "sales_start": null,
-   "source_id": "202702210730-gospodjica-julija-profesija-glumac",
+   "source_id": "202702211930-gospodjica-julija-profesija-glumac",
    "stage": "Velika scena \"Olivera i Rade\"",
-   "start": "2027-02-21T07:30:00+01:00",
+   "start": "2027-02-21T19:30:00+01:00",
    "status": "not_on_sale",
    "subtitle": "",
    "title": "Госпођица Јулија - професија глумац",
@@ -2699,6 +2787,25 @@
    "subtitle": "",
    "title": "Црно злато",
    "url": "https://www.bdp.rs/cir/predstave-cir/crno-zlato-2",
+   "venue": "bdp"
+  },
+  "bdp:202702241930-vise-od-igre-1-deo": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "guest": false,
+    "guest_place": "",
+    "site_ticket_link": ""
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202702241930-vise-od-igre-1-deo",
+   "stage": "Velika scena \"Olivera i Rade\"",
+   "start": "2027-02-24T19:30:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "",
+   "title": "Више од игре 1. део",
+   "url": "https://www.bdp.rs/cir/predstave-cir/vishe-od-igre",
    "venue": "bdp"
   },
   "bdp:202702261930-1984": {
@@ -2796,6 +2903,25 @@
    "url": "https://www.bdp.rs/cir/predstave-cir/kralj-ibi",
    "venue": "bdp"
   },
+  "bdp:202703081930-predmet-medeja": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "guest": false,
+    "guest_place": "",
+    "site_ticket_link": ""
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202703081930-predmet-medeja",
+   "stage": "Velika scena \"Olivera i Rade\"",
+   "start": "2027-03-08T19:30:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "",
+   "title": "Предмет Медеја",
+   "url": "https://www.bdp.rs/cir/predstave-cir/predmet-medeja",
+   "venue": "bdp"
+  },
   "bdp:202703121800-bozanstvena-komedija": {
    "available": null,
    "buy_url": "",
@@ -2815,7 +2941,7 @@
    "url": "https://www.bdp.rs/cir/predstave-cir/bozanstvena-komedija",
    "venue": "bdp"
   },
-  "bdp:202703130730-gospodjica-julija-profesija-glumac": {
+  "bdp:202703131930-gospodjica-julija-profesija-glumac": {
    "available": null,
    "buy_url": "",
    "extra": {
@@ -2825,9 +2951,9 @@
    },
    "price": "",
    "sales_start": null,
-   "source_id": "202703130730-gospodjica-julija-profesija-glumac",
+   "source_id": "202703131930-gospodjica-julija-profesija-glumac",
    "stage": "Velika scena \"Olivera i Rade\"",
-   "start": "2027-03-13T07:30:00+01:00",
+   "start": "2027-03-13T19:30:00+01:00",
    "status": "not_on_sale",
    "subtitle": "",
    "title": "Госпођица Јулија - професија глумац",
@@ -2851,6 +2977,25 @@
    "subtitle": "",
    "title": "Госпођица Јулија - професија глумац",
    "url": "https://www.bdp.rs/cir/predstave-cir/gospodjica-julija---profesija-glumac",
+   "venue": "bdp"
+  },
+  "bdp:202703161930-vise-od-igre-1-deo": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "guest": false,
+    "guest_place": "",
+    "site_ticket_link": ""
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202703161930-vise-od-igre-1-deo",
+   "stage": "Velika scena \"Olivera i Rade\"",
+   "start": "2027-03-16T19:30:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "",
+   "title": "Више од игре 1. део",
+   "url": "https://www.bdp.rs/cir/predstave-cir/vishe-od-igre",
    "venue": "bdp"
   },
   "bdp:202703171930-1984": {
@@ -2942,7 +3087,7 @@
    "source_id": "202703211930-pra-faust",
    "stage": "Velika scena \"Olivera i Rade\"",
    "start": "2027-03-21T19:30:00+01:00",
-   "status": "cancelled",
+   "status": "not_on_sale",
    "subtitle": "",
    "title": "(Пра)фауст",
    "url": "https://www.bdp.rs/cir/predstave-cir/pra-faust",
@@ -3117,6 +3262,25 @@
    "subtitle": "",
    "title": "Краљ Иби",
    "url": "https://www.bdp.rs/cir/predstave-cir/kralj-ibi",
+   "venue": "bdp"
+  },
+  "bdp:202704241930-vise-od-igre-1-deo": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "guest": false,
+    "guest_place": "",
+    "site_ticket_link": ""
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202704241930-vise-od-igre-1-deo",
+   "stage": "Velika scena \"Olivera i Rade\"",
+   "start": "2027-04-24T19:30:00+02:00",
+   "status": "not_on_sale",
+   "subtitle": "",
+   "title": "Више од игре 1. део",
+   "url": "https://www.bdp.rs/cir/predstave-cir/vishe-od-igre",
    "venue": "bdp"
   },
   "bdp:202704251930-svaka-ptica-svome-jatu": {
@@ -3341,10 +3505,29 @@
    "source_id": "202705211930-pra-faust",
    "stage": "Velika scena \"Olivera i Rade\"",
    "start": "2027-05-21T19:30:00+02:00",
-   "status": "cancelled",
+   "status": "not_on_sale",
    "subtitle": "",
    "title": "(Пра)фауст",
    "url": "https://www.bdp.rs/cir/predstave-cir/pra-faust",
+   "venue": "bdp"
+  },
+  "bdp:202705221930-vise-od-igre-1-deo": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "guest": false,
+    "guest_place": "",
+    "site_ticket_link": ""
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202705221930-vise-od-igre-1-deo",
+   "stage": "Velika scena \"Olivera i Rade\"",
+   "start": "2027-05-22T19:30:00+02:00",
+   "status": "not_on_sale",
+   "subtitle": "",
+   "title": "Више од игре 1. део",
+   "url": "https://www.bdp.rs/cir/predstave-cir/vishe-od-igre",
    "venue": "bdp"
   },
   "bdp:202705231930-kus-petlic": {
@@ -3478,6 +3661,44 @@
    "subtitle": "",
    "title": "Госпођица Јулија - професија глумац",
    "url": "https://www.bdp.rs/cir/predstave-cir/gospodjica-julija---profesija-glumac",
+   "venue": "bdp"
+  },
+  "bdp:202709181930-sedmorica-protiv-tebe": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "guest": false,
+    "guest_place": "",
+    "site_ticket_link": ""
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202709181930-sedmorica-protiv-tebe",
+   "stage": "Velika scena \"Olivera i Rade\"",
+   "start": "2027-09-18T19:30:00+02:00",
+   "status": "not_on_sale",
+   "subtitle": "",
+   "title": "Седморица против Тебе",
+   "url": "https://www.bdp.rs/cir/predstave-cir/sedmorica-protiv-tebe",
+   "venue": "bdp"
+  },
+  "bdp:202709191930-sedmorica-protiv-tebe": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "guest": false,
+    "guest_place": "",
+    "site_ticket_link": ""
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202709191930-sedmorica-protiv-tebe",
+   "stage": "Velika scena \"Olivera i Rade\"",
+   "start": "2027-09-19T19:30:00+02:00",
+   "status": "not_on_sale",
+   "subtitle": "",
+   "title": "Седморица против Тебе",
+   "url": "https://www.bdp.rs/cir/predstave-cir/sedmorica-protiv-tebe",
    "venue": "bdp"
   },
   "bdp:202709231930-divlje-meso": {
@@ -3632,6 +3853,25 @@
    "url": "https://www.bdp.rs/cir/predstave-cir/kralj-ibi",
    "venue": "bdp"
   },
+  "bdp:202710061930-vise-od-igre-1-deo": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "guest": false,
+    "guest_place": "",
+    "site_ticket_link": ""
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202710061930-vise-od-igre-1-deo",
+   "stage": "Velika scena \"Olivera i Rade\"",
+   "start": "2027-10-06T19:30:00+02:00",
+   "status": "not_on_sale",
+   "subtitle": "",
+   "title": "Више од игре 1. део",
+   "url": "https://www.bdp.rs/cir/predstave-cir/vishe-od-igre",
+   "venue": "bdp"
+  },
   "bdp:202710071930-svaka-ptica-svome-jatu": {
    "available": null,
    "buy_url": "",
@@ -3683,7 +3923,7 @@
    "source_id": "202710091930-pra-faust",
    "stage": "Velika scena \"Olivera i Rade\"",
    "start": "2027-10-09T19:30:00+02:00",
-   "status": "cancelled",
+   "status": "not_on_sale",
    "subtitle": "",
    "title": "(Пра)фауст",
    "url": "https://www.bdp.rs/cir/predstave-cir/pra-faust",
@@ -3744,6 +3984,44 @@
    "subtitle": "",
    "title": "Београд",
    "url": "https://www.bdp.rs/cir/predstave-cir/beograd",
+   "venue": "bdp"
+  },
+  "bdp:202710161930-sedmorica-protiv-tebe": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "guest": false,
+    "guest_place": "",
+    "site_ticket_link": ""
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202710161930-sedmorica-protiv-tebe",
+   "stage": "Velika scena \"Olivera i Rade\"",
+   "start": "2027-10-16T19:30:00+02:00",
+   "status": "not_on_sale",
+   "subtitle": "",
+   "title": "Седморица против Тебе",
+   "url": "https://www.bdp.rs/cir/predstave-cir/sedmorica-protiv-tebe",
+   "venue": "bdp"
+  },
+  "bdp:202710171930-sedmorica-protiv-tebe": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "guest": false,
+    "guest_place": "",
+    "site_ticket_link": ""
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202710171930-sedmorica-protiv-tebe",
+   "stage": "Velika scena \"Olivera i Rade\"",
+   "start": "2027-10-17T19:30:00+02:00",
+   "status": "not_on_sale",
+   "subtitle": "",
+   "title": "Седморица против Тебе",
+   "url": "https://www.bdp.rs/cir/predstave-cir/sedmorica-protiv-tebe",
    "venue": "bdp"
   },
   "bdp:202710221930-ptice": {
@@ -3822,6 +4100,25 @@
    "url": "https://www.bdp.rs/cir/predstave-cir/bozanstvena-komedija",
    "venue": "bdp"
   },
+  "bdp:202711011930-sedmorica-protiv-tebe": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "guest": false,
+    "guest_place": "",
+    "site_ticket_link": ""
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202711011930-sedmorica-protiv-tebe",
+   "stage": "Velika scena \"Olivera i Rade\"",
+   "start": "2027-11-01T19:30:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "",
+   "title": "Седморица против Тебе",
+   "url": "https://www.bdp.rs/cir/predstave-cir/sedmorica-protiv-tebe",
+   "venue": "bdp"
+  },
   "bdp:202711021930-kus-petlic": {
    "available": null,
    "buy_url": "",
@@ -3898,6 +4195,25 @@
    "url": "https://www.bdp.rs/cir/predstave-cir/kralj-ibi",
    "venue": "bdp"
   },
+  "bdp:202711061930-vise-od-igre-1-deo": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "guest": false,
+    "guest_place": "",
+    "site_ticket_link": ""
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202711061930-vise-od-igre-1-deo",
+   "stage": "Velika scena \"Olivera i Rade\"",
+   "start": "2027-11-06T19:30:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "",
+   "title": "Више од игре 1. део",
+   "url": "https://www.bdp.rs/cir/predstave-cir/vishe-od-igre",
+   "venue": "bdp"
+  },
   "bdp:202711071930-svaka-ptica-svome-jatu": {
    "available": null,
    "buy_url": "",
@@ -3949,7 +4265,7 @@
    "source_id": "202711091930-pra-faust",
    "stage": "Velika scena \"Olivera i Rade\"",
    "start": "2027-11-09T19:30:00+01:00",
-   "status": "cancelled",
+   "status": "not_on_sale",
    "subtitle": "",
    "title": "(Пра)фауст",
    "url": "https://www.bdp.rs/cir/predstave-cir/pra-faust",
@@ -4335,6 +4651,25 @@
    "url": "https://www.bdp.rs/cir/predstave-cir/svaka-ptica-svome-jatu",
    "venue": "bdp"
   },
+  "bdp:202712241930-vise-od-igre-1-deo": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "guest": false,
+    "guest_place": "",
+    "site_ticket_link": ""
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202712241930-vise-od-igre-1-deo",
+   "stage": "Velika scena \"Olivera i Rade\"",
+   "start": "2027-12-24T19:30:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "",
+   "title": "Више од игре 1. део",
+   "url": "https://www.bdp.rs/cir/predstave-cir/vishe-od-igre",
+   "venue": "bdp"
+  },
   "bdp:202712251930-crno-zlato": {
    "available": null,
    "buy_url": "",
@@ -4386,10 +4721,29 @@
    "source_id": "202712271930-pra-faust",
    "stage": "Velika scena \"Olivera i Rade\"",
    "start": "2027-12-27T19:30:00+01:00",
-   "status": "cancelled",
+   "status": "not_on_sale",
    "subtitle": "",
    "title": "(Пра)фауст",
    "url": "https://www.bdp.rs/cir/predstave-cir/pra-faust",
+   "venue": "bdp"
+  },
+  "bdp:202712281930-sedmorica-protiv-tebe": {
+   "available": null,
+   "buy_url": "",
+   "extra": {
+    "guest": false,
+    "guest_place": "",
+    "site_ticket_link": ""
+   },
+   "price": "",
+   "sales_start": null,
+   "source_id": "202712281930-sedmorica-protiv-tebe",
+   "stage": "Velika scena \"Olivera i Rade\"",
+   "start": "2027-12-28T19:30:00+01:00",
+   "status": "not_on_sale",
+   "subtitle": "",
+   "title": "Седморица против Тебе",
+   "url": "https://www.bdp.rs/cir/predstave-cir/sedmorica-protiv-tebe",
    "venue": "bdp"
   },
   "bdp:202712291930-kralj-ibi": {
@@ -4923,7 +5277,7 @@
    "available": 123,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1207",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "DRAMA",
     "shop_id": "1207"
    },
@@ -4939,10 +5293,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:evita-202701261930": {
-   "available": 68,
+   "available": 67,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1205",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "MJUZIKL",
     "shop_id": "1205"
    },
@@ -4961,7 +5315,7 @@
    "available": 12,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1209",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1209"
    },
@@ -4980,7 +5334,7 @@
    "available": 160,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1206",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "DRAMA",
     "shop_id": "1206"
    },
@@ -4999,7 +5353,7 @@
    "available": 55,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1202",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1202"
    },
@@ -5018,7 +5372,7 @@
    "available": 120,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1204",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "DRAMA",
     "shop_id": "1204"
    },
@@ -5034,10 +5388,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291630": {
-   "available": 66,
+   "available": 65,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -5056,7 +5410,7 @@
    "available": 18,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -5075,7 +5429,7 @@
    "available": 127,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -5094,7 +5448,7 @@
    "available": 154,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -5113,7 +5467,7 @@
    "available": 152,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -5132,7 +5486,7 @@
    "available": 156,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -5151,7 +5505,7 @@
    "available": 140,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -5170,7 +5524,7 @@
    "available": 140,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1208",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "DRAMA",
     "shop_id": "1208"
    },
@@ -5189,7 +5543,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1210",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "DRAMA",
     "shop_id": "1210"
    },
@@ -5226,7 +5580,7 @@
    "available": 11,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1212",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1212"
    },
@@ -5245,7 +5599,7 @@
    "available": 176,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1203",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "MJUZIKL-OPERETA",
     "shop_id": "1203"
    },
@@ -5264,7 +5618,7 @@
    "available": 35,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1211",
    "extra": {
-    "counted_at": "2026-12-29T06:07:59+01:00",
+    "counted_at": "2026-12-29T08:07:48+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1211"
    },
@@ -8949,6 +9303,102 @@
    "opened": 0,
    "unknown": 0,
    "venue": "bdp"
+  },
+  {
+   "after": "2026-12-29T06:07:59+01:00",
+   "buyable": 0,
+   "by": "2026-12-29T08:07:48+01:00",
+   "listed": 12,
+   "month": "2027-02",
+   "new": 4,
+   "on_sale": 0,
+   "opened": 0,
+   "unknown": 0,
+   "venue": "bdp"
+  },
+  {
+   "after": "2026-12-29T06:07:59+01:00",
+   "buyable": 0,
+   "by": "2026-12-29T08:07:48+01:00",
+   "listed": 14,
+   "month": "2027-03",
+   "new": 3,
+   "on_sale": 0,
+   "opened": 0,
+   "unknown": 0,
+   "venue": "bdp"
+  },
+  {
+   "after": "2026-12-29T06:07:59+01:00",
+   "buyable": 0,
+   "by": "2026-12-29T08:07:48+01:00",
+   "listed": 12,
+   "month": "2027-04",
+   "new": 1,
+   "on_sale": 0,
+   "opened": 0,
+   "unknown": 0,
+   "venue": "bdp"
+  },
+  {
+   "after": "2026-12-29T06:07:59+01:00",
+   "buyable": 0,
+   "by": "2026-12-29T08:07:48+01:00",
+   "listed": 13,
+   "month": "2027-05",
+   "new": 1,
+   "on_sale": 0,
+   "opened": 0,
+   "unknown": 0,
+   "venue": "bdp"
+  },
+  {
+   "after": "2026-12-29T06:07:59+01:00",
+   "buyable": 0,
+   "by": "2026-12-29T08:07:48+01:00",
+   "listed": 8,
+   "month": "2027-09",
+   "new": 2,
+   "on_sale": 0,
+   "opened": 0,
+   "unknown": 0,
+   "venue": "bdp"
+  },
+  {
+   "after": "2026-12-29T06:07:59+01:00",
+   "buyable": 0,
+   "by": "2026-12-29T08:07:48+01:00",
+   "listed": 17,
+   "month": "2027-10",
+   "new": 3,
+   "on_sale": 0,
+   "opened": 0,
+   "unknown": 0,
+   "venue": "bdp"
+  },
+  {
+   "after": "2026-12-29T06:07:59+01:00",
+   "buyable": 0,
+   "by": "2026-12-29T08:07:48+01:00",
+   "listed": 20,
+   "month": "2027-11",
+   "new": 2,
+   "on_sale": 0,
+   "opened": 0,
+   "unknown": 0,
+   "venue": "bdp"
+  },
+  {
+   "after": "2026-12-29T06:07:59+01:00",
+   "buyable": 0,
+   "by": "2026-12-29T08:07:48+01:00",
+   "listed": 15,
+   "month": "2027-12",
+   "new": 2,
+   "on_sale": 0,
+   "opened": 0,
+   "unknown": 0,
+   "venue": "bdp"
   }
  ],
  "releases": [
@@ -11824,6 +12274,10 @@
     [
      "2026-12-29T00:07:38+01:00",
      68
+    ],
+    [
+     "2026-12-29T08:07:48+01:00",
+     67
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -16434,6 +16888,10 @@
     [
      "2026-12-29T02:07:40+01:00",
      66
+    ],
+    [
+     "2026-12-29T08:07:48+01:00",
+     65
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -33517,14 +33975,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-29T06:07:59+01:00",
-  "jdp": "2026-12-29T04:07:39+01:00",
-  "kolarac": "2026-12-29T06:07:59+01:00",
-  "madlenianum": "2026-12-29T06:07:59+01:00",
-  "madlenianum_tickets": "2026-12-29T06:07:59+01:00",
-  "narodno": "2026-12-29T06:07:59+01:00",
-  "sava_centar": "2026-12-29T06:07:59+01:00",
-  "terazije": "2026-12-29T06:07:59+01:00"
+  "bdp": "2026-12-29T08:07:48+01:00",
+  "jdp": "2026-12-29T08:07:48+01:00",
+  "kolarac": "2026-12-29T08:07:48+01:00",
+  "madlenianum": "2026-12-29T08:07:48+01:00",
+  "madlenianum_tickets": "2026-12-29T08:07:48+01:00",
+  "narodno": "2026-12-29T08:07:48+01:00",
+  "sava_centar": "2026-12-29T08:07:48+01:00",
+  "terazije": "2026-12-29T08:07:48+01:00"
  },
  "season": {
   "live": {
