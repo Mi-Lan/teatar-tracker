@@ -5133,16 +5133,17 @@
   },
   "jdp:202701262000-ricard-drugi": {
    "available": null,
-   "buy_url": "",
+   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1302",
    "extra": {
-    "label": "Rasprodato"
+    "label": "Manje od 10% slobodnih mesta",
+    "prostorterminid": "1302"
    },
    "price": "",
    "sales_start": null,
    "source_id": "202701262000-ricard-drugi",
    "stage": "SCENA LJUBA TADIĆ",
    "start": "2027-01-26T20:00:00+01:00",
-   "status": "sold_out",
+   "status": "low",
    "subtitle": "Vilijam Šekspir",
    "title": "Ričard Drugi",
    "url": "https://www.jdp.rs/performance/ricard-drugi/",
@@ -5293,7 +5294,7 @@
    "available": 123,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1207",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "DRAMA",
     "shop_id": "1207"
    },
@@ -5312,7 +5313,7 @@
    "available": 66,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1205",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "MJUZIKL",
     "shop_id": "1205"
    },
@@ -5331,7 +5332,7 @@
    "available": 12,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1209",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1209"
    },
@@ -5347,10 +5348,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:gordost-i-predrasude-202701191930": {
-   "available": 160,
+   "available": 159,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1206",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "DRAMA",
     "shop_id": "1206"
    },
@@ -5369,7 +5370,7 @@
    "available": 51,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1202",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1202"
    },
@@ -5385,10 +5386,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:ja-ema-202701281930": {
-   "available": 119,
+   "available": 120,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1204",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "DRAMA",
     "shop_id": "1204"
    },
@@ -5404,10 +5405,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291630": {
-   "available": 65,
+   "available": 61,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1175",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "BALET",
     "shop_id": "1175"
    },
@@ -5423,10 +5424,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202612291930": {
-   "available": 13,
+   "available": 9,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1176",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "BALET",
     "shop_id": "1176"
    },
@@ -5442,10 +5443,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701091630": {
-   "available": 119,
+   "available": 116,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -5461,10 +5462,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701091930": {
-   "available": 150,
+   "available": 149,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -5480,10 +5481,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701221630": {
-   "available": 147,
+   "available": 148,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -5499,10 +5500,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701221930": {
-   "available": 148,
+   "available": 146,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -5518,10 +5519,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:posle-pada-202701131930": {
-   "available": 139,
+   "available": 140,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -5540,7 +5541,7 @@
    "available": 140,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1208",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "DRAMA",
     "shop_id": "1208"
    },
@@ -5559,7 +5560,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1210",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "DRAMA",
     "shop_id": "1210"
    },
@@ -5596,7 +5597,7 @@
    "available": 11,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1212",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1212"
    },
@@ -5612,10 +5613,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:vesela-udovica-202701181930": {
-   "available": 174,
+   "available": 176,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1203",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "MJUZIKL-OPERETA",
     "shop_id": "1203"
    },
@@ -5634,7 +5635,7 @@
    "available": 35,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1211",
    "extra": {
-    "counted_at": "2026-12-29T12:07:39+01:00",
+    "counted_at": "2026-12-29T14:07:38+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1211"
    },
@@ -5968,23 +5969,6 @@
    "subtitle": "балет П. И. Чајковског",
    "title": "Крцко Орашчић",
    "url": "https://www.narodnopozoriste.rs/predstave/krcko-orascic?m=x31dd84013e7a106698c690e0acde6bb2",
-   "venue": "narodno"
-  },
-  "narodno:6497": {
-   "available": null,
-   "buy_url": "",
-   "extra": {
-    "repid": "6497"
-   },
-   "price": "",
-   "sales_start": null,
-   "source_id": "6497",
-   "stage": "Сцена „Раша Плаовић”",
-   "start": "2026-12-29T11:00:00+01:00",
-   "status": "not_on_sale",
-   "subtitle": "опера за децу Драгана Каролића,  у извођењу Оперског студија „Борислав Поповић“",
-   "title": "Снежана и седам патуљака",
-   "url": "https://www.narodnopozoriste.rs/predstave/snezana-i-sedam-patuljaka?m=xf61b188e92a75734d4f882f9f3ae411b",
    "venue": "narodno"
   },
   "narodno:6498": {
@@ -12987,6 +12971,10 @@
     [
      "2026-12-29T02:07:40+01:00",
      160
+    ],
+    [
+     "2026-12-29T14:07:38+01:00",
+     159
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -14105,6 +14093,10 @@
     [
      "2026-12-29T12:07:39+01:00",
      119
+    ],
+    [
+     "2026-12-29T14:07:38+01:00",
+     120
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -17020,6 +17012,10 @@
     [
      "2026-12-29T10:46:23+01:00",
      65
+    ],
+    [
+     "2026-12-29T14:07:38+01:00",
+     61
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -17912,6 +17908,10 @@
     [
      "2026-12-29T12:07:39+01:00",
      13
+    ],
+    [
+     "2026-12-29T14:07:38+01:00",
+     9
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -18404,6 +18404,10 @@
     [
      "2026-12-29T12:07:39+01:00",
      119
+    ],
+    [
+     "2026-12-29T14:07:38+01:00",
+     116
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -18876,6 +18880,10 @@
     [
      "2026-12-29T10:08:16+01:00",
      150
+    ],
+    [
+     "2026-12-29T14:07:38+01:00",
+     149
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -19032,6 +19040,10 @@
     [
      "2026-12-29T12:07:39+01:00",
      147
+    ],
+    [
+     "2026-12-29T14:07:38+01:00",
+     148
     ]
    ],
    "on_sale": "2026-12-16T16:07:40+01:00",
@@ -19232,6 +19244,10 @@
     [
      "2026-12-29T10:08:16+01:00",
      148
+    ],
+    [
+     "2026-12-29T14:07:38+01:00",
+     146
     ]
    ],
    "on_sale": "2026-12-16T16:07:40+01:00",
@@ -20773,6 +20789,10 @@
     [
      "2026-12-29T12:07:39+01:00",
      139
+    ],
+    [
+     "2026-12-29T14:07:38+01:00",
+     140
     ]
    ],
    "on_sale": "2026-11-24T20:07:38+01:00",
@@ -21471,6 +21491,10 @@
     [
      "2026-12-29T12:07:39+01:00",
      174
+    ],
+    [
+     "2026-12-29T14:07:38+01:00",
+     176
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -34471,14 +34495,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-29T12:07:39+01:00",
-  "jdp": "2026-12-29T12:07:39+01:00",
-  "kolarac": "2026-12-29T12:07:39+01:00",
-  "madlenianum": "2026-12-29T12:07:39+01:00",
-  "madlenianum_tickets": "2026-12-29T12:07:39+01:00",
-  "narodno": "2026-12-29T12:07:39+01:00",
-  "sava_centar": "2026-12-29T12:07:39+01:00",
-  "terazije": "2026-12-29T12:07:39+01:00"
+  "bdp": "2026-12-29T14:07:38+01:00",
+  "jdp": "2026-12-29T14:07:38+01:00",
+  "kolarac": "2026-12-29T14:07:38+01:00",
+  "madlenianum": "2026-12-29T14:07:38+01:00",
+  "madlenianum_tickets": "2026-12-29T14:07:38+01:00",
+  "narodno": "2026-12-29T14:07:38+01:00",
+  "sava_centar": "2026-12-29T14:07:38+01:00",
+  "terazije": "2026-12-29T14:07:38+01:00"
  },
  "season": {
   "live": {
