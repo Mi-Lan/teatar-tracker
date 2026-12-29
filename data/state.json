@@ -4822,23 +4822,6 @@
    "url": "https://www.bdp.rs/cir/predstave-cir/kralj-ibi",
    "venue": "bdp"
   },
-  "jdp:202612292000-narodni-poslanik": {
-   "available": null,
-   "buy_url": "",
-   "extra": {
-    "label": "Rasprodato"
-   },
-   "price": "",
-   "sales_start": null,
-   "source_id": "202612292000-narodni-poslanik",
-   "stage": "SCENA LJUBA TADIĆ",
-   "start": "2026-12-29T20:00:00+01:00",
-   "status": "sold_out",
-   "subtitle": "Branislav Nušić",
-   "title": "Narodni poslanik",
-   "url": "https://www.jdp.rs/performance/narodni-poslanik/%20%20%20",
-   "venue": "jdp"
-  },
   "jdp:202701102000-mihael-kolhas": {
    "available": null,
    "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1291",
@@ -4911,17 +4894,16 @@
   },
   "jdp:202701152000-putujuce-pozoriste-sopalovic": {
    "available": null,
-   "buy_url": "https://blagajna.jdp.rs/scena.php?prostorterminid=1295",
+   "buy_url": "",
    "extra": {
-    "label": "Manje od 10% slobodnih mesta",
-    "prostorterminid": "1295"
+    "label": "Rasprodato"
    },
    "price": "",
    "sales_start": null,
    "source_id": "202701152000-putujuce-pozoriste-sopalovic",
    "stage": "SCENA LJUBA TADIĆ",
    "start": "2027-01-15T20:00:00+01:00",
-   "status": "low",
+   "status": "sold_out",
    "subtitle": "Ljubomir Simović",
    "title": "Putujuće pozorište Šopalović",
    "url": "https://www.jdp.rs/performance/putujuce-pozoriste-sopalovic/",
@@ -5335,7 +5317,7 @@
    "available": 123,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1207",
    "extra": {
-    "counted_at": "2026-12-29T22:07:37+01:00",
+    "counted_at": "2026-12-29T23:52:51+01:00",
     "genre": "DRAMA",
     "shop_id": "1207"
    },
@@ -5351,10 +5333,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:evita-202701261930": {
-   "available": 46,
+   "available": 44,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1205",
    "extra": {
-    "counted_at": "2026-12-29T22:07:37+01:00",
+    "counted_at": "2026-12-29T23:52:51+01:00",
     "genre": "MJUZIKL",
     "shop_id": "1205"
    },
@@ -5373,7 +5355,7 @@
    "available": 12,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1209",
    "extra": {
-    "counted_at": "2026-12-29T22:07:37+01:00",
+    "counted_at": "2026-12-29T23:52:51+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1209"
    },
@@ -5392,7 +5374,7 @@
    "available": 159,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1206",
    "extra": {
-    "counted_at": "2026-12-29T22:07:37+01:00",
+    "counted_at": "2026-12-29T23:52:51+01:00",
     "genre": "DRAMA",
     "shop_id": "1206"
    },
@@ -5408,10 +5390,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:gospodin-u-cizmama-od-dima-202702011930": {
-   "available": 130,
+   "available": 127,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1202",
    "extra": {
-    "counted_at": "2026-12-29T22:07:37+01:00",
+    "counted_at": "2026-12-29T23:52:51+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1202"
    },
@@ -5430,7 +5412,7 @@
    "available": 120,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1204",
    "extra": {
-    "counted_at": "2026-12-29T22:07:37+01:00",
+    "counted_at": "2026-12-29T23:52:51+01:00",
     "genre": "DRAMA",
     "shop_id": "1204"
    },
@@ -5445,26 +5427,11 @@
    "url": "https://operatheatremadlenianum.com/ja-ema",
    "venue": "madlenianum"
   },
-  "madlenianum:krcko-orascic-0-202612291930": {
-   "available": null,
-   "buy_url": "https://tickets.operatheatremadlenianum.com/sr",
-   "extra": {},
-   "price": "",
-   "sales_start": null,
-   "source_id": "krcko-orascic-0-202612291930",
-   "stage": "",
-   "start": "2026-12-29T19:30:00+01:00",
-   "status": "not_on_sale",
-   "subtitle": "Petar Iljič Čajkovski",
-   "title": "KRCKO ORAŠČIĆ",
-   "url": "https://operatheatremadlenianum.com/krcko-orascic-0",
-   "venue": "madlenianum"
-  },
   "madlenianum:krcko-orascic-0-202701091630": {
-   "available": 137,
+   "available": 134,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-29T22:07:37+01:00",
+    "counted_at": "2026-12-29T23:52:51+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -5483,7 +5450,7 @@
    "available": 159,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-29T22:07:37+01:00",
+    "counted_at": "2026-12-29T23:52:51+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -5502,7 +5469,7 @@
    "available": 148,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-29T22:07:37+01:00",
+    "counted_at": "2026-12-29T23:52:51+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -5521,7 +5488,7 @@
    "available": 143,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-29T22:07:37+01:00",
+    "counted_at": "2026-12-29T23:52:51+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -5540,7 +5507,7 @@
    "available": 140,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-29T22:07:37+01:00",
+    "counted_at": "2026-12-29T23:52:51+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -5559,7 +5526,7 @@
    "available": 168,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1208",
    "extra": {
-    "counted_at": "2026-12-29T22:07:37+01:00",
+    "counted_at": "2026-12-29T23:52:51+01:00",
     "genre": "DRAMA",
     "shop_id": "1208"
    },
@@ -5578,7 +5545,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1210",
    "extra": {
-    "counted_at": "2026-12-29T22:07:37+01:00",
+    "counted_at": "2026-12-29T23:52:51+01:00",
     "genre": "DRAMA",
     "shop_id": "1210"
    },
@@ -5615,7 +5582,7 @@
    "available": 29,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1212",
    "extra": {
-    "counted_at": "2026-12-29T22:07:37+01:00",
+    "counted_at": "2026-12-29T23:52:51+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1212"
    },
@@ -5634,7 +5601,7 @@
    "available": 176,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1203",
    "extra": {
-    "counted_at": "2026-12-29T22:07:37+01:00",
+    "counted_at": "2026-12-29T23:52:51+01:00",
     "genre": "MJUZIKL-OPERETA",
     "shop_id": "1203"
    },
@@ -5653,7 +5620,7 @@
    "available": 35,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1211",
    "extra": {
-    "counted_at": "2026-12-29T22:07:37+01:00",
+    "counted_at": "2026-12-29T23:52:51+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1211"
    },
@@ -5970,23 +5937,6 @@
    "subtitle": "балет П. И. Чајковског",
    "title": "Крцко Орашчић",
    "url": "https://www.narodnopozoriste.rs/predstave/krcko-orascic?m=x31dd84013e7a106698c690e0acde6bb2",
-   "venue": "narodno"
-  },
-  "narodno:6498": {
-   "available": null,
-   "buy_url": "",
-   "extra": {
-    "repid": "6498"
-   },
-   "price": "",
-   "sales_start": null,
-   "source_id": "6498",
-   "stage": "Сцена „Раша Плаовић”",
-   "start": "2026-12-29T20:30:00+01:00",
-   "status": "not_on_sale",
-   "subtitle": "драма Ђорђа Косића",
-   "title": "Централа за хумор",
-   "url": "https://www.narodnopozoriste.rs/predstave/centrala-za-humor?m=xeef92405734a83cb72a0b65a8550224f",
    "venue": "narodno"
   },
   "narodno:6499": {
@@ -7895,24 +7845,6 @@
    "subtitle": "",
    "title": "Plasido Domingo",
    "url": "https://tickets.rs/event/plasido_domingo_29740",
-   "venue": "sava_centar"
-  },
-  "sava_centar:28570": {
-   "available": null,
-   "buy_url": "https://tickets.rs/event/zeljko_samardzic_30021",
-   "extra": {
-    "end_date": "2026-12-29",
-    "event_status": ""
-   },
-   "price": "od 2900 RSD",
-   "sales_start": null,
-   "source_id": "28570",
-   "stage": "Plava dvorana",
-   "start": "2026-12-29T20:00:00+01:00",
-   "status": "on_sale",
-   "subtitle": "",
-   "title": "ŽELJKO SAMARDŽIĆ",
-   "url": "https://tickets.rs/event/zeljko_samardzic_30021",
    "venue": "sava_centar"
   },
   "sava_centar:28604": {
@@ -12383,6 +12315,10 @@
     [
      "2026-12-29T22:07:37+01:00",
      46
+    ],
+    [
+     "2026-12-29T23:52:51+01:00",
+     44
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -13553,6 +13489,10 @@
     [
      "2026-12-29T22:07:37+01:00",
      130
+    ],
+    [
+     "2026-12-29T23:52:51+01:00",
+     127
     ]
    ],
    "on_sale": "2026-12-17T16:07:44+01:00",
@@ -18458,6 +18398,10 @@
     [
      "2026-12-29T18:07:57+01:00",
      137
+    ],
+    [
+     "2026-12-29T23:52:51+01:00",
+     134
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -34574,14 +34518,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-29T22:07:37+01:00",
-  "jdp": "2026-12-29T22:07:37+01:00",
-  "kolarac": "2026-12-29T22:07:37+01:00",
-  "madlenianum": "2026-12-29T22:07:37+01:00",
-  "madlenianum_tickets": "2026-12-29T22:07:37+01:00",
-  "narodno": "2026-12-29T22:07:37+01:00",
-  "sava_centar": "2026-12-29T22:07:37+01:00",
-  "terazije": "2026-12-29T22:07:37+01:00"
+  "bdp": "2026-12-29T23:52:51+01:00",
+  "jdp": "2026-12-29T23:52:51+01:00",
+  "kolarac": "2026-12-29T23:52:51+01:00",
+  "madlenianum": "2026-12-29T23:52:51+01:00",
+  "madlenianum_tickets": "2026-12-29T23:52:51+01:00",
+  "narodno": "2026-12-29T23:52:51+01:00",
+  "sava_centar": "2026-12-29T23:52:51+01:00",
+  "terazije": "2026-12-29T23:52:51+01:00"
  },
  "season": {
   "live": {
