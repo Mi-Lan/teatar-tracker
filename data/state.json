@@ -5369,7 +5369,7 @@
    "available": 123,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1207",
    "extra": {
-    "counted_at": "2026-12-30T19:33:10+01:00",
+    "counted_at": "2026-12-30T20:07:44+01:00",
     "genre": "DRAMA",
     "shop_id": "1207"
    },
@@ -5388,7 +5388,7 @@
    "available": 38,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1205",
    "extra": {
-    "counted_at": "2026-12-30T19:33:10+01:00",
+    "counted_at": "2026-12-30T20:07:44+01:00",
     "genre": "MJUZIKL",
     "shop_id": "1205"
    },
@@ -5407,7 +5407,7 @@
    "available": 9,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1209",
    "extra": {
-    "counted_at": "2026-12-30T19:33:10+01:00",
+    "counted_at": "2026-12-30T20:07:44+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1209"
    },
@@ -5426,7 +5426,7 @@
    "available": 159,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1206",
    "extra": {
-    "counted_at": "2026-12-30T19:33:10+01:00",
+    "counted_at": "2026-12-30T20:07:44+01:00",
     "genre": "DRAMA",
     "shop_id": "1206"
    },
@@ -5445,7 +5445,7 @@
    "available": 122,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1202",
    "extra": {
-    "counted_at": "2026-12-30T19:33:10+01:00",
+    "counted_at": "2026-12-30T20:07:44+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1202"
    },
@@ -5464,7 +5464,7 @@
    "available": 120,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1204",
    "extra": {
-    "counted_at": "2026-12-30T19:33:10+01:00",
+    "counted_at": "2026-12-30T20:07:44+01:00",
     "genre": "DRAMA",
     "shop_id": "1204"
    },
@@ -5483,7 +5483,7 @@
    "available": 128,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2026-12-30T19:33:10+01:00",
+    "counted_at": "2026-12-30T20:07:44+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -5502,7 +5502,7 @@
    "available": 159,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2026-12-30T19:33:10+01:00",
+    "counted_at": "2026-12-30T20:07:44+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -5521,7 +5521,7 @@
    "available": 145,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2026-12-30T19:33:10+01:00",
+    "counted_at": "2026-12-30T20:07:44+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -5540,7 +5540,7 @@
    "available": 141,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2026-12-30T19:33:10+01:00",
+    "counted_at": "2026-12-30T20:07:44+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -5559,7 +5559,7 @@
    "available": 138,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2026-12-30T19:33:10+01:00",
+    "counted_at": "2026-12-30T20:07:44+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -5578,7 +5578,7 @@
    "available": 168,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1208",
    "extra": {
-    "counted_at": "2026-12-30T19:33:10+01:00",
+    "counted_at": "2026-12-30T20:07:44+01:00",
     "genre": "DRAMA",
     "shop_id": "1208"
    },
@@ -5597,7 +5597,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1210",
    "extra": {
-    "counted_at": "2026-12-30T19:33:10+01:00",
+    "counted_at": "2026-12-30T20:07:44+01:00",
     "genre": "DRAMA",
     "shop_id": "1210"
    },
@@ -5615,16 +5615,13 @@
   "madlenianum:svet-je-lep-kada-sanjamo-202612302000": {
    "available": null,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr",
-   "extra": {
-    "genre": "KONCERT",
-    "shop_id": ""
-   },
+   "extra": {},
    "price": "",
    "sales_start": null,
    "source_id": "svet-je-lep-kada-sanjamo-202612302000",
-   "stage": "Velika scena",
+   "stage": "",
    "start": "2026-12-30T20:00:00+01:00",
-   "status": "sold_out",
+   "status": "not_on_sale",
    "subtitle": "Hor bratstva i detinjstva",
    "title": "SVET JE LEP KADA SANJAMO",
    "url": "https://operatheatremadlenianum.com/svet-je-lep-kada-sanjamo",
@@ -5634,7 +5631,7 @@
    "available": 27,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1212",
    "extra": {
-    "counted_at": "2026-12-30T19:33:10+01:00",
+    "counted_at": "2026-12-30T20:07:44+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1212"
    },
@@ -5653,7 +5650,7 @@
    "available": 152,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1203",
    "extra": {
-    "counted_at": "2026-12-30T19:33:10+01:00",
+    "counted_at": "2026-12-30T20:07:44+01:00",
     "genre": "MJUZIKL-OPERETA",
     "shop_id": "1203"
    },
@@ -5672,7 +5669,7 @@
    "available": 35,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1211",
    "extra": {
-    "counted_at": "2026-12-30T19:33:10+01:00",
+    "counted_at": "2026-12-30T20:07:44+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1211"
    },
@@ -6714,19 +6711,17 @@
    "venue": "narodno"
   },
   "narodno:6538": {
-   "available": 3,
-   "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6538",
+   "available": null,
+   "buy_url": "",
    "extra": {
-    "counted_at": "2026-12-30T10:08:06+01:00",
-    "repid": "6538",
-    "seats": 129
+    "repid": "6538"
    },
    "price": "",
    "sales_start": null,
    "source_id": "6538",
    "stage": "Сцена „Раша Плаовић”",
    "start": "2027-01-29T20:30:00+01:00",
-   "status": "low",
+   "status": "sold_out",
    "subtitle": "трагикомедија Душана Ковачевића",
    "title": "Балкански шпијун",
    "url": "https://www.narodnopozoriste.rs/predstave/balkanski-spijun?m=xfaf75d04487759e033ed8c097f7dd6f7",
@@ -32220,6 +32215,7 @@
    "low": "2026-12-24T16:07:38+01:00",
    "on_sale": "2026-12-21T11:08:25+01:00",
    "seats": 129,
+   "sold_out": "2026-12-30T20:07:44+01:00",
    "start": "2027-01-29T20:30:00+01:00",
    "title": "Балкански шпијун",
    "venue": "narodno"
@@ -35172,14 +35168,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2026-12-30T19:33:10+01:00",
-  "jdp": "2026-12-30T19:33:10+01:00",
-  "kolarac": "2026-12-30T19:33:10+01:00",
-  "madlenianum": "2026-12-30T19:33:10+01:00",
-  "madlenianum_tickets": "2026-12-30T19:33:10+01:00",
-  "narodno": "2026-12-30T19:33:10+01:00",
-  "sava_centar": "2026-12-30T19:33:10+01:00",
-  "terazije": "2026-12-30T19:33:10+01:00"
+  "bdp": "2026-12-30T20:07:44+01:00",
+  "jdp": "2026-12-30T20:07:44+01:00",
+  "kolarac": "2026-12-30T20:07:44+01:00",
+  "madlenianum": "2026-12-30T20:07:44+01:00",
+  "madlenianum_tickets": "2026-12-30T20:07:44+01:00",
+  "narodno": "2026-12-30T20:07:44+01:00",
+  "sava_centar": "2026-12-30T20:07:44+01:00",
+  "terazije": "2026-12-30T20:07:44+01:00"
  },
  "season": {
   "live": {
