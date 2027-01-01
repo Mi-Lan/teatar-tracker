@@ -1,5 +1,10 @@
 {
- "health": {},
+ "health": {
+  "jdp": {
+   "fails": 1,
+   "last_error": "returned 0 performances"
+  }
+ },
  "initialized": true,
  "known_titles": {
   "bdp": [
@@ -209,6 +214,7 @@
    "bajaga instruktori",
    "barcelona guitar trio flamenco",
    "bcf forum",
+   "belgrade wedding weekend",
    "boban rajovic",
    "buildup 2026",
    "ceo summit beograd",
@@ -1975,6 +1981,10 @@
    "ever_on_sale": true,
    "first_seen": "2026-12-29T12:07:39+01:00"
   },
+  "sava_centar:29081": {
+   "ever_on_sale": true,
+   "first_seen": "2027-01-01T23:56:53+01:00"
+  },
   "sava_centar:29082": {
    "ever_on_sale": true,
    "first_seen": "2026-12-30T14:07:39+01:00"
@@ -2516,6 +2526,7 @@
   "new_show:sava_centar:28831": "2026-12-19T10:07:51+01:00",
   "new_show:sava_centar:28920": "2026-12-25T10:07:39+01:00",
   "new_show:sava_centar:28997": "2026-12-24T16:07:38+01:00",
+  "new_show:sava_centar:29081": "2027-01-01T23:56:53+01:00",
   "new_show:sava_centar:29083": "2026-12-30T16:07:38+01:00",
   "new_show:sava_centar:29085": "2026-12-30T16:07:38+01:00",
   "new_show:sava_centar:29086": "2026-12-30T16:07:38+01:00",
@@ -5299,7 +5310,7 @@
    "available": 123,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1207",
    "extra": {
-    "counted_at": "2027-01-01T22:07:55+01:00",
+    "counted_at": "2027-01-01T23:56:53+01:00",
     "genre": "DRAMA",
     "shop_id": "1207"
    },
@@ -5318,7 +5329,7 @@
    "available": 11,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1205",
    "extra": {
-    "counted_at": "2027-01-01T22:07:55+01:00",
+    "counted_at": "2027-01-01T23:56:53+01:00",
     "genre": "MJUZIKL",
     "shop_id": "1205"
    },
@@ -5334,10 +5345,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:feliks-i-doris-202701112000": {
-   "available": 8,
+   "available": 9,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1209",
    "extra": {
-    "counted_at": "2027-01-01T22:07:55+01:00",
+    "counted_at": "2027-01-01T23:56:53+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1209"
    },
@@ -5356,7 +5367,7 @@
    "available": 157,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1206",
    "extra": {
-    "counted_at": "2027-01-01T22:07:55+01:00",
+    "counted_at": "2027-01-01T23:56:53+01:00",
     "genre": "DRAMA",
     "shop_id": "1206"
    },
@@ -5372,10 +5383,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:gospodin-u-cizmama-od-dima-202702011930": {
-   "available": 120,
+   "available": 118,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1202",
    "extra": {
-    "counted_at": "2027-01-01T22:07:55+01:00",
+    "counted_at": "2027-01-01T23:56:53+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1202"
    },
@@ -5394,7 +5405,7 @@
    "available": 116,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1204",
    "extra": {
-    "counted_at": "2027-01-01T22:07:55+01:00",
+    "counted_at": "2027-01-01T23:56:53+01:00",
     "genre": "DRAMA",
     "shop_id": "1204"
    },
@@ -5410,10 +5421,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701091630": {
-   "available": 110,
+   "available": 106,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2027-01-01T22:07:55+01:00",
+    "counted_at": "2027-01-01T23:56:53+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -5429,10 +5440,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701091930": {
-   "available": 148,
+   "available": 146,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2027-01-01T22:07:55+01:00",
+    "counted_at": "2027-01-01T23:56:53+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -5448,10 +5459,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701221630": {
-   "available": 138,
+   "available": 137,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2027-01-01T22:07:55+01:00",
+    "counted_at": "2027-01-01T23:56:53+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -5470,7 +5481,7 @@
    "available": 139,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2027-01-01T22:07:55+01:00",
+    "counted_at": "2027-01-01T23:56:53+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -5489,7 +5500,7 @@
    "available": 138,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2027-01-01T22:07:55+01:00",
+    "counted_at": "2027-01-01T23:56:53+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -5508,7 +5519,7 @@
    "available": 168,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1208",
    "extra": {
-    "counted_at": "2027-01-01T22:07:55+01:00",
+    "counted_at": "2027-01-01T23:56:53+01:00",
     "genre": "DRAMA",
     "shop_id": "1208"
    },
@@ -5527,7 +5538,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1210",
    "extra": {
-    "counted_at": "2027-01-01T22:07:55+01:00",
+    "counted_at": "2027-01-01T23:56:53+01:00",
     "genre": "DRAMA",
     "shop_id": "1210"
    },
@@ -5546,7 +5557,7 @@
    "available": 27,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1212",
    "extra": {
-    "counted_at": "2027-01-01T22:07:55+01:00",
+    "counted_at": "2027-01-01T23:56:53+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1212"
    },
@@ -5565,7 +5576,7 @@
    "available": 152,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1203",
    "extra": {
-    "counted_at": "2027-01-01T22:07:55+01:00",
+    "counted_at": "2027-01-01T23:56:53+01:00",
     "genre": "MJUZIKL-OPERETA",
     "shop_id": "1203"
    },
@@ -5584,7 +5595,7 @@
    "available": 31,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1211",
    "extra": {
-    "counted_at": "2027-01-01T22:07:55+01:00",
+    "counted_at": "2027-01-01T23:56:53+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1211"
    },
@@ -7900,6 +7911,24 @@
    "url": "https://tickets.rs/event/amira_medunjanin_30526",
    "venue": "sava_centar"
   },
+  "sava_centar:29081": {
+   "available": null,
+   "buy_url": "https://tickets.rs/event/belgrade_wedding_weekend_30540",
+   "extra": {
+    "end_date": "2027-02-07",
+    "event_status": ""
+   },
+   "price": "od 880 RSD",
+   "sales_start": null,
+   "source_id": "29081",
+   "stage": "Immersive Hall",
+   "start": "2027-02-06T12:00:00+01:00",
+   "status": "on_sale",
+   "subtitle": "",
+   "title": "Belgrade Wedding Weekend",
+   "url": "https://tickets.rs/event/belgrade_wedding_weekend_30540",
+   "venue": "sava_centar"
+  },
   "sava_centar:29082": {
    "available": null,
    "buy_url": "https://tickets.rs/event/sledeci_put_kada_dotaknes_dno_30544",
@@ -9392,6 +9421,18 @@
    "month": "2027-01",
    "new": 4,
    "on_sale": 4,
+   "opened": 0,
+   "unknown": 0,
+   "venue": "sava_centar"
+  },
+  {
+   "after": "2027-01-01T22:07:55+01:00",
+   "buyable": 11,
+   "by": "2027-01-01T23:56:53+01:00",
+   "listed": 11,
+   "month": "2027-02",
+   "new": 1,
+   "on_sale": 1,
    "opened": 0,
    "unknown": 0,
    "venue": "sava_centar"
@@ -12690,6 +12731,10 @@
     [
      "2027-01-01T22:07:55+01:00",
      8
+    ],
+    [
+     "2027-01-01T23:56:53+01:00",
+     9
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -13632,6 +13677,10 @@
     [
      "2027-01-01T22:07:55+01:00",
      120
+    ],
+    [
+     "2027-01-01T23:56:53+01:00",
+     118
     ]
    ],
    "on_sale": "2026-12-17T16:07:44+01:00",
@@ -18617,6 +18666,10 @@
     [
      "2027-01-01T18:47:26+01:00",
      110
+    ],
+    [
+     "2027-01-01T23:56:53+01:00",
+     106
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -19149,6 +19202,10 @@
     [
      "2027-01-01T22:07:55+01:00",
      148
+    ],
+    [
+     "2027-01-01T23:56:53+01:00",
+     146
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -19341,6 +19398,10 @@
     [
      "2027-01-01T20:07:42+01:00",
      138
+    ],
+    [
+     "2027-01-01T23:56:53+01:00",
+     137
     ]
    ],
    "on_sale": "2026-12-16T16:07:40+01:00",
@@ -35294,6 +35355,12 @@
    "title": "Amira Medunjanin",
    "venue": "sava_centar"
   },
+  "sava_centar:29081": {
+   "on_sale": "2027-01-01T23:56:53+01:00",
+   "start": "2027-02-06T12:00:00+01:00",
+   "title": "Belgrade Wedding Weekend",
+   "venue": "sava_centar"
+  },
   "sava_centar:29082": {
    "on_sale": "2026-12-30T14:07:39+01:00",
    "start": "2027-01-17T20:00:00+01:00",
@@ -35856,14 +35923,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2027-01-01T22:07:55+01:00",
+  "bdp": "2027-01-01T23:56:53+01:00",
   "jdp": "2027-01-01T22:07:55+01:00",
-  "kolarac": "2027-01-01T22:07:55+01:00",
-  "madlenianum": "2027-01-01T22:07:55+01:00",
-  "madlenianum_tickets": "2027-01-01T22:07:55+01:00",
-  "narodno": "2027-01-01T22:07:55+01:00",
-  "sava_centar": "2027-01-01T22:07:55+01:00",
-  "terazije": "2027-01-01T22:07:55+01:00"
+  "kolarac": "2027-01-01T23:56:53+01:00",
+  "madlenianum": "2027-01-01T23:56:53+01:00",
+  "madlenianum_tickets": "2027-01-01T23:56:53+01:00",
+  "narodno": "2027-01-01T23:56:53+01:00",
+  "sava_centar": "2027-01-01T23:56:53+01:00",
+  "terazije": "2027-01-01T23:56:53+01:00"
  },
  "season": {
   "live": {
@@ -35893,7 +35960,12 @@
    }
   },
   "month": "2027-02",
-  "released": {},
+  "released": {
+   "sava_centar": {
+    "after": "2027-01-01T22:07:55+01:00",
+    "by": "2027-01-01T23:56:53+01:00"
+   }
+  },
   "reported": {}
  },
  "telegram_offset": 597987122,
