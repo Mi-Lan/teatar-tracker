@@ -5304,7 +5304,7 @@
    "available": 123,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1207",
    "extra": {
-    "counted_at": "2027-01-02T14:07:36+01:00",
+    "counted_at": "2027-01-02T16:07:40+01:00",
     "genre": "DRAMA",
     "shop_id": "1207"
    },
@@ -5320,10 +5320,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:evita-202701261930": {
-   "available": 7,
+   "available": 5,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1205",
    "extra": {
-    "counted_at": "2027-01-02T14:07:36+01:00",
+    "counted_at": "2027-01-02T16:07:40+01:00",
     "genre": "MJUZIKL",
     "shop_id": "1205"
    },
@@ -5342,7 +5342,7 @@
    "available": 9,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1209",
    "extra": {
-    "counted_at": "2027-01-02T14:07:36+01:00",
+    "counted_at": "2027-01-02T16:07:40+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1209"
    },
@@ -5361,7 +5361,7 @@
    "available": 157,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1206",
    "extra": {
-    "counted_at": "2027-01-02T14:07:36+01:00",
+    "counted_at": "2027-01-02T16:07:40+01:00",
     "genre": "DRAMA",
     "shop_id": "1206"
    },
@@ -5380,7 +5380,7 @@
    "available": 118,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1202",
    "extra": {
-    "counted_at": "2027-01-02T14:07:36+01:00",
+    "counted_at": "2027-01-02T16:07:40+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1202"
    },
@@ -5399,7 +5399,7 @@
    "available": 116,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1204",
    "extra": {
-    "counted_at": "2027-01-02T14:07:36+01:00",
+    "counted_at": "2027-01-02T16:07:40+01:00",
     "genre": "DRAMA",
     "shop_id": "1204"
    },
@@ -5415,10 +5415,10 @@
    "venue": "madlenianum"
   },
   "madlenianum:krcko-orascic-0-202701091630": {
-   "available": 101,
+   "available": 99,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1177",
    "extra": {
-    "counted_at": "2027-01-02T14:07:36+01:00",
+    "counted_at": "2027-01-02T16:07:40+01:00",
     "genre": "BALET",
     "shop_id": "1177"
    },
@@ -5437,7 +5437,7 @@
    "available": 143,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1178",
    "extra": {
-    "counted_at": "2027-01-02T14:07:36+01:00",
+    "counted_at": "2027-01-02T16:07:40+01:00",
     "genre": "BALET",
     "shop_id": "1178"
    },
@@ -5456,7 +5456,7 @@
    "available": 138,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1179",
    "extra": {
-    "counted_at": "2027-01-02T14:07:36+01:00",
+    "counted_at": "2027-01-02T16:07:40+01:00",
     "genre": "BALET",
     "shop_id": "1179"
    },
@@ -5475,7 +5475,7 @@
    "available": 137,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1180",
    "extra": {
-    "counted_at": "2027-01-02T14:07:36+01:00",
+    "counted_at": "2027-01-02T16:07:40+01:00",
     "genre": "BALET",
     "shop_id": "1180"
    },
@@ -5494,7 +5494,7 @@
    "available": 138,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1184",
    "extra": {
-    "counted_at": "2027-01-02T14:07:36+01:00",
+    "counted_at": "2027-01-02T16:07:40+01:00",
     "genre": "DRAMA",
     "shop_id": "1184"
    },
@@ -5513,7 +5513,7 @@
    "available": 168,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1208",
    "extra": {
-    "counted_at": "2027-01-02T14:07:36+01:00",
+    "counted_at": "2027-01-02T16:07:40+01:00",
     "genre": "DRAMA",
     "shop_id": "1208"
    },
@@ -5532,7 +5532,7 @@
    "available": 32,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1210",
    "extra": {
-    "counted_at": "2027-01-02T14:07:36+01:00",
+    "counted_at": "2027-01-02T16:07:40+01:00",
     "genre": "DRAMA",
     "shop_id": "1210"
    },
@@ -5551,7 +5551,7 @@
    "available": 27,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1212",
    "extra": {
-    "counted_at": "2027-01-02T14:07:36+01:00",
+    "counted_at": "2027-01-02T16:07:40+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1212"
    },
@@ -5570,7 +5570,7 @@
    "available": 152,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1203",
    "extra": {
-    "counted_at": "2027-01-02T14:07:36+01:00",
+    "counted_at": "2027-01-02T16:07:40+01:00",
     "genre": "MJUZIKL-OPERETA",
     "shop_id": "1203"
    },
@@ -5589,7 +5589,7 @@
    "available": 31,
    "buy_url": "https://tickets.operatheatremadlenianum.com/sr/odabir-ulaznica?id=1211",
    "extra": {
-    "counted_at": "2027-01-02T14:07:36+01:00",
+    "counted_at": "2027-01-02T16:07:40+01:00",
     "genre": "KOMEDIJA",
     "shop_id": "1211"
    },
@@ -5820,19 +5820,17 @@
    "venue": "narodno"
   },
   "narodno:6345": {
-   "available": 7,
-   "buy_url": "https://www.narodnopozoriste.rs/ulaznice/odabir-ulaznica?p=6345",
+   "available": null,
+   "buy_url": "",
    "extra": {
-    "counted_at": "2027-01-02T10:07:17+01:00",
-    "repid": "6345",
-    "seats": 591
+    "repid": "6345"
    },
    "price": "",
    "sales_start": null,
    "source_id": "6345",
    "stage": "Велика сцена",
    "start": "2027-01-09T19:00:00+01:00",
-   "status": "low",
+   "status": "sold_out",
    "subtitle": "опера Ђоакина Росинија · изводи се на српском језику",
    "title": "Севиљски берберин",
    "url": "https://www.narodnopozoriste.rs/predstave/seviljski-berberin?m=x38301f368a1a4fa8dc2a8a5c47050e9a",
@@ -12453,6 +12451,10 @@
     [
      "2027-01-02T14:07:36+01:00",
      7
+    ],
+    [
+     "2027-01-02T16:07:40+01:00",
+     5
     ]
    ],
    "on_sale": "2026-12-18T16:07:41+01:00",
@@ -18724,6 +18726,10 @@
     [
      "2027-01-02T11:38:36+01:00",
      101
+    ],
+    [
+     "2027-01-02T16:07:40+01:00",
+     99
     ]
    ],
    "on_sale": "2026-11-19T10:07:55+01:00",
@@ -22998,6 +23004,7 @@
    ],
    "low": "2026-12-28T10:08:19+01:00",
    "seats": 591,
+   "sold_out": "2027-01-02T16:07:40+01:00",
    "start": "2027-01-09T19:00:00+01:00",
    "title": "Севиљски берберин",
    "venue": "narodno"
@@ -36333,14 +36340,14 @@
  },
  "sales_seed": "2026-11-09T21:39:00+01:00 de21ea17bf",
  "scanned": {
-  "bdp": "2027-01-02T14:07:36+01:00",
-  "jdp": "2027-01-02T14:07:36+01:00",
-  "kolarac": "2027-01-02T14:07:36+01:00",
-  "madlenianum": "2027-01-02T14:07:36+01:00",
-  "madlenianum_tickets": "2027-01-02T14:07:36+01:00",
-  "narodno": "2027-01-02T14:07:36+01:00",
-  "sava_centar": "2027-01-02T14:07:36+01:00",
-  "terazije": "2027-01-02T14:07:36+01:00"
+  "bdp": "2027-01-02T16:07:40+01:00",
+  "jdp": "2027-01-02T16:07:40+01:00",
+  "kolarac": "2027-01-02T16:07:40+01:00",
+  "madlenianum": "2027-01-02T16:07:40+01:00",
+  "madlenianum_tickets": "2027-01-02T16:07:40+01:00",
+  "narodno": "2027-01-02T16:07:40+01:00",
+  "sava_centar": "2027-01-02T16:07:40+01:00",
+  "terazije": "2027-01-02T16:07:40+01:00"
  },
  "season": {
   "live": {
